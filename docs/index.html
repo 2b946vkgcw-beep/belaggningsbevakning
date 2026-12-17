@@ -168,7 +168,25 @@ function badge(t) {
 }
 
 const NO_LAN = "__none";
-const matchLan = (x) => !state.lan || (state.lan === NO_LAN ? !(x.regions ?? []).length : (x.regions ?? []).includes(state.lan));
+// Trafikverkets regionindelning (från 2023)
+const TRV_REGIONS = {
+  "Norra": ["Norrbottens län", "Västerbottens län", "Jämtlands län", "Västernorrlands län"],
+  "Mellersta": ["Dalarnas län", "Gävleborgs län", "Södermanlands län", "Uppsala län", "Värmlands län", "Västmanlands län", "Örebro län"],
+  "Östra": ["Stockholms län", "Gotlands län"],
+  "Sydöstra": ["Östergötlands län", "Jönköpings län", "Kalmar län"],
+  "Västra": ["Västra Götalands län", "Hallands län"],
+  "Södra": ["Skåne län", "Blekinge län", "Kronobergs län"],
+};
+const lanSetFor = (v) => v?.startsWith("R:") ? TRV_REGIONS[v.slice(2)] ?? [] : [v];
+const matchLan = (x) => {
+  if (!state.lan) return true;
+  const r = x.regions ?? [];
+  if (state.lan === NO_LAN) return !r.length;
+  const set = lanSetFor(state.lan);
+  return r.some((l) => set.includes(l));
+};
+const trvRegionOf = (x) => [...new Set((x.regions ?? []).flatMap((l) => Object.keys(TRV_REGIONS).filter((r) => TRV_REGIONS[r].includes(l))))].join(", ");
+const lanLabel = (v) => v === NO_LAN ? "län saknas" : v.startsWith("R:") ? `Region ${v.slice(2)}` : v;
 const place = (x) => (x.regions ?? []).length ? x.regions.map((r) => r.replace(/s? län$/, "")).join(", ") : x.city;
 const matchQ = (x, extra = "") => { const q = state.q.trim().toLowerCase(); return !q || `${x.title} ${x.buyer} ${x.city} ${extra}`.toLowerCase().includes(q); };
 
@@ -195,13 +213,23 @@ function visibleAwards() {
 }
 
 function lanSelect() {
-  const src = state.tab === "awards" ? awards.items : data.items;
+  // Räkna med övriga aktiva filter, men utan länsfiltret
+  const saved = state.lan; state.lan = null;
+  const src = state.tab === "awards" ? visibleAwards() : visibleTenders();
+  state.lan = saved;
   const counts = new Map(); let none = 0;
   for (const x of src) { const r = x.regions ?? []; if (!r.length) none++; for (const l of r) counts.set(l, (counts.get(l) ?? 0) + 1); }
   const opts = [...counts.entries()].sort((a, b) => a[0].localeCompare(b[0], "sv"))
     .map(([l, n]) => `<option value="${esc(l)}" ${state.lan === l ? "selected" : ""}>${esc(l)} (${n})</option>`).join("");
-  return `<select class="chip lan ${state.lan ? "on" : ""}" id="lan" aria-label="Län">
-    <option value="">📍 Alla län</option>${opts}
+  const regionOpts = Object.entries(TRV_REGIONS).map(([name, lan]) => {
+    const n = src.filter((x) => (x.regions ?? []).some((l) => lan.includes(l))).length;
+    const v = `R:${name}`;
+    return `<option value="${v}" ${state.lan === v ? "selected" : ""}>Region ${name} (${n})</option>`;
+  }).join("");
+  return `<select class="chip lan ${state.lan ? "on" : ""}" id="lan" aria-label="Region eller län">
+    <option value="">📍 Hela Sverige</option>
+    <optgroup label="Trafikverkets regioner">${regionOpts}</optgroup>
+    <optgroup label="Län">${opts}</optgroup>
     ${none ? `<option value="${NO_LAN}" ${state.lan === NO_LAN ? "selected" : ""}>Län saknas (${none})</option>` : ""}
   </select>`;
 }
@@ -229,7 +257,7 @@ function render() {
   if (state.tab === "awards") return renderAwards();
 
   const list = visibleTenders();
-  let html = `<div class="meta">${list.length} av ${data.items.length} ${state.lan ? ` · ${state.lan === NO_LAN ? "län saknas" : esc(state.lan)}` : ""} · uppdaterad ${esc(updatedText(data))}</div>`;
+  let html = `<div class="meta">${list.length} av ${data.items.length}${state.lan ? ` · ${esc(lanLabel(state.lan))}` : ""} · uppdaterad ${esc(updatedText(data))}</div>`;
   if (!list.length) {
     html += `<p class="empty">${state.tab === "starred"
       ? "Inga bevakade upphandlingar.<br>Tryck på ☆ för att bevaka en."
@@ -253,7 +281,7 @@ const updatedText = (d) => d.updated ? new Date(d.updated).toLocaleString("sv-SE
 
 function renderAwards() {
   const list = visibleAwards();
-  let html = `<div class="meta">${list.length} av ${awards.items.length} ${state.lan ? ` · ${state.lan === NO_LAN ? "län saknas" : esc(state.lan)}` : ""} · uppdaterad ${esc(updatedText(awards))}</div>`;
+  let html = `<div class="meta">${list.length} av ${awards.items.length}${state.lan ? ` · ${esc(lanLabel(state.lan))}` : ""} · uppdaterad ${esc(updatedText(awards))}</div>`;
   if (list.length) {
     // Statistik: flest vunna kontrakt
     const by = new Map();
@@ -342,6 +370,7 @@ function openDetail(id) {
     <div class="group">
       <div><span class="k">Beställare</span><span class="v">${esc(t.buyer)}</span></div>
       ${(t.regions ?? []).length ? `<div><span class="k">Län</span><span class="v">${esc(t.regions.join(", "))}</span></div>` : ""}
+      ${trvRegionOf(t) ? `<div><span class="k">Trafikverket-region</span><span class="v">${esc(trvRegionOf(t))}</span></div>` : ""}
       ${t.city ? `<div><span class="k">Beställarens ort</span><span class="v">${esc(t.city)}</span></div>` : ""}
       <div><span class="k">Publicerad</span><span class="v">${fmt(t.published, { dateStyle: "long" })}</span></div>
       <div><span class="k">Sista anbudsdag</span><span class="v">${t.deadline ? fmt(t.deadline, { dateStyle: "long" }) + "<br>" + badge(t) : "Se annonsen"}</span></div>
@@ -390,6 +419,7 @@ function openAward(id) {
       ${diff !== null ? `<div><span class="k">Marginal till tvåan</span><span class="v">${diff} % (${msek(second - winBid)})</span></div>` : ""}
       <div><span class="k">Beställare</span><span class="v">${esc(a.buyer)}</span></div>
       ${(a.regions ?? []).length ? `<div><span class="k">Län</span><span class="v">${esc(a.regions.join(", "))}</span></div>` : ""}
+      ${trvRegionOf(a) ? `<div><span class="k">Trafikverket-region</span><span class="v">${esc(trvRegionOf(a))}</span></div>` : ""}
       <div><span class="k">Tilldelningsbeslut</span><span class="v">${fmt(a.decided, { dateStyle: "long" })}</span></div>
       <div><span class="k">Avtal tecknat</span><span class="v">${fmt(a.signed, { dateStyle: "long" })}</span></div>
       <div><span class="k">Publicerad</span><span class="v">${fmt(a.published, { dateStyle: "long" })}</span></div>
