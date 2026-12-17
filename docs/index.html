@@ -96,6 +96,10 @@
   .sep { flex: none; width: 1px; background: var(--line); margin: 4px 2px; }
   .stats .tap { cursor: pointer; }
   .stats .tap span:first-child { color: var(--accent); }
+  select.chip { -webkit-appearance: none; appearance: none; font: inherit; font-size: 14px; padding-right: 26px; max-width: 220px;
+    background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+    background-position: calc(100% - 14px) 52%, calc(100% - 9px) 52%; background-size: 5px 5px; background-repeat: no-repeat; flex: none; }
+  select.chip.on { background-color: var(--accent); border-color: var(--accent); color: #fff; }
 </style>
 </head>
 <body>
@@ -133,7 +137,7 @@ let starred = new Set(store.get("starred", []));
 let readIds = new Set(store.get("read", []));
 let notes = store.get("notes", {});
 const prevVisit = store.get("lastVisit", null);
-let state = { tab: "all", q: "", open: true, onlyNew: false, kw: false, trv: true, year: null, winner: null };
+let state = { tab: "all", q: "", open: true, onlyNew: false, kw: false, trv: true, year: null, winner: null, lan: store.get("lan", null) };
 let data = { items: [], updated: null };
 let awards = { items: [], updated: null };
 
@@ -163,12 +167,15 @@ function badge(t) {
   return `<span class="badge ${cls}">${txt}</span>`;
 }
 
+const NO_LAN = "__none";
+const matchLan = (x) => !state.lan || (state.lan === NO_LAN ? !(x.regions ?? []).length : (x.regions ?? []).includes(state.lan));
+const place = (x) => (x.regions ?? []).length ? x.regions.map((r) => r.replace(/s? län$/, "")).join(", ") : x.city;
 const matchQ = (x, extra = "") => { const q = state.q.trim().toLowerCase(); return !q || `${x.title} ${x.buyer} ${x.city} ${extra}`.toLowerCase().includes(q); };
 
 function visibleTenders() {
   const list = data.items.filter((t) =>
     (state.tab !== "starred" || starred.has(t.id)) &&
-    (!state.open || isOpen(t)) &&
+    (!state.open || isOpen(t)) && matchLan(t) &&
     (state.tab !== "all" || !state.onlyNew || isNew(t)) &&
     (state.tab !== "all" || !state.kw || KEYWORDS.some((k) => t.title.toLowerCase().includes(k))) &&
     matchQ(t));
@@ -181,14 +188,26 @@ const awardYear = (a) => (a.decided ?? a.published ?? "").slice(0, 4);
 
 function visibleAwards() {
   return awards.items.filter((a) =>
-    (!state.trv || isTrv(a)) && (!state.onlyNew || isNew(a)) &&
+    (!state.trv || isTrv(a)) && (!state.onlyNew || isNew(a)) && matchLan(a) &&
     (!state.year || awardYear(a) === state.year) &&
     (!state.winner || a.winners.includes(state.winner)) &&
     matchQ(a, `${a.winners.join(" ")} ${a.tenderers.join(" ")}`));
 }
 
+function lanSelect() {
+  const src = state.tab === "awards" ? awards.items : data.items;
+  const counts = new Map(); let none = 0;
+  for (const x of src) { const r = x.regions ?? []; if (!r.length) none++; for (const l of r) counts.set(l, (counts.get(l) ?? 0) + 1); }
+  const opts = [...counts.entries()].sort((a, b) => a[0].localeCompare(b[0], "sv"))
+    .map(([l, n]) => `<option value="${esc(l)}" ${state.lan === l ? "selected" : ""}>${esc(l)} (${n})</option>`).join("");
+  return `<select class="chip lan ${state.lan ? "on" : ""}" id="lan" aria-label="Län">
+    <option value="">📍 Alla län</option>${opts}
+    ${none ? `<option value="${NO_LAN}" ${state.lan === NO_LAN ? "selected" : ""}>Län saknas (${none})</option>` : ""}
+  </select>`;
+}
+
 function renderChips() {
-  let html = (CHIPS[state.tab] ?? []).map(([k, label]) =>
+  let html = lanSelect() + (CHIPS[state.tab] ?? []).map(([k, label]) =>
     `<button class="chip" data-k="${k}" aria-pressed="${!!state[k]}">${label}</button>`).join("");
   if (state.tab === "awards") {
     const years = [...new Set(awards.items.map(awardYear).filter(Boolean))].sort().reverse();
@@ -224,7 +243,7 @@ function render() {
         <button class="starbtn ${starred.has(t.id) ? "on" : ""}" data-star="${esc(t.id)}" aria-label="Bevaka">${starred.has(t.id) ? "★" : "☆"}</button>
       </div>
       <div class="title">${esc(t.title)}</div>
-      <div class="sub">${t.city ? `<span>📍 ${esc(t.city)}</span>` : ""}<span>${fmt(t.published)}</span><span class="grow"></span>${aw ? `<span class="badge b-green">🏆 ${esc(aw.winners[0] ?? "Tilldelad")}</span>` : badge(t)}</div>
+      <div class="sub">${place(t) ? `<span>📍 ${esc(place(t))}</span>` : ""}<span>${fmt(t.published)}</span><span class="grow"></span>${aw ? `<span class="badge b-green">🏆 ${esc(aw.winners[0] ?? "Tilldelad")}</span>` : badge(t)}</div>
     </div>`;
   }
   $("#main").innerHTML = html;
@@ -254,7 +273,7 @@ function renderAwards() {
   }
   for (const a of list) {
     html += `<div class="card" data-award="${esc(a.id)}">
-      <div class="row">${isNew(a) ? '<span class="dot"></span>' : ""}<span class="buyer">${esc(a.buyer)}</span></div>
+      <div class="row">${isNew(a) ? '<span class="dot"></span>' : ""}<span class="buyer">${esc(a.buyer)}</span>${place(a) ? `<span style="color:var(--muted);font-size:13px;white-space:nowrap">📍 ${esc(place(a))}</span>` : ""}</div>
       <div class="title">${esc(a.title)}</div>
       <div class="sub"><span class="winner">🏆 ${esc(a.winners.join(", ") || "–")}</span></div>
       <div class="sub" style="margin-top:4px"><span class="money">${msek(a.value)}</span>${a.offers ? `<span>${a.offers} anbud</span>` : ""}<span class="grow"></span><span>${fmt(a.decided ?? a.published)}</span></div>
@@ -322,7 +341,8 @@ function openDetail(id) {
     ${aw ? `<div class="group"><div><span class="k">🏆 Tilldelad</span><a class="v awardlink" href="#" data-goaward="${esc(aw.id)}">${esc(aw.winners.join(", "))}<br>${msek(aw.value)} ›</a></div></div>` : ""}
     <div class="group">
       <div><span class="k">Beställare</span><span class="v">${esc(t.buyer)}</span></div>
-      ${t.city ? `<div><span class="k">Ort</span><span class="v">${esc(t.city)}</span></div>` : ""}
+      ${(t.regions ?? []).length ? `<div><span class="k">Län</span><span class="v">${esc(t.regions.join(", "))}</span></div>` : ""}
+      ${t.city ? `<div><span class="k">Beställarens ort</span><span class="v">${esc(t.city)}</span></div>` : ""}
       <div><span class="k">Publicerad</span><span class="v">${fmt(t.published, { dateStyle: "long" })}</span></div>
       <div><span class="k">Sista anbudsdag</span><span class="v">${t.deadline ? fmt(t.deadline, { dateStyle: "long" }) + "<br>" + badge(t) : "Se annonsen"}</span></div>
       ${t.estimated ? `<div><span class="k">Uppskattat värde</span><span class="v">${msek(t.estimated)}</span></div>` : ""}
@@ -369,6 +389,7 @@ function openAward(id) {
       <div><span class="k">Antal anbud</span><span class="v">${a.offers ?? "–"}</span></div>
       ${diff !== null ? `<div><span class="k">Marginal till tvåan</span><span class="v">${diff} % (${msek(second - winBid)})</span></div>` : ""}
       <div><span class="k">Beställare</span><span class="v">${esc(a.buyer)}</span></div>
+      ${(a.regions ?? []).length ? `<div><span class="k">Län</span><span class="v">${esc(a.regions.join(", "))}</span></div>` : ""}
       <div><span class="k">Tilldelningsbeslut</span><span class="v">${fmt(a.decided, { dateStyle: "long" })}</span></div>
       <div><span class="k">Avtal tecknat</span><span class="v">${fmt(a.signed, { dateStyle: "long" })}</span></div>
       <div><span class="k">Publicerad</span><span class="v">${fmt(a.published, { dateStyle: "long" })}</span></div>
@@ -426,6 +447,10 @@ $("#detail").addEventListener("click", (e) => {
   if (gt) { e.preventDefault(); openDetail(gt.dataset.gotender); }
 });
 $("#q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
+$("#chips").addEventListener("change", (e) => {
+  if (e.target.id !== "lan") return;
+  state.lan = e.target.value || null; store.set("lan", state.lan); window.scrollTo(0, 0); render();
+});
 $("#chips").addEventListener("click", (e) => {
   const b = e.target.closest(".chip"); if (!b) return;
   if (b.dataset.year) state.year = state.year === b.dataset.year ? null : b.dataset.year;

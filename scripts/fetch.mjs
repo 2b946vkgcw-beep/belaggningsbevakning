@@ -3,6 +3,7 @@
 //  2. tilldelningar (vinnare, anbudsgivare, anbudssummor) → docs/awards.json
 // Körs av GitHub Actions. Nya poster skrivs till new.json så att arbetsflödet kan skapa notiser.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { regionsFor } from "./regions.mjs";
 
 const config = JSON.parse(readFileSync("config.json", "utf8"));
 const ENDPOINT = "https://api.ted.europa.eu/v3/notices/search";
@@ -10,7 +11,7 @@ const ENDPOINT = "https://api.ted.europa.eu/v3/notices/search";
 const TENDER_FIELDS = [
   "publication-number", "notice-title", "buyer-name", "buyer-city", "publication-date",
   "deadline-receipt-tender-date-lot", "classification-cpv", "notice-type", "links",
-  "procedure-identifier", "estimated-value-proc",
+  "procedure-identifier", "estimated-value-proc", "place-of-performance",
 ];
 const AWARD_FIELDS = [
   "publication-number", "notice-title", "buyer-name", "buyer-city", "publication-date",
@@ -18,7 +19,10 @@ const AWARD_FIELDS = [
   "winner-name", "winner-identifier", "winner-size", "organisation-name-tenderer",
   "tender-value", "tender-value-cur", "result-value-notice", "total-value", "framework-value-notice",
   "estimated-value-proc", "received-submissions-type-val", "winner-decision-date", "contract-conclusion-date",
+  "place-of-performance",
 ];
+// Fält som får tas bort om TED inte stöder dem
+const OPTIONAL = new Set(["place-of-performance", "buyer-city"]);
 const AWARD_TYPES = /^(can-|veat)/;
 const NON_TENDER_TYPES = /^(can-|veat|pin-only|pin-buyer|pin-rtl|pin-tran|compl|corr)/;
 
@@ -30,6 +34,7 @@ const base = (days) =>
 
 async function search(query, fields) {
   console.log("Fråga:", query);
+  fields = [...fields];
   const all = [];
   for (let page = 1; page <= 10; page++) {
     const res = await fetch(ENDPOINT, {
@@ -38,6 +43,12 @@ async function search(query, fields) {
       body: JSON.stringify({ query, fields, page, limit: 100, scope: "ALL", paginationMode: "PAGE_NUMBER" }),
     });
     const text = await res.text();
+    if (res.status === 400 && /unsupported value/.test(text)) {
+      // TED listar de fält som stöds – ta bort valfria fält som inte finns med och försök igen
+      const supported = new Set((text.match(/supported values are: ([^)]*)/)?.[1] ?? "").split(",").map((x) => x.trim()));
+      const drop = fields.filter((f) => OPTIONAL.has(f) && !supported.has(f));
+      if (drop.length) { console.warn("TED stöder inte:", drop.join(", ")); fields = fields.filter((f) => !drop.includes(f)); page--; continue; }
+    }
     if (!res.ok) throw new Error(`TED ${res.status}: ${text.slice(0, 500)}`);
     const json = JSON.parse(text);
     const notices = json.notices ?? [];
@@ -80,6 +91,7 @@ function common(n) {
     procedure: strings(n["procedure-identifier"])[0] ?? null,
     estimated: num(n["estimated-value-proc"]),
     url: html.SWE ?? html.swe ?? html.ENG ?? `https://ted.europa.eu/sv/notice/-/detail/${id}`,
+    regions: regionsFor(strings(n["place-of-performance"]), localized(n["notice-title"])),
   };
 }
 
