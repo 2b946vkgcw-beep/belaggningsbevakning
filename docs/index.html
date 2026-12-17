@@ -229,7 +229,7 @@ function render() {
   if (state.tab === "awards") return renderAwards();
 
   const list = visibleTenders();
-  let html = `<div class="meta">${list.length} av ${data.items.length} · uppdaterad ${esc(updatedText(data))}</div>`;
+  let html = `<div class="meta">${list.length} av ${data.items.length} ${state.lan ? ` · ${state.lan === NO_LAN ? "län saknas" : esc(state.lan)}` : ""} · uppdaterad ${esc(updatedText(data))}</div>`;
   if (!list.length) {
     html += `<p class="empty">${state.tab === "starred"
       ? "Inga bevakade upphandlingar.<br>Tryck på ☆ för att bevaka en."
@@ -253,7 +253,7 @@ const updatedText = (d) => d.updated ? new Date(d.updated).toLocaleString("sv-SE
 
 function renderAwards() {
   const list = visibleAwards();
-  let html = `<div class="meta">${list.length} av ${awards.items.length} · uppdaterad ${esc(updatedText(awards))}</div>`;
+  let html = `<div class="meta">${list.length} av ${awards.items.length} ${state.lan ? ` · ${state.lan === NO_LAN ? "län saknas" : esc(state.lan)}` : ""} · uppdaterad ${esc(updatedText(awards))}</div>`;
   if (list.length) {
     // Statistik: flest vunna kontrakt
     const by = new Map();
