@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:42:13.468Z",
+ "updated": "2026-12-17T18:44:02.232Z",
  "count": 159,
  "items": [
   {
@@ -759,7 +759,9 @@
    "signed": "2026-06-02",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z",
-   "regions": []
+   "regions": [
+    "Uppsala län"
+   ]
   },
   {
    "id": "328606-2026",
@@ -1035,7 +1037,9 @@
    "signed": "2026-04-24",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z",
-   "regions": []
+   "regions": [
+    "Gotlands län"
+   ]
   },
   {
    "id": "274329-2026",
@@ -3536,7 +3540,9 @@
    "signed": "2026-01-05",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z",
-   "regions": []
+   "regions": [
+    "Jönköpings län"
+   ]
   },
   {
    "id": "854681-2025",
@@ -4150,7 +4156,9 @@
    "signed": "2023-02-02",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z",
-   "regions": []
+   "regions": [
+    "Hallands län"
+   ]
   },
   {
    "id": "475764-2025",
@@ -7383,7 +7391,9 @@
    "signed": null,
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z",
-   "regions": []
+   "regions": [
+    "Hallands län"
+   ]
   }
  ]
 }
