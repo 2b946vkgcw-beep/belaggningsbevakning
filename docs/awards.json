@@ -1,0 +1,6920 @@
+{
+ "updated": "2026-12-17T18:32:47.244Z",
+ "count": 159,
+ "items": [
+  {
+   "id": "865259-2026",
+   "title": "Vägmarkeringar AC-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-14",
+   "cpv": [
+    "45222000",
+    "45233221"
+   ],
+   "type": "can-standard",
+   "procedure": "39dad934-79f3-45e8-bebb-f435197322c4",
+   "estimated": 140000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/865259-2026",
+   "winners": [
+    "Saferoad Services AB"
+   ],
+   "winnerIds": [
+    "556520-7478",
+    "559036-3809",
+    "2318500-1",
+    "559062-1974",
+    "556768-9848"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Saferoad Services AB",
+    "Cleanosol AB",
+    "Hot Mix Oy Finland",
+    "Gästrike Trafikmålning AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    105859600,
+    116241080,
+    117777711,
+    146409540,
+    222825600
+   ],
+   "currency": "SEK",
+   "value": 105859600,
+   "offers": 5,
+   "decided": "2026-11-26",
+   "signed": "2026-12-09",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "864221-2026",
+   "title": "Beläggningsarbeten med tillhörande anläggningsarbeten i Kristianstads kommun",
+   "buyer": "Kristianstads kommun",
+   "city": "Kristianstad",
+   "published": "2026-12-11",
+   "cpv": [
+    "45000000",
+    "45230000",
+    "45233200",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "14121740-c24c-404d-966c-b053fca9a20d",
+   "estimated": 400000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/864221-2026",
+   "winners": [
+    "NCC Roads AB",
+    "Skanska Asfalt och Betong AB",
+    "Svevia AB (publ)",
+    "Sydbeläggningar AB"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556793-1638",
+    "556768-9848",
+    "556655-1338"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "NCC Roads AB",
+    "Skanska Asfalt och Betong AB",
+    "Svevia AB (publ)",
+    "Sydbeläggningar AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 400000000,
+   "offers": 4,
+   "decided": "2026-10-02",
+   "signed": "2026-11-04",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "848414-2026",
+   "title": "Vägmarkering i Österåkers kommun",
+   "buyer": "Österåkers kommun",
+   "city": "ÅKERSBERGA",
+   "published": "2026-12-07",
+   "cpv": [
+    "45233221",
+    "98000000"
+   ],
+   "type": "can-standard",
+   "procedure": "641a0447-4973-4f7d-86e4-e16a9e40aeb0",
+   "estimated": 6500000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/848414-2026",
+   "winners": [
+    "Västerås Vägmarkering AB"
+   ],
+   "winnerIds": [
+    "5565929626",
+    "5590363809",
+    "5590621974",
+    "5567689848",
+    "5565207478",
+    "23185001"
+   ],
+   "winnerSize": "small",
+   "tenderers": [
+    "Västerås Vägmarkering AB",
+    "Cleanosol AB",
+    "Gästrike Trafikmålning AB",
+    "Svevia AB (publ)",
+    "Saferoad Services AB",
+    "Hot Mix Oy Finland"
+   ],
+   "bids": [
+    6500000,
+    6500000,
+    6500000,
+    6500000,
+    6500000,
+    6500000
+   ],
+   "currency": "SEK",
+   "value": 6500000,
+   "offers": 6,
+   "decided": "2026-11-05",
+   "signed": "2026-11-18",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "798129-2026",
+   "title": "Beläggningsarbeten och anläggningsarbeten i Habo kommun",
+   "buyer": "Habo kommun",
+   "city": "Habo",
+   "published": "2026-11-17",
+   "cpv": [
+    "43000000",
+    "44113000",
+    "45233000",
+    "45233200",
+    "45233210",
+    "45233220",
+    "45233222",
+    "45233250",
+    "45233260",
+    "45233270",
+    "45233280",
+    "45233290"
+   ],
+   "type": "can-standard",
+   "procedure": "3dce23c8-83c9-4744-8f7c-aa519b281cbd",
+   "estimated": 40000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/798129-2026",
+   "winners": [
+    "JLB Mark &amp; Asfalt AB",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "556915-0286",
+    "556302-3307",
+    "556098-8122",
+    "556421-6181",
+    "556793-1638",
+    "556768-9848"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "JLB Mark &amp; Asfalt AB",
+    "NCC Industry",
+    "Peab Asfalt AB",
+    "Sandahls grus och asfalt",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 120000000,
+   "offers": 6,
+   "decided": "2026-10-09",
+   "signed": "2026-10-09",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "793770-2026",
+   "title": "Drift och underhåll av gator och vägar i västra Göteborg",
+   "buyer": "Stadsmiljöförvaltningen",
+   "city": "Göteborg",
+   "published": "2026-11-16",
+   "cpv": [
+    "45000000",
+    "45233130",
+    "45233139",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "2f494665-1a8a-48d1-b80b-2fd0ebc21ec3",
+   "estimated": 80000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/793770-2026",
+   "winners": [
+    "Terranor AB"
+   ],
+   "winnerIds": [
+    "559185-9029",
+    "556568-6721"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Terranor AB",
+    "PEAB Anläggning AB"
+   ],
+   "bids": [
+    80000000,
+    80000000
+   ],
+   "currency": "SEK",
+   "value": 80000000,
+   "offers": 2,
+   "decided": "2026-10-26",
+   "signed": "2026-11-12",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "771861-2026",
+   "title": "Hårdgjord yta, Enköping",
+   "buyer": "Fortifikationsverket",
+   "city": "ESKILSTUNA",
+   "published": "2026-11-06",
+   "cpv": [
+    "45222000",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "69abace5-2bd9-424c-ad11-6cd9c0c864f0",
+   "estimated": 80000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/771861-2026",
+   "winners": [
+    "Salboheds Bygg o Anläggningstjänst AB"
+   ],
+   "winnerIds": [
+    "5566876537",
+    "5590205869",
+    "5564318458",
+    "5565086583",
+    "5560519232",
+    "5560339086",
+    "5567432520",
+    "5565686721",
+    "5592029168",
+    "5566134929",
+    "5591115117",
+    "5562557966",
+    "5567976252"
+   ],
+   "winnerSize": "small",
+   "tenderers": [
+    "Salboheds Bygg o Anläggningstjänst AB",
+    "Infracon Sverige AB",
+    "SVEAB Anläggning AB",
+    "Veidekke Entreprenad AB",
+    "SH Bygg Sten & Anläggning AB",
+    "Skanska Sverige AB",
+    "Tuna Entreprenad AB",
+    "Peab Anläggning AB",
+    "NYAB Mälardalen AB",
+    "NCC Sverige AB",
+    "Kanonaden Entreprenad Mälardalen AB",
+    "ABT Bolagen AB",
+    "Scandinavian Roadconstruction AB"
+   ],
+   "bids": [
+    44500666,
+    47865000,
+    49485500,
+    53394281,
+    54900000,
+    55725000,
+    56608000,
+    57779000,
+    57820000,
+    61959423,
+    63710500,
+    63792425,
+    65608000
+   ],
+   "currency": "SEK",
+   "value": 44500666,
+   "offers": 13,
+   "decided": "2026-09-22",
+   "signed": "2026-10-26",
+   "procedureType": "neg-w-call",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "631467-2026",
+   "title": "Mark- och asfaltsbeläggningsarbeten",
+   "buyer": "Sandvikens kommun",
+   "city": "Sandviken",
+   "published": "2026-09-14",
+   "cpv": [
+    "45000000",
+    "45230000",
+    "45233200",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "c5569aeb-84c1-4359-af19-76827e843a89",
+   "estimated": 60000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/631467-2026",
+   "winners": [
+    "Ncc Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556793-1638",
+    "556302-3307",
+    "556811-7732",
+    "556210-0924",
+    "556051-9232"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB",
+    "Ncc Industry Aktiebolag",
+    "Markax AB",
+    "X-Schakt Entreprenad AB",
+    "Sh Bygg, Sten och Anläggning AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 60000000,
+   "offers": 6,
+   "decided": "2026-05-08",
+   "signed": "2026-05-28",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "617693-2026",
+   "title": "Halkbekämpning, Eda",
+   "buyer": "Teknik i Väst AB",
+   "city": "ARVIKA",
+   "published": "2026-09-08",
+   "cpv": [
+    "34000000",
+    "34100000",
+    "34140000",
+    "34143000",
+    "34144420",
+    "34920000",
+    "34927100",
+    "44113900",
+    "44113910",
+    "45233141",
+    "60000000",
+    "90620000"
+   ],
+   "type": "can-standard",
+   "procedure": "411e8aa2-5e2a-4241-a5d1-9b0a58ec35bb",
+   "estimated": 6000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/617693-2026",
+   "winners": [
+    "Västvärmlands LBC AB"
+   ],
+   "winnerIds": [
+    "5561458430"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Västvärmlands LBC AB"
+   ],
+   "bids": [
+    6000000
+   ],
+   "currency": "SEK",
+   "value": 6000000,
+   "offers": 1,
+   "decided": "2026-08-10",
+   "signed": "2026-09-06",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "612434-2026",
+   "title": "Mindre markarbeten, drift och underhåll inkl jour",
+   "buyer": "Huddinge kommun",
+   "city": "Huddinge",
+   "published": "2026-09-04",
+   "cpv": [
+    "45000000",
+    "45233210",
+    "45233220",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "912bf81f-72a1-4f56-8641-d8aca899202d",
+   "estimated": 100000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/612434-2026",
+   "winners": [
+    "Orca Entreprenad AB"
+   ],
+   "winnerIds": [
+    "556438-0862",
+    "559502-2889",
+    "559232-6804",
+    "556626-8537",
+    "559388-1658",
+    "556768-9848"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "E-Schakt Entreprenad AB",
+    "J2 Anläggning AB",
+    "Nässelgrundet Anläggning AB",
+    "Orca Entreprenad AB",
+    "Presis Vägdrift AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 200000000,
+   "offers": 6,
+   "decided": "2026-05-19",
+   "signed": "2026-07-07",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "470718-2026",
+   "title": "Ramavtal Beläggningsarbeten",
+   "buyer": "Nyköpings kommun",
+   "city": "Nyköping",
+   "published": "2026-07-08",
+   "cpv": [
+    "44113620",
+    "45000000",
+    "45233222",
+    "45233223",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "5c081037-6974-4837-aaf1-4723b73595d7",
+   "estimated": 1,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/470718-2026",
+   "winners": [
+    "Skanska Industrial Solutions AB",
+    "Peab Asfalt AB",
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556793-1638",
+    "556768-9848"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 200000000,
+   "offers": 3,
+   "decided": "2026-02-23",
+   "signed": "2026-02-23",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "431735-2026",
+   "title": "DIS Anläggningsentreprenad",
+   "buyer": "TIERPS KOMMUN",
+   "city": "Tierp",
+   "published": "2026-06-25",
+   "cpv": [
+    "45112000",
+    "45233000",
+    "45233140",
+    "45233162",
+    "45233221",
+    "45233222",
+    "45233260"
+   ],
+   "type": "can-standard",
+   "procedure": "6c2c080c-b6a2-468c-8123-04a9d29d6623",
+   "estimated": 500000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/431735-2026",
+   "winners": [],
+   "winnerIds": [],
+   "winnerSize": null,
+   "tenderers": [],
+   "bids": [],
+   "currency": "SEK",
+   "value": 500000,
+   "offers": 32,
+   "decided": null,
+   "signed": null,
+   "procedureType": "restricted",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "429057-2026",
+   "title": "Asfaltbeläggningsentreprenad",
+   "buyer": "Karlshamns kommun",
+   "city": "Karlshamn",
+   "published": "2026-06-24",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "22f9421b-a72b-4967-8293-f38d1705486e",
+   "estimated": 60000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/429057-2026",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "559364-9402",
+    "559532-4020",
+    "556302-3307",
+    "556098-8122",
+    "556793-1638"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Asfaltbolaget Sverige AB",
+    "KronAsfalt",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 110000000,
+   "offers": 4,
+   "decided": "2026-04-24",
+   "signed": "2026-04-24",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "427111-2026",
+   "title": "Konsulttjänster inom asfalts- och anläggningsentreprenader.",
+   "buyer": "Västerviks kommun",
+   "city": "VÄSTERVIK",
+   "published": "2026-06-22",
+   "cpv": [
+    "45233222",
+    "71311000",
+    "71311210"
+   ],
+   "type": "can-standard",
+   "procedure": "45f1a03e-63c4-441e-888a-a7517504b26d",
+   "estimated": 4000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/427111-2026",
+   "winners": [
+    "Svensk Beläggningstjänst AB"
+   ],
+   "winnerIds": [
+    "5591071831"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Svensk Beläggningstjänst AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 12000000,
+   "offers": 1,
+   "decided": "2026-02-02",
+   "signed": "2026-02-27",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "420178-2026",
+   "title": "Grusning av enskilda vägar 2026",
+   "buyer": "Nybro kommun",
+   "city": "Nybro",
+   "published": "2026-06-18",
+   "cpv": [
+    "45233140",
+    "45233141"
+   ],
+   "type": "can-standard",
+   "procedure": "51fbcbd7-b3ba-4d33-8cd2-ff99344d9f7e",
+   "estimated": 2500000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/420178-2026",
+   "winners": [
+    "AB Nybrogrus"
+   ],
+   "winnerIds": [
+    "556134-1164"
+   ],
+   "winnerSize": "sme",
+   "tenderers": [
+    "AB Nybrogrus"
+   ],
+   "bids": [
+    1600000
+   ],
+   "currency": "SEK",
+   "value": 1600000,
+   "offers": 1,
+   "decided": "2026-06-01",
+   "signed": "2026-06-16",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "401226-2026",
+   "title": "Drift och underhåll av utemiljö - område Norr &amp; A",
+   "buyer": "Upphandlingscenter Falun Borlänge-regionen",
+   "city": "Ludvika",
+   "published": "2026-06-11",
+   "cpv": [
+    "45233000",
+    "45233141",
+    "77000000",
+    "77300000",
+    "77310000",
+    "77314000",
+    "77314100",
+    "77320000",
+    "77340000",
+    "77342000",
+    "90600000",
+    "90620000"
+   ],
+   "type": "can-standard",
+   "procedure": "c9b04548-23ed-4fb0-9b9c-b94e0158a9b8",
+   "estimated": 125000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/401226-2026",
+   "winners": [
+    "Terranor AB"
+   ],
+   "winnerIds": [
+    "556909-1548",
+    "559197-4281",
+    "559270-3499",
+    "559185-9029"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "ABTOT Mark &amp; Anläggning AB",
+    "Joyweek Real Estate Services Norr AB",
+    "Svensk Markservice Svealand AB",
+    "Terranor AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 240000000,
+   "offers": null,
+   "decided": "2026-05-08",
+   "signed": "2026-05-08",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "383298-2026",
+   "title": "Ramavtal Vägmarkeringar",
+   "buyer": "Uppsala kommun",
+   "city": "UPPSALA",
+   "published": "2026-06-04",
+   "cpv": [
+    "45233221",
+    "50000000"
+   ],
+   "type": "can-standard",
+   "procedure": "2a3214e0-dcfc-44fb-8207-0477de966187",
+   "estimated": 12000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/383298-2026",
+   "winners": [
+    "Saferoad Services AB"
+   ],
+   "winnerIds": [
+    "5565929626",
+    "5590621974",
+    "5567689848",
+    "5590363809",
+    "5565207478",
+    "23185001"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Västerås Vägmarkering AB",
+    "Gästrike Trafikmålning AB",
+    "Svevia AB (publ)",
+    "Cleanosol AB",
+    "Saferoad Services AB",
+    "Hot Mix Oy Finland"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 20000000,
+   "offers": 6,
+   "decided": "2026-05-21",
+   "signed": "2026-06-02",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "328606-2026",
+   "title": "Utförande av underhållsbeläggning varm i Stockholms län (AB län) 1",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-05-13",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "e57785e0-10b6-4c95-ad92-37be70193a07",
+   "estimated": 150000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/328606-2026",
+   "winners": [
+    "Peab Asfalt AB",
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "556793-1638",
+    "556098-8122",
+    "556302-3307"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "Skanska Industrial Solutions AB",
+    "Peab Asfalt AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    22878812,
+    23200137,
+    25131088,
+    25204330,
+    25535900,
+    25950737,
+    26876275,
+    26895309,
+    26963034,
+    27951652,
+    28935878,
+    30276029,
+    30882353,
+    30926630,
+    32614176,
+    32768901,
+    34749822,
+    35232085,
+    35725750,
+    35765536,
+    36920500,
+    38838152,
+    40973053,
+    42311362
+   ],
+   "currency": "SEK",
+   "value": 165038258,
+   "offers": 4,
+   "decided": "2026-02-24",
+   "signed": "2021-03-13",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "323624-2026",
+   "title": "Beläggnings- och anläggningsarbeten",
+   "buyer": "Tranås kommun",
+   "city": "TRANÅS",
+   "published": "2026-05-12",
+   "cpv": [
+    "45000000",
+    "45233220",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228"
+   ],
+   "type": "can-standard",
+   "procedure": "ebd83be8-03fd-47a6-a602-22387b3bf68a",
+   "estimated": 75000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/323624-2026",
+   "winners": [
+    "Peab Asfalt AB",
+    "JLB Mark&Asfalt",
+    "Sandahls Grus & Asfalt Aktiebolag"
+   ],
+   "winnerIds": [
+    "5563023307",
+    "5560988122",
+    "5569150286",
+    "5564216181"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "JLB Mark&Asfalt",
+    "Sandahls Grus & Asfalt Aktiebolag"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 75000000,
+   "offers": 4,
+   "decided": "2025-03-14",
+   "signed": "2025-04-03",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "320159-2026",
+   "title": "Beläggningstjänster i Härryda kommun",
+   "buyer": "Härryda kommun",
+   "city": "MÖLNLYCKE",
+   "published": "2026-05-11",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "1b9b041d-3281-45e5-88de-af0a632a5c45",
+   "estimated": 60000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/320159-2026",
+   "winners": [
+    "Veidekke Asfalt AB",
+    "Skanska Industrial Solutions AB",
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "5568165350",
+    "5562153865",
+    "5563023307",
+    "5566551338",
+    "5567689848",
+    "5564216181",
+    "5592702616",
+    "5567931638",
+    "5560988122"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "VästMark Entreprenad AB",
+    "Mark & Energibyggarna i Göteborg Aktiebolag",
+    "NCC Industry Aktiebolag",
+    "Veidekke Asfalt AB",
+    "Svevia AB (publ)",
+    "Sandahls Grus & Asfalt Aktiebolag",
+    "Västsvensk Markservice AB",
+    "Skanska Industrial Solutions AB",
+    "Peab Asfalt AB"
+   ],
+   "bids": [
+    60000000,
+    60000000
+   ],
+   "currency": "SEK",
+   "value": 110000000,
+   "offers": 9,
+   "decided": "2026-04-16",
+   "signed": "2026-05-05",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "303644-2026",
+   "title": "Utförande av underhållsbeläggning varm i Stockholms län (AB län) 2",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-05-04",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "c8094b24-9cc0-4081-8ec4-67c0d81bfe8c",
+   "estimated": 150000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/303644-2026",
+   "winners": [
+    "Skanska Industrial Solutions AB",
+    "NCC Industry Aktiebolag",
+    "Svevia AB (publ)",
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "556098-8122",
+    "556793-1638",
+    "556302-3307"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    17965925,
+    17965925,
+    17965925,
+    19344659,
+    20541107,
+    20774056,
+    21734013,
+    23759135,
+    24068838,
+    24618912,
+    25975006,
+    27256309,
+    27256309,
+    27961975,
+    29157773,
+    29563121,
+    30088068,
+    30780156,
+    31526490,
+    36320646
+   ],
+   "currency": "SEK",
+   "value": 121495538,
+   "offers": 4,
+   "decided": "2026-03-10",
+   "signed": "2026-03-25",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "294838-2026",
+   "title": "Beläggning av gator och vägar - tankbeläggning och massabeläggning",
+   "buyer": "Region Gotland",
+   "city": "Visby",
+   "published": "2026-04-29",
+   "cpv": [
+    "45233000",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "6cf4b858-6c1b-4f80-81c9-119ee37933fd",
+   "estimated": 110000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/294838-2026",
+   "winners": [
+    "Nybergs Entreprenad AB",
+    "Väg &amp; Byggnadsgrus på Gotland AB",
+    "Svevia AB"
+   ],
+   "winnerIds": [
+    "556222-1845",
+    "556768-9848",
+    "556576-7000"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Nybergs Entreprenad AB",
+    "Svevia AB",
+    "Väg &amp; Byggnadsgrus på Gotland AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 150000000,
+   "offers": 2,
+   "decided": "2026-04-07",
+   "signed": "2026-04-24",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "274329-2026",
+   "title": "Utförande av underhållsbeläggning Varm Gotlands län (I län)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-04-22",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "f918d5fc-b4ff-4567-a75b-c6af2dbef543",
+   "estimated": 62000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/274329-2026",
+   "winners": [
+    "Nybergs Entreprenad Aktiebolag"
+   ],
+   "winnerIds": [
+    "556222-1845"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Nybergs Entreprenad Aktiebolag"
+   ],
+   "bids": [
+    51102838
+   ],
+   "currency": "SEK",
+   "value": 59380301,
+   "offers": 1,
+   "decided": "2026-02-27",
+   "signed": "2026-03-12",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "250619-2026",
+   "title": "För utförande av halvvarm massabeläggning och avvattning i Uppsala län 2026-2027",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-04-13",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "e36e58e0-b94d-4041-afc9-d119ff722f58",
+   "estimated": 81000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/250619-2026",
+   "winners": [
+    "GOODWAY Entreprenad AB"
+   ],
+   "winnerIds": [
+    "559143-1530",
+    "556098-8122",
+    "556768-9848"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "GOODWAY Entreprenad AB",
+    "Peab Asfalt AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 66553071,
+   "offers": 3,
+   "decided": "2026-02-12",
+   "signed": "2026-02-26",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "248622-2026",
+   "title": "För utförande av varmmassabeläggning i Uppsala län 2026-2027",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-04-13",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "165fce20-4683-4bd5-8716-fec1560fc57c",
+   "estimated": 33000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/248622-2026",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556768-9848",
+    "556793-1638",
+    "556098-8122"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Svevia AB (publ)",
+    "Skanska Industrial Solutions AB",
+    "Peab Asfalt AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 28539330,
+   "offers": 4,
+   "decided": "2026-02-25",
+   "signed": "2026-03-11",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "250326-2026",
+   "title": "För utförande av varmmassabeläggning i Södermanlands län 2026-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-04-13",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "1d7a37a9-12f2-40c2-b555-fd9bcbb97cf0",
+   "estimated": 48000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/250326-2026",
+   "winners": [
+    "Asfaltsgruppen Sverige AB"
+   ],
+   "winnerIds": [
+    "556076-6403",
+    "556302-3307",
+    "556793-1638",
+    "556768-9848",
+    "556098-8122"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Asfaltsgruppen Sverige AB",
+    "NCC Industry Aktiebolag",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (publ)",
+    "Peab Asfalt AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 37771510,
+   "offers": 5,
+   "decided": "2026-02-25",
+   "signed": "2026-03-13",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "249600-2026",
+   "title": "Ramavtal Vinterväghållning - fordon och förare till en sopsaltningsgrupp",
+   "buyer": "Uppsala kommun",
+   "city": "UPPSALA",
+   "published": "2026-04-13",
+   "cpv": [
+    "45233141",
+    "77314000",
+    "90620000"
+   ],
+   "type": "can-standard",
+   "procedure": "d2ffa861-d2b5-4fb6-8c0a-1e920953770f",
+   "estimated": 5000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/249600-2026",
+   "winners": [
+    "Mellansvenska Logistiktransporter AB"
+   ],
+   "winnerIds": [
+    "5590593512",
+    "7176007990",
+    "5566171210",
+    "5565686721",
+    "5590755897",
+    "5592684483",
+    "7164225786",
+    "5563963312",
+    "5566249867"
+   ],
+   "winnerSize": "small",
+   "tenderers": [
+    "Kabelgruppen & Markgruppen i Uppsala AB",
+    "Upplands Schakt Ek Förening",
+    "Mellansvenska Logistiktransporter AB",
+    "Peab Anläggning AB",
+    "Mantén Sweden AB",
+    "MCA Entreprenad Uppland AB",
+    "Maskinringen Mälardalen Ekonomisk förening",
+    "Trädgårdsanläggare Hallblom AB",
+    "Binab Entreprenad AB"
+   ],
+   "bids": [
+    5000000
+   ],
+   "currency": "SEK",
+   "value": 5000000,
+   "offers": 9,
+   "decided": "2026-03-25",
+   "signed": "2026-04-09",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "235591-2026",
+   "title": "Vinterväghållning, Habo kommun",
+   "buyer": "Habo kommun",
+   "city": "HABO",
+   "published": "2026-04-07",
+   "cpv": [
+    "45233141",
+    "90600000",
+    "90620000"
+   ],
+   "type": "can-standard",
+   "procedure": "4b3f3388-2479-46d2-8d8d-294a50133937",
+   "estimated": 15000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/235591-2026",
+   "winners": [
+    "Hakarp Jord & Entreprenad AB",
+    "MEGHA Martin Enell Gräv Hyvel AB",
+    "Transportaktiebolaget i Jönköping",
+    "J.K. Entreprenad i Brandstorp AB",
+    "Habo Last & Gräv AB",
+    "CJ lantbruk o skog",
+    "Borgedahls Entreprenad AB"
+   ],
+   "winnerIds": [
+    "7802135934",
+    "5568300064",
+    "5590964127",
+    "5568416860",
+    "5567673305",
+    "5590446802",
+    "7612095914",
+    "5566590971",
+    "9804031996",
+    "6607255970",
+    "5569982175"
+   ],
+   "winnerSize": "small",
+   "tenderers": [
+    "Ulf Östman Träd & Maskin",
+    "Hakarp Jord & Entreprenad AB",
+    "Ecent AB",
+    "MEGHA Martin Enell Gräv Hyvel AB",
+    "Transportaktiebolaget i Jönköping",
+    "J.K. Entreprenad i Brandstorp AB",
+    "Kronogården lantbruk & entreprenad",
+    "Habo Last & Gräv AB",
+    "E. Hagwall Entreprenad",
+    "CJ lantbruk o skog",
+    "Borgedahls Entreprenad AB"
+   ],
+   "bids": [
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000,
+    1000000
+   ],
+   "currency": "SEK",
+   "value": 15000000,
+   "offers": 11,
+   "decided": "2026-03-13",
+   "signed": "2026-03-13",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "218415-2026",
+   "title": "5341_3378_8670 Gottorps Allé mfl",
+   "buyer": "Fastighets- och gatukontoret (FGK)",
+   "city": "Malmö",
+   "published": "2026-03-30",
+   "cpv": [
+    "45000000",
+    "45112000",
+    "45112500",
+    "45112711",
+    "45233100",
+    "45233130",
+    "45233140",
+    "45233228",
+    "45233330",
+    "45236000",
+    "45262300",
+    "45316100",
+    "45332200",
+    "77310000"
+   ],
+   "type": "can-standard",
+   "procedure": "376d65a1-2c9e-4a59-bb6b-e1b4435f7603",
+   "estimated": 70000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/218415-2026",
+   "winners": [
+    "Anläggning & Kabel Entreprenad i Malmö AB"
+   ],
+   "winnerIds": [
+    "559331-7315",
+    "556524-1337",
+    "556033-9086",
+    "556613-4929",
+    "556764-3498"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Infrakraft Malmö AB",
+    "Jonab Anläggnings AB",
+    "Skanska Sverige AB",
+    "NCC Sverige AB",
+    "Anläggning & Kabel Entreprenad i Malmö AB"
+   ],
+   "bids": [
+    59700000,
+    61646552,
+    61911000,
+    64943000,
+    67794741
+   ],
+   "currency": "SEK",
+   "value": 59700000,
+   "offers": 5,
+   "decided": "2026-03-11",
+   "signed": "2026-03-25",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "211885-2026",
+   "title": "Utförande av Beläggning Varm/halvvarm massa inom BD-län, väg 392, 835",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-03-27",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "35bb317d-4e7a-4ce7-8556-35675f5e053b",
+   "estimated": 70000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/211885-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556768-9848",
+    "559046-5315",
+    "556704-4028"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Svevia AB (publ)",
+    "Arctic Infra AB",
+    "ABL i Boden AB"
+   ],
+   "bids": [
+    62997000,
+    68039182,
+    69768573,
+    70015000
+   ],
+   "currency": "SEK",
+   "value": 62997000,
+   "offers": 4,
+   "decided": "2026-03-10",
+   "signed": "2026-03-25",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "214094-2026",
+   "title": "För utförande av halvvarm beläggning Dalarnas län 2026",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-03-27",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "541c62d8-40f2-4e7e-9e23-a03db7fa61d9",
+   "estimated": 20000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/214094-2026",
+   "winners": [
+    "GOODWAY Entreprenad AB"
+   ],
+   "winnerIds": [
+    "559143-1530",
+    "556302-3307"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "GOODWAY Entreprenad AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    34983737,
+    34983737
+   ],
+   "currency": "SEK",
+   "value": 34983737,
+   "offers": 2,
+   "decided": "2026-02-12",
+   "signed": "2026-02-26",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "213027-2026",
+   "title": "För utförande av halvvarm beläggning Dalarnas län 2026",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-03-27",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "541c62d8-40f2-4e7e-9e23-a03db7fa61d9",
+   "estimated": 20000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/213027-2026",
+   "winners": [
+    "GOODWAY Entreprenad AB"
+   ],
+   "winnerIds": [
+    "559143-1530",
+    "556302-3307"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "GOODWAY Entreprenad AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    34983737,
+    34983737
+   ],
+   "currency": "SEK",
+   "value": 34983737,
+   "offers": 2,
+   "decided": "2026-02-12",
+   "signed": "2026-02-26",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "209104-2026",
+   "title": "Beläggningsarbeten Lidköpings kommun",
+   "buyer": "Lidköpings kommun",
+   "city": "LIDKÖPING",
+   "published": "2026-03-26",
+   "cpv": [
+    "45000000",
+    "45233130",
+    "45233139",
+    "45233140",
+    "45233142",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233250",
+    "45233251",
+    "50230000"
+   ],
+   "type": "can-standard",
+   "procedure": "ce96dd94-1bc0-4d5a-a5ed-f4fda236e8f0",
+   "estimated": 120000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/209104-2026",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "5560988122",
+    "5564216181",
+    "5567931638"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Sandahls Grus & Asfalt Aktiebolag",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [
+    120000000,
+    120000000,
+    120000000,
+    120000000,
+    120000000,
+    120000000
+   ],
+   "currency": "SEK",
+   "value": 12000000,
+   "offers": 3,
+   "decided": "2026-03-02",
+   "signed": "2026-03-19",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "208511-2026",
+   "title": "Utförande av Beläggning Varm/halvvarm massa inom BD-län, väg 94 och 650",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-03-26",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "ef24ffc9-ae73-4a8b-89dc-08643f81e832",
+   "estimated": 68500000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/208511-2026",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556098-8122",
+    "556704-4028",
+    "556768-9848",
+    "559046-5315"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "ABL i Boden AB",
+    "Svevia AB (publ)",
+    "Arctic Infra AB"
+   ],
+   "bids": [
+    56345663,
+    59535145,
+    61380000,
+    61533934,
+    63326000
+   ],
+   "currency": "SEK",
+   "value": 56345663,
+   "offers": 5,
+   "decided": null,
+   "signed": "2026-03-16",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "198613-2026",
+   "title": "Mindre markarbeten, drift och underhåll inkl jour",
+   "buyer": "Huddinge kommun",
+   "city": "Huddinge",
+   "published": "2026-03-23",
+   "cpv": [
+    "45000000",
+    "45233141",
+    "45233220",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "5dc2c70d-b2fd-4728-bab4-578eccc0678c",
+   "estimated": 100000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/198613-2026",
+   "winners": [],
+   "winnerIds": [],
+   "winnerSize": null,
+   "tenderers": [],
+   "bids": [],
+   "currency": "SEK",
+   "value": 100000000,
+   "offers": 4,
+   "decided": null,
+   "signed": null,
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "175087-2026",
+   "title": "Ramavtal Anläggningsarbeten",
+   "buyer": "Umeå kommun",
+   "city": "Umeå",
+   "published": "2026-03-13",
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45111000",
+    "45112000",
+    "45113000",
+    "45200000",
+    "45230000",
+    "45233220",
+    "45300000"
+   ],
+   "type": "can-standard",
+   "procedure": "8538637f-4015-46f5-876e-62322c00c131",
+   "estimated": 120000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/175087-2026",
+   "winners": [
+    "Bygg i Mark AC AB",
+    "GRK Sverige ab",
+    "Kaj Johanssons Åkeri Aktiebolag",
+    "Terranor AB",
+    "Umeå Mark &amp; VA AB"
+   ],
+   "winnerIds": [
+    "559096-5249",
+    "559474-0317",
+    "556859-2918",
+    "556144-1428",
+    "556302-3307",
+    "559124-6797",
+    "559185-9029",
+    "556651-6380",
+    "556881-7422",
+    "556508-6583"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Bygg i Mark AC AB",
+    "Contractor Mark i Umeå AB",
+    "GRK Sverige ab",
+    "Kaj Johanssons Åkeri Aktiebolag",
+    "NCC Industry",
+    "Nyab Infrastruktur Ab",
+    "Terranor AB",
+    "Umeå Entreprenad AB",
+    "Umeå Mark &amp; VA AB",
+    "Veidekke Entreprenad AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 400000000,
+   "offers": 8,
+   "decided": "2026-01-08",
+   "signed": "2026-02-27",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "168086-2026",
+   "title": "Utförande av Beläggning Varm/halvvarm massa inom AC-län, väg E4, 768, 769",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-03-11",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "28f00a4c-bac4-44ba-8d58-bfdea16140be",
+   "estimated": 76000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/168086-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "556302-3307",
+    "556098-8122",
+    "556793-1638",
+    "559143-1530"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB",
+    "GOODWAY Entreprenad AB"
+   ],
+   "bids": [
+    77343000,
+    78799320,
+    81639654,
+    82403073,
+    91139942
+   ],
+   "currency": "SEK",
+   "value": 77343000,
+   "offers": 5,
+   "decided": "2026-02-23",
+   "signed": "2026-03-09",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "167632-2026",
+   "title": "Ramavtal beläggnings- och anläggningsarbeten Nordmaling",
+   "buyer": "Umeå kommun",
+   "city": "Umeå",
+   "published": "2026-03-11",
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45111000",
+    "45112000",
+    "45113000",
+    "45200000",
+    "45230000",
+    "45233220",
+    "45300000"
+   ],
+   "type": "can-standard",
+   "procedure": "f7f7123e-35ef-4d84-889c-17453dcaff57",
+   "estimated": 40000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/167632-2026",
+   "winners": [
+    "Svevia AB"
+   ],
+   "winnerIds": [
+    "559474-0317",
+    "556859-2918",
+    "556144-1428",
+    "556302-3307",
+    "556098-8122",
+    "559281-9477",
+    "556768-9848"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Contractor Mark i Umeå AB",
+    "GRK Sverige ab",
+    "Kaj Johanssons Åkeri Aktiebolag",
+    "NCC Industry",
+    "PEAB Asfalt AB",
+    "Sjölunds Spår o Mark AB",
+    "Svevia AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 70000000,
+   "offers": 7,
+   "decided": "2026-02-16",
+   "signed": "2026-03-02",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "162437-2026",
+   "title": "Avvattning och mindre underhållsåtgärder inom Stockholms län (AB län) Norra",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-03-09",
+   "cpv": [
+    "45233229",
+    "45233250"
+   ],
+   "type": "can-standard",
+   "procedure": "d99516b0-c41d-420c-ae30-d6c8901242cd",
+   "estimated": 100000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/162437-2026",
+   "winners": [
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "559185-9029",
+    "559388-1658",
+    "559112-8623",
+    "559143-1530",
+    "556568-6721"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "Terranor AB (publ)",
+    "Presis Vägdrift AB",
+    "E&K Trafiksäkerhet AB",
+    "GOODWAY Entreprenad AB",
+    "Peab Anläggning AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 16489230,
+   "offers": 6,
+   "decided": "2026-02-09",
+   "signed": "2026-02-28",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "157158-2026",
+   "title": "För utförande av halvvarm massabeläggning i Gävleborgs län 2026",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-03-06",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "1359cf13-6ab3-48bf-8d68-ab57b409c557",
+   "estimated": 35000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/157158-2026",
+   "winners": [
+    "GOODWAY Entreprenad AB"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "559143-1530",
+    "556098-8122",
+    "556768-9848"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "GOODWAY Entreprenad AB",
+    "Peab Asfalt AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    55341599,
+    55341599,
+    55341599,
+    55341599
+   ],
+   "currency": "SEK",
+   "value": 55341599,
+   "offers": 4,
+   "decided": "2026-02-10",
+   "signed": "2026-03-02",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "153302-2026",
+   "title": "Utförande av Beläggning Varmmassa inom Y-län, 2 grupper",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-03-05",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "0e856e11-3e13-46c9-9ec0-6c0562bf8335",
+   "estimated": 50000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/153302-2026",
+   "winners": [
+    "Skanska Industrial Solutions AB",
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556793-1638",
+    "556302-3307",
+    "556098-8122"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Skanska Industrial Solutions AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB"
+   ],
+   "bids": [
+    33440008,
+    36230673,
+    36535535,
+    36636826,
+    38337503,
+    38852942
+   ],
+   "currency": "SEK",
+   "value": 69975543,
+   "offers": 3,
+   "decided": "2026-02-16",
+   "signed": "2026-02-27",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "144758-2026",
+   "title": "Bärighetsåtgärder på väg 726 S.Stortjärn-Bygdsiljum och väg 791 Finnfors-Bastuträsk inom AC-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-03-02",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "f0758035-8da0-48b4-a608-6a561f255b66",
+   "estimated": 60000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/144758-2026",
+   "winners": [
+    "GOODWAY Entreprenad AB"
+   ],
+   "winnerIds": [
+    "559502-6419",
+    "556768-9848",
+    "559046-5315",
+    "556302-3307",
+    "559143-1530"
+   ],
+   "winnerSize": "small",
+   "tenderers": [
+    "Sundström Infra Sverige AB",
+    "Svevia AB (publ)",
+    "Arctic Infra AB",
+    "NCC Industry Aktiebolag",
+    "GOODWAY Entreprenad AB"
+   ],
+   "bids": [
+    21694256,
+    22900200,
+    24496951,
+    24808374,
+    29656000,
+    35882553,
+    38098700,
+    39888747,
+    42027926,
+    45703000
+   ],
+   "currency": "SEK",
+   "value": 57576809,
+   "offers": 5,
+   "decided": "2026-02-13",
+   "signed": "2026-02-26",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "144044-2026",
+   "title": "Utförande av beläggningsarbeten Halvvarm massa 733 Överklinten-Flarken, 736 Robertfors-Ultervattnet, 742 Ånäset-Flarken, 743 Kälen-Flarken inom Västerbottens län 3-åring",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-03-02",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "ab0c8603-a2bb-4bb3-a1df-5048bd85e0d2",
+   "estimated": 65000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/144044-2026",
+   "winners": [
+    "GOODWAY Entreprenad AB"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "559143-1530"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "GOODWAY Entreprenad AB"
+   ],
+   "bids": [
+    67922892,
+    74501000
+   ],
+   "currency": "SEK",
+   "value": 67922892,
+   "offers": 2,
+   "decided": "2026-02-13",
+   "signed": "2026-02-25",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "143972-2026",
+   "title": "Utförande av Beläggning Varm/halvvarm massa inom BD-län, väg 795, 796, 836",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-03-02",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "2211526c-a0fc-404c-91de-483743ff8dfa",
+   "estimated": 57500000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/143972-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    59823000
+   ],
+   "currency": "SEK",
+   "value": 59823000,
+   "offers": 1,
+   "decided": "2026-02-13",
+   "signed": "2026-02-26",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "143671-2026",
+   "title": "Utförande av Värmebeläggning inom Jämtlands län 2-åring",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-03-02",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "a507a10e-fff4-488e-be8e-93e16a606b43",
+   "estimated": 60000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/143671-2026",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556098-8122"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB"
+   ],
+   "bids": [
+    54515314,
+    78123701
+   ],
+   "currency": "SEK",
+   "value": 54515314,
+   "offers": 2,
+   "decided": "2026-02-02",
+   "signed": "2026-02-20",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "139829-2026",
+   "title": "För utförande av varmmassabeläggning i Gävleborgs län 2026-2027",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-27",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "53e3223a-f3df-4d65-be1a-762c70683b8d",
+   "estimated": 80000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/139829-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    59698310
+   ],
+   "currency": "SEK",
+   "value": 59698310,
+   "offers": 1,
+   "decided": "2026-01-27",
+   "signed": "2026-02-23",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "131024-2026",
+   "title": "Reinvestering Beläggning E4 Hörnefors – Stöcksjö",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-25",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "6ab958f0-e77b-416d-a2d5-20050a3e0dca",
+   "estimated": 250000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/131024-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    335906000
+   ],
+   "currency": "SEK",
+   "value": 335906000,
+   "offers": 1,
+   "decided": "2026-02-10",
+   "signed": "2026-02-23",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "133057-2026",
+   "title": "För utförande av varmmassabeläggning i Södermanlands län 2026-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-25",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "5fde20d9-80f0-471d-9b59-66e9db4d4f40",
+   "estimated": 70000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/133057-2026",
+   "winners": [
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "556098-8122"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "Peab Asfalt AB"
+   ],
+   "bids": [
+    68313120,
+    68313120
+   ],
+   "currency": "SEK",
+   "value": 68313120,
+   "offers": 2,
+   "decided": "2026-02-04",
+   "signed": "2026-02-19",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "124021-2026",
+   "title": "För utförande av tankbeläggning i Gävleborgs län 2026-2027",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-23",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "226a8302-5d73-4b94-a193-c23ad936aa2f",
+   "estimated": 48000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/124021-2026",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "556098-8122"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "Peab Asfalt AB"
+   ],
+   "bids": [
+    44444444
+   ],
+   "currency": "SEK",
+   "value": 44444444,
+   "offers": 2,
+   "decided": "2026-01-28",
+   "signed": "2026-02-17",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "125629-2026",
+   "title": "För utförande av varmmassabeläggning i Gävleborgs län 2026-2027",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-23",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "321dc407-e604-436b-9dd4-b775e9d60afd",
+   "estimated": 85000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/125629-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    69966666
+   ],
+   "currency": "SEK",
+   "value": 69666666,
+   "offers": 1,
+   "decided": "2026-02-04",
+   "signed": "2026-02-19",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "126164-2026",
+   "title": "För utförande av varmmassabeläggning i Värmlands län 2026-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-23",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "24e19ad5-f8f2-4cae-a140-affa67702664",
+   "estimated": 161000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/126164-2026",
+   "winners": [
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "556793-1638",
+    "556098-8122",
+    "556302-3307"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Skanska Industrial Solutions AB",
+    "Peab Asfalt AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    30890081,
+    53577000,
+    53677000
+   ],
+   "currency": "SEK",
+   "value": 138144091,
+   "offers": 3,
+   "decided": "2026-02-04",
+   "signed": "2026-02-18",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "122771-2026",
+   "title": "För utförande av varmmassabeläggning i Örebro län 2026-2027",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-20",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "76c82bdd-341f-45a2-bf64-bf83a97178ff",
+   "estimated": 57000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/122771-2026",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "556793-1638",
+    "556098-8122",
+    "556302-3307"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "Skanska Industrial Solutions AB",
+    "Peab Asfalt AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    57917334,
+    57917334,
+    57917334
+   ],
+   "currency": "SEK",
+   "value": 57917334,
+   "offers": 4,
+   "decided": "2026-02-04",
+   "signed": "2026-02-16",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "122275-2026",
+   "title": "Utförande av Beläggning Varm/halvvarm massa inom BD-län, väg 721, GC-väg och väg 725",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-20",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "a8c6ad80-6245-4c6b-8978-0398a1752972",
+   "estimated": 52500000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/122275-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "559124-6797",
+    "556302-3307",
+    "556704-4028"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "NYAB Infrastruktur AB",
+    "NCC Industry Aktiebolag",
+    "ABL i Boden AB"
+   ],
+   "bids": [
+    47841000,
+    57276000,
+    62527726
+   ],
+   "currency": "SEK",
+   "value": 47841000,
+   "offers": 3,
+   "decided": "2026-02-06",
+   "signed": "2026-02-18",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "122337-2026",
+   "title": "Utförande av Vägmarkeringar inom Västernorrlands län (Y)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-20",
+   "cpv": [
+    "45233221"
+   ],
+   "type": "can-standard",
+   "procedure": "99a03a67-ed1a-4799-8ad6-ac45c5cc8007",
+   "estimated": 80000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/122337-2026",
+   "winners": [
+    "Hot Mix Oy Finland"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "559036-3809",
+    "556520-7478",
+    "2318500-1",
+    "559062-1974"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "Cleanosol AB",
+    "Saferoad Services AB",
+    "Hot Mix Oy Finland",
+    "Gästrike Trafikmålning AB"
+   ],
+   "bids": [
+    50659240,
+    56868300,
+    69836040,
+    70366260,
+    87503000
+   ],
+   "currency": "SEK",
+   "value": 50659240,
+   "offers": 5,
+   "decided": "2024-12-20",
+   "signed": "2025-02-05",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "123402-2026",
+   "title": "Utförande av Vägmarkeringar inom Norrbottens län (BD)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-20",
+   "cpv": [
+    "45233221"
+   ],
+   "type": "can-standard",
+   "procedure": "61be5584-2bf5-4a5c-984b-bebf151c5037",
+   "estimated": 186000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/123402-2026",
+   "winners": [
+    "Hot Mix Oy Finland"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "559036-3809",
+    "556520-7478",
+    "2318500-1"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "Cleanosol AB",
+    "Saferoad Services AB",
+    "Hot Mix Oy Finland"
+   ],
+   "bids": [
+    73242000,
+    74401515,
+    92522490,
+    102574500
+   ],
+   "currency": "SEK",
+   "value": 73242000,
+   "offers": 4,
+   "decided": "2024-12-20",
+   "signed": "2025-01-01",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "122184-2026",
+   "title": "För utförande av varmmassabeläggning i Dalarnas län 2026-2027",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-20",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "18d9e34e-3d2d-4642-9d34-7ec07d45ac83",
+   "estimated": 72000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/122184-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556302-3307"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Peab Asfalt AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    59452602
+   ],
+   "currency": "SEK",
+   "value": 59452602,
+   "offers": 2,
+   "decided": "2026-02-04",
+   "signed": "2026-02-16",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "119599-2026",
+   "title": "För utförande av tankbeläggning i Värmlands län 2026-2027",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-19",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "4efcbae6-12bc-432c-be19-82608aabb78d",
+   "estimated": 21000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/119599-2026",
+   "winners": [
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556768-9848"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    26093444
+   ],
+   "currency": "SEK",
+   "value": 26093444,
+   "offers": 1,
+   "decided": "2026-01-29",
+   "signed": "2026-02-13",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "119848-2026",
+   "title": "Drift och underhåll av utemiljö, område A, Falu kommun",
+   "buyer": "Upphandlingscenter Falun Borlänge-regionen",
+   "city": "Ludvika",
+   "published": "2026-02-19",
+   "cpv": [
+    "45233000",
+    "45233141",
+    "77000000",
+    "77300000",
+    "77310000",
+    "77314000",
+    "77314100",
+    "77340000",
+    "77341000",
+    "77342000",
+    "90620000"
+   ],
+   "type": "can-standard",
+   "procedure": "9f94b63d-74ce-4043-b891-f1715605fda7",
+   "estimated": 60000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/119848-2026",
+   "winners": [
+    "Jain Trädgård AB"
+   ],
+   "winnerIds": [
+    "556837-4127",
+    "556759-9070",
+    "559270-3499"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Bäckebys entreprenad AB",
+    "Jain Trädgård AB",
+    "Svensk Markservice Svealand AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 120000000,
+   "offers": 3,
+   "decided": "2025-06-13",
+   "signed": "2025-06-13",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "114034-2026",
+   "title": "För utförande av tankbeläggning i Västmanlands län 2026-2027",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-18",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "94fc48eb-d616-49a4-ac0c-046356b7438b",
+   "estimated": 33000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/114034-2026",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556768-9848"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    26105980,
+    26105980
+   ],
+   "currency": "SEK",
+   "value": 26105980,
+   "offers": 2,
+   "decided": "2026-01-28",
+   "signed": "2026-02-10",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "109322-2026",
+   "title": "För utförande av tankbeläggning i Södermanlands län 2026-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-16",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "2e9dd8b7-1e50-4365-8fa4-7dd0414a3cfa",
+   "estimated": 50000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/109322-2026",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556768-9848"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    40999999,
+    40999999
+   ],
+   "currency": "SEK",
+   "value": 40999999,
+   "offers": 2,
+   "decided": "2026-01-28",
+   "signed": "2026-02-10",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "108830-2026",
+   "title": "Utförande av Beläggning Värme inom BD-län, Vuollerim-Jokkmokk väg 97",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-16",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "d5d2fa69-2b35-424a-8e5f-966cbe63866d",
+   "estimated": 45000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/108830-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556768-9848"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    62857167,
+    75034152
+   ],
+   "currency": "SEK",
+   "value": 62857167,
+   "offers": 2,
+   "decided": "2026-02-02",
+   "signed": "2026-02-12",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "110395-2026",
+   "title": "För utförande av varmmassabeläggning, i Dalarnas län 2026-2027",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-16",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "b51f8dbb-a26a-48f2-9edb-cf9d3834ec50",
+   "estimated": 112800000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/110395-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556302-3307"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Peab Asfalt AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    104649425,
+    104649425
+   ],
+   "currency": "SEK",
+   "value": 104649425,
+   "offers": 2,
+   "decided": "2026-01-26",
+   "signed": "2026-02-11",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "106111-2026",
+   "title": "För utförande av tankbeläggning i Örebro län 2026-2027",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-13",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "a7f7690e-d708-45d4-927b-220c194969d2",
+   "estimated": 35000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/106111-2026",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556768-9848"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    26093444
+   ],
+   "currency": "SEK",
+   "value": 45333333,
+   "offers": 2,
+   "decided": "2026-01-28",
+   "signed": "2026-02-10",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "106472-2026",
+   "title": "Utförande av Beläggning Varm massa inom Y-län, 1 grupp",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-13",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "6ff909b8-050f-4d83-8480-69c4a55e95b2",
+   "estimated": 140000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/106472-2026",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "559502-6419",
+    "556768-9848",
+    "556302-3307",
+    "559143-1530",
+    "556098-8122"
+   ],
+   "winnerSize": "sme",
+   "tenderers": [
+    "Sundström Infra Sverige AB",
+    "Svevia AB (publ)",
+    "NCC Industry Aktiebolag",
+    "GOODWAY Entreprenad AB",
+    "Peab Asfalt AB"
+   ],
+   "bids": [
+    140817385,
+    148473018,
+    149340000,
+    163797080,
+    169345799
+   ],
+   "currency": "SEK",
+   "value": 140817385,
+   "offers": 5,
+   "decided": "2026-01-30",
+   "signed": "2026-02-11",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "104939-2026",
+   "title": "Beläggningsarbeten Boxholm, Mjölby, Vadstena, Ödeshög",
+   "buyer": "Inköpssamverkan Motala",
+   "city": "Motala",
+   "published": "2026-02-13",
+   "cpv": [
+    "45230000",
+    "45233000",
+    "45233100",
+    "45233220",
+    "45233222",
+    "45233223"
+   ],
+   "type": "can-standard",
+   "procedure": "4278fdb5-861c-4a27-ad57-3db24f9eb8c6",
+   "estimated": 160000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/104939-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556076-6403",
+    "556915-0286",
+    "556302-3307",
+    "556098-8122",
+    "556793-1638",
+    "556768-9848"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Asfaltsgruppen Sverige AB",
+    "JLB Mark &amp; Asfalt AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 160000000,
+   "offers": 6,
+   "decided": "2026-01-16",
+   "signed": "2026-02-05",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "102711-2026",
+   "title": "Hantverkstjänster - Markarbeten (kvartersmark)",
+   "buyer": "Mölndals stad",
+   "city": "MÖLNDAL",
+   "published": "2026-02-12",
+   "cpv": [
+    "45112000",
+    "45112700",
+    "45112710",
+    "45232451",
+    "45232452",
+    "45233200",
+    "45233222",
+    "45233228",
+    "45233250",
+    "45236000",
+    "45342000",
+    "77310000"
+   ],
+   "type": "can-standard",
+   "procedure": "99b0a7d2-931c-4452-884b-a47eba129917",
+   "estimated": 92000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/102711-2026",
+   "winners": [
+    "HTE Produktion AB",
+    "Göteborgs Väg- och Anläggningsbyrå AB",
+    "LJ mark & anläggningar AB",
+    "Lilleby Entreprenad AB"
+   ],
+   "winnerIds": [
+    "5566376967",
+    "5561561795",
+    "5564011376",
+    "5562912856",
+    "5592702616",
+    "5566391842",
+    "5567419980",
+    "5561069872",
+    "5565686721",
+    "5566570502",
+    "5567243018",
+    "5564633187",
+    "5564207818",
+    "5569169948"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "HTE Produktion AB",
+    "Göteborgs Väg- och Anläggningsbyrå AB",
+    "klangs gräv och schakt ab",
+    "LJ mark & anläggningar AB",
+    "Västsvensk Markservice AB",
+    "Mark & Miljö Väst AB",
+    "Letf AB",
+    "Anläggningsbolaget Väst AB",
+    "Peab Anläggning AB",
+    "Västkustens Anläggnings AB",
+    "Billström Riemer Andersson Mark AB",
+    "Lilleby Entreprenad AB",
+    "Göteborgs Mark o Trädgård AB",
+    "ST Mark & Trädgård Aktiebolag"
+   ],
+   "bids": [
+    92000000
+   ],
+   "currency": "SEK",
+   "value": 92000000,
+   "offers": 14,
+   "decided": "2025-09-18",
+   "signed": "2026-02-10",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "72173-2026",
+   "title": "Utförande av Beläggning Varm/halvvarm massa inom BD-län, väg 394",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-02-02",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "e28ed8e5-ac1a-41e2-9cec-deaf10961e4e",
+   "estimated": 67000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/72173-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "556302-3307",
+    "559046-5315",
+    "556704-4028",
+    "559124-6797"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "NCC Industry Aktiebolag",
+    "Arctic Infra AB",
+    "ABL i Boden AB",
+    "NYAB Infrastruktur AB"
+   ],
+   "bids": [
+    61949108,
+    68884000,
+    69318000,
+    70908794,
+    74894000
+   ],
+   "currency": "SEK",
+   "value": 61949108,
+   "offers": 5,
+   "decided": "2026-01-16",
+   "signed": "2026-01-29",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "66271-2026",
+   "title": "Ramavtal Beläggningsarbeten och anläggningsarbeten",
+   "buyer": "Umeå kommun",
+   "city": "Umeå",
+   "published": "2026-01-29",
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45111000",
+    "45112000",
+    "45113000",
+    "45200000",
+    "45230000",
+    "45233220",
+    "45300000"
+   ],
+   "type": "can-standard",
+   "procedure": "680e92ba-211c-4301-9c15-66c7c5540a3d",
+   "estimated": 160000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/66271-2026",
+   "winners": [
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556793-1638"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "NCC Industry",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 400000000,
+   "offers": 2,
+   "decided": "2025-12-18",
+   "signed": "2025-12-18",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "44342-2026",
+   "title": "För utförande av värmebeläggning i Dalarnas län 2026-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-01-21",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "e7991a5f-c353-43d2-8f09-6e58dc0e070b",
+   "estimated": 45000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/44342-2026",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556768-9848",
+    "556302-3307"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Svevia AB (publ)",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    1,
+    29000000,
+    29081652
+   ],
+   "currency": "SEK",
+   "value": 29081652,
+   "offers": 3,
+   "decided": "2025-12-16",
+   "signed": "2026-01-16",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "27174-2026",
+   "title": "NDS E-411 Starkströmmen",
+   "buyer": "Exploateringskontoret",
+   "city": "Stockholm",
+   "published": "2026-01-15",
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45232400",
+    "45232411",
+    "45232420",
+    "45232440",
+    "45232453",
+    "45233124",
+    "45233125",
+    "45233127",
+    "45233129",
+    "45233130",
+    "45233161",
+    "45233162",
+    "45233224",
+    "45233260"
+   ],
+   "type": "can-standard",
+   "procedure": "709a900f-db69-4cf5-b56b-75a14baeb318",
+   "estimated": 50000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/27174-2026",
+   "winners": [
+    "Anläggningsbolaget Öst AB"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "556179-6151",
+    "556874-8668",
+    "556033-9086",
+    "556568-6721",
+    "556428-5822",
+    "559202-9168",
+    "556045-2103",
+    "556431-8458"
+   ],
+   "winnerSize": "small",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "Marbit Aktiebolag",
+    "Anläggningsbolaget Öst AB",
+    "Skanska Sverige AB",
+    "Peab Anläggning AB",
+    "Järfälla VA- & Byggentreprenad Aktiebolag",
+    "NYAB Mälardalen AB",
+    "JM AB",
+    "SVEAB Anläggning AB"
+   ],
+   "bids": [
+    55273400
+   ],
+   "currency": "SEK",
+   "value": 55273400,
+   "offers": 9,
+   "decided": "2025-12-04",
+   "signed": "2026-01-09",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "27529-2026",
+   "title": "För utförande av värmebeläggning i Värmlands län 2026-2027",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-01-15",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "e5edeac8-c44b-42c4-94ec-21a16c9dc7ea",
+   "estimated": 62000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/27529-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556768-9848",
+    "556302-3307"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Svevia AB (publ)",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    69855356,
+    69855356,
+    69855356
+   ],
+   "currency": "SEK",
+   "value": 69855356,
+   "offers": 3,
+   "decided": "2025-12-16",
+   "signed": "2026-01-09",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "18486-2026",
+   "title": "För utförande av varmmassabeläggning (reinvestering) i Södermanlands län 2026",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-01-12",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "be9ffacc-ed83-470e-84b5-3471d235e5a8",
+   "estimated": 55000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/18486-2026",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556768-9848",
+    "556793-1638",
+    "556302-3307"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Svevia AB (publ)",
+    "Skanska Industrial Solutions AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    48329848,
+    48329848,
+    48329848,
+    48329848
+   ],
+   "currency": "SEK",
+   "value": 48329848,
+   "offers": 4,
+   "decided": "2025-12-04",
+   "signed": "2025-12-16",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "17696-2026",
+   "title": "För utförande av värmebeläggning i Södermanlands län 2026-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-01-12",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "db6f045f-19d8-4e03-b9d9-74343b1b98ed",
+   "estimated": 45000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/17696-2026",
+   "winners": [
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "556302-3307",
+    "556098-8122"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB"
+   ],
+   "bids": [
+    38674120,
+    38674120,
+    38674120
+   ],
+   "currency": "SEK",
+   "value": 38673720,
+   "offers": 3,
+   "decided": "2025-12-17",
+   "signed": "2026-01-09",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "9895-2026",
+   "title": "Snöröjning och halkbekämpning på enskilda objekt",
+   "buyer": "Åre kommun",
+   "city": "JÄRPEN",
+   "published": "2026-01-08",
+   "cpv": [
+    "45233141",
+    "90620000"
+   ],
+   "type": "can-standard",
+   "procedure": "63c4d15e-fae8-4bc1-b136-6a0a630a7951",
+   "estimated": 2500000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/9895-2026",
+   "winners": [
+    "Axavia Sverige AB"
+   ],
+   "winnerIds": [
+    "5591671796",
+    "5566878855"
+   ],
+   "winnerSize": "sme",
+   "tenderers": [
+    "LoadEx AB",
+    "Axavia Sverige AB"
+   ],
+   "bids": [
+    2500000,
+    2500000
+   ],
+   "currency": "SEK",
+   "value": 2500000,
+   "offers": 2,
+   "decided": "2025-11-21",
+   "signed": "2025-12-08",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "6710-2026",
+   "title": "Asfaltsbeläggningar",
+   "buyer": "Jönköpings kommun",
+   "city": "JÖNKÖPING",
+   "published": "2026-01-07",
+   "cpv": [
+    "44113000",
+    "45233222",
+    "45233223"
+   ],
+   "type": "can-standard",
+   "procedure": "da47eaf6-2887-4a23-9d44-b82d7596a4de",
+   "estimated": 480000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/6710-2026",
+   "winners": [
+    "NCC Industry Aktiebolag",
+    "JLB Mark&Asfalt"
+   ],
+   "winnerIds": [
+    "5563023307",
+    "5564216181",
+    "5593649402",
+    "5565587879",
+    "5567931638",
+    "5569150286"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Sandahls Grus & Asfalt Aktiebolag",
+    "Asfaltbolaget Sverige AB",
+    "Topiro Entreprenad AB",
+    "Skanska Industrial Solutions AB",
+    "JLB Mark&Asfalt"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 270000000,
+   "offers": 5,
+   "decided": "2025-12-02",
+   "signed": "2026-01-05",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "854681-2025",
+   "title": "Beläggningsarbeten, Asfalt och Linjemålning",
+   "buyer": "Varbergs kommun",
+   "city": "VARBERG",
+   "published": "2025-12-22",
+   "cpv": [
+    "45233222",
+    "45233228"
+   ],
+   "type": "can-standard",
+   "procedure": "5abf142a-e2ac-4254-9cd3-ab5ab8ac28c2",
+   "estimated": 100000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/854681-2025",
+   "winners": [
+    "Sandahls Grus & Asfalt Aktiebolag",
+    "Skanska Industrial Solutions AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "5591437107",
+    "5563023307",
+    "5567931638",
+    "5560988122",
+    "5564216181"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Asfalt i Göteborg AB",
+    "NCC Industry Aktiebolag",
+    "Skanska Industrial Solutions AB",
+    "Peab Asfalt AB",
+    "Sandahls Grus & Asfalt Aktiebolag"
+   ],
+   "bids": [
+    100000000
+   ],
+   "currency": "SEK",
+   "value": 100000000,
+   "offers": 5,
+   "decided": "2024-08-26",
+   "signed": "2024-09-01",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "846793-2025",
+   "title": "För utförande av vägmarkeringar underhåll Örebrö län (T), Mellersta regionen",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-12-19",
+   "cpv": [
+    "45233221"
+   ],
+   "type": "can-standard",
+   "procedure": "eb787f2d-769d-4d2f-be93-82d02638a3df",
+   "estimated": 112000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/846793-2025",
+   "winners": [
+    "Saferoad Services AB"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "559036-3809",
+    "556520-7478",
+    "2318500-1",
+    "559062-1974"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "Cleanosol AB",
+    "Saferoad Services AB",
+    "Hot Mix Oy Finland",
+    "Gästrike Trafikmålning AB"
+   ],
+   "bids": [
+    60000000,
+    60000000,
+    60000000,
+    60000000,
+    60000000
+   ],
+   "currency": "SEK",
+   "value": 57695760,
+   "offers": 5,
+   "decided": "2025-11-21",
+   "signed": "2025-12-15",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "849986-2025",
+   "title": "För utförande av vägmarkeringar underhåll Västmanlands län (U), Mellersta regionen",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-12-19",
+   "cpv": [
+    "45233221"
+   ],
+   "type": "can-standard",
+   "procedure": "878da915-04bc-4dae-8796-7efd253221df",
+   "estimated": 80000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/849986-2025",
+   "winners": [
+    "Hot Mix Oy Finland"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "559036-3809",
+    "556520-7478",
+    "2318500-1",
+    "559062-1974"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Svevia AB (publ)",
+    "Cleanosol AB",
+    "Saferoad Services AB",
+    "Hot Mix Oy Finland",
+    "Gästrike Trafikmålning AB"
+   ],
+   "bids": [
+    50000000,
+    50000000,
+    50000000,
+    50000000,
+    50000000
+   ],
+   "currency": "SEK",
+   "value": 49350680,
+   "offers": 5,
+   "decided": "2025-11-17",
+   "signed": "2025-12-15",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "840370-2025",
+   "title": "Drift och underhåll av utemiljö, område A, Falu kommun",
+   "buyer": "Upphandlingscenter Falun Borlänge-regionen",
+   "city": "Ludvika",
+   "published": "2025-12-17",
+   "cpv": [
+    "45233000",
+    "45233141",
+    "77000000",
+    "77300000",
+    "77310000",
+    "77314000",
+    "77314100",
+    "77340000",
+    "77341000",
+    "77342000",
+    "90620000"
+   ],
+   "type": "can-standard",
+   "procedure": "9f94b63d-74ce-4043-b891-f1715605fda7",
+   "estimated": 60000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/840370-2025",
+   "winners": [
+    "Jain Trädgård AB"
+   ],
+   "winnerIds": [
+    "556837-4127",
+    "556759-9070",
+    "559270-3499"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Bäckebys entreprenad AB",
+    "Jain Trädgård AB",
+    "Svensk Markservice Svealand AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 120000000,
+   "offers": 3,
+   "decided": "2025-06-13",
+   "signed": "2025-06-13",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "804376-2025",
+   "title": "Ramavtal för mark- och beläggningsarbeten",
+   "buyer": "Huddinge kommun",
+   "city": "Huddinge",
+   "published": "2025-12-04",
+   "cpv": [
+    "45000000",
+    "45233222",
+    "45236000"
+   ],
+   "type": "can-standard",
+   "procedure": "7036d519-9b1b-49c9-84f4-aa766973f4ac",
+   "estimated": 620000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/804376-2025",
+   "winners": [],
+   "winnerIds": [],
+   "winnerSize": null,
+   "tenderers": [],
+   "bids": [],
+   "currency": "SEK",
+   "value": 620000000,
+   "offers": null,
+   "decided": null,
+   "signed": null,
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "797057-2025",
+   "title": "Vinterväghållning - Klippan 2025 (version 2)",
+   "buyer": "Klippans kommun",
+   "city": "KLIPPAN",
+   "published": "2025-12-02",
+   "cpv": [
+    "45233141",
+    "90620000",
+    "90630000"
+   ],
+   "type": "can-standard",
+   "procedure": "e5e3bac9-f3b2-4fb2-8515-a4259e753218",
+   "estimated": 18000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/797057-2025",
+   "winners": [
+    "Bröderna Arvidssons Maskintjänst AB",
+    "KMT AB",
+    "magnus maskin och schakt ab"
+   ],
+   "winnerIds": [
+    "5595012476",
+    "5567503247",
+    "5567017271",
+    "5568388580",
+    "304310978",
+    "5567495337"
+   ],
+   "winnerSize": "micro",
+   "tenderers": [
+    "Grön Fastighets Service i Skåne AB",
+    "Bröderna Arvidssons Maskintjänst AB",
+    "DACO Contractor AB",
+    "magnus maskin och schakt ab",
+    "UAB Corner Case Technologies",
+    "KMT AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 18000000,
+   "offers": 6,
+   "decided": "2025-10-21",
+   "signed": "2025-11-05",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "746144-2025",
+   "title": "För utförande av vägmarkeringar underhåll Uppsala län (C), Mellersta regionen",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-11-11",
+   "cpv": [
+    "45233221"
+   ],
+   "type": "can-standard",
+   "procedure": "80aac7c5-7c35-4d0b-9dcd-b7688ac4c5a2",
+   "estimated": 112000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/746144-2025",
+   "winners": [
+    "Saferoad Services AB"
+   ],
+   "winnerIds": [
+    "559062-1974",
+    "2318500-1",
+    "556520-7478",
+    "556768-9848",
+    "559036-3809"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Gästrike Trafikmålning AB",
+    "Hot Mix Oy Finland",
+    "Saferoad Services AB",
+    "Svevia AB (publ)",
+    "Cleanosol AB"
+   ],
+   "bids": [
+    60000000,
+    60000000,
+    60000000,
+    60000000,
+    60000000
+   ],
+   "currency": "SEK",
+   "value": 59839800,
+   "offers": 5,
+   "decided": "2025-10-21",
+   "signed": "2025-11-07",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "724359-2025",
+   "title": "Ramavtal mark- och beläggningsentreprenader",
+   "buyer": "Danderyds Kommun",
+   "city": "Djursholm",
+   "published": "2025-11-03",
+   "cpv": [
+    "45000000",
+    "45233222",
+    "45236000"
+   ],
+   "type": "can-standard",
+   "procedure": "82f7b3d6-7e19-446c-9fb6-4027c44463d0",
+   "estimated": 370000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/724359-2025",
+   "winners": [
+    "Lestra Entreprenad Sverige AB",
+    "Peab Asfalt AB",
+    "Asfaltsgruppen Sverige AB",
+    "Skanska Industrial Solutions AB",
+    "Ncc Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556855-3688",
+    "556098-8122",
+    "556076-6403",
+    "556793-1638",
+    "556302-3307"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Lestra Entreprenad Sverige AB",
+    "Peab Asfalt AB",
+    "Asfaltsgruppen Sverige AB",
+    "Skanska Industrial Solutions AB",
+    "Ncc Industry Aktiebolag"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 370000000,
+   "offers": 5,
+   "decided": "2025-09-12",
+   "signed": "2025-10-16",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "686412-2025",
+   "title": "Upprepad entreprenad Beläggning trottoar väg E45 Blattnicksele",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-10-17",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "845896b2-d5e9-4c8f-8c76-7cffaf629f25",
+   "estimated": 4379700,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/686412-2025",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [
+    4379700
+   ],
+   "currency": "SEK",
+   "value": 4379700,
+   "offers": 1,
+   "decided": "2025-09-25",
+   "signed": "2025-09-26",
+   "procedureType": "neg-wo-call",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "647696-2025",
+   "title": "Vägkantsklippning",
+   "buyer": "Region Gotland",
+   "city": "Visby",
+   "published": "2025-10-03",
+   "cpv": [
+    "45233229",
+    "77312000",
+    "77314000"
+   ],
+   "type": "can-standard",
+   "procedure": "d8acfdb5-4579-4aba-a24e-e2fc9ba369f2",
+   "estimated": 6000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/647696-2025",
+   "winners": [
+    "Gotlands Åkericentral AB"
+   ],
+   "winnerIds": [
+    "556086-2764",
+    "556388-3502",
+    "556568-6721",
+    "630501-3234"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Gotlands Åkericentral AB",
+    "Grävsnabben AB",
+    "Peab anläggning AB",
+    "SGR Service"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 7200000,
+   "offers": 4,
+   "decided": "2025-09-17",
+   "signed": "2025-10-01",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "544031-2025",
+   "title": "Asfalts- och markåterställningsarbeten",
+   "buyer": "Stockholm Vatten AB",
+   "city": "Bromma",
+   "published": "2025-08-20",
+   "cpv": [
+    "45112360",
+    "45233200",
+    "45233222",
+    "45233250"
+   ],
+   "type": "can-standard",
+   "procedure": "37c8dd1a-d3a4-4b2c-ae07-234d1d16b231",
+   "estimated": 235000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/544031-2025",
+   "winners": [
+    "Asfaltsgruppen Sverige AB",
+    "Bite Mark & Anläggning Sverige AB"
+   ],
+   "winnerIds": [
+    "556655-1338",
+    "556076-6403",
+    "556735-4187",
+    "556855-3688",
+    "559056-0610",
+    "556544-3552",
+    "556302-3307",
+    "559232-6804",
+    "559185-9029",
+    "556636-6877",
+    "556098-8122",
+    "556793-1638",
+    "556179-6151",
+    "559432-0136"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Sydbeläggningar AB",
+    "Asfaltsgruppen Sverige AB",
+    "Stockholms Markteknik AB",
+    "Lestra Entreprenad Sverige AB",
+    "J&S Markservice AB",
+    "Dipart Entreprenad AB",
+    "NCC Industry AB",
+    "Nässelgrundet Anläggning AB",
+    "Terranor",
+    "Bite Mark & Anläggning Sverige AB",
+    "Peab Asfalt AB",
+    "Skanska Sverige AB",
+    "Marbit Aktiebolag",
+    "Roadwayx AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 235000000,
+   "offers": 14,
+   "decided": "2024-12-03",
+   "signed": "2025-03-15",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "516178-2025",
+   "title": "Beläggningsarbeten och anläggningsarbeten i Lysekils kommun ver 2",
+   "buyer": "Lysekils kommun",
+   "city": "Lysekil",
+   "published": "2025-08-06",
+   "cpv": [
+    "45233000",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228"
+   ],
+   "type": "can-standard",
+   "procedure": "eceb777d-f092-4871-8962-c9ddc39ea35b",
+   "estimated": 90000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/516178-2025",
+   "winners": [
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "559143-7107",
+    "556302-3307",
+    "556098-8122",
+    "556793-1638"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Asfalt i Göteborg AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 90000000,
+   "offers": 4,
+   "decided": "2025-02-20",
+   "signed": "2025-02-20",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "505544-2025",
+   "title": "Drift och avhjälpande underhåll utemiljö",
+   "buyer": "Region Halland",
+   "city": "HALMSTAD",
+   "published": "2025-08-01",
+   "cpv": [
+    "45233141",
+    "90620000"
+   ],
+   "type": "can-standard",
+   "procedure": "15563956-0bc2-405e-8f67-86bd3d794454",
+   "estimated": 80000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/505544-2025",
+   "winners": [
+    "WEFIX Trädgård AB",
+    "Mark & Trädgård Skottorp AB",
+    "LPE Sverige AB"
+   ],
+   "winnerIds": [
+    "5565184925",
+    "5592703481",
+    "5568355399",
+    "5568780521"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "LPE Sverige AB",
+    "Trädgård & Markmiljö i Väst AB",
+    "WEFIX Trädgård AB",
+    "Mark & Trädgård Skottorp AB"
+   ],
+   "bids": [
+    15000000,
+    15000000,
+    15000000,
+    15000000
+   ],
+   "currency": "SEK",
+   "value": 80000000,
+   "offers": 1,
+   "decided": "2023-01-12",
+   "signed": "2023-02-02",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "475764-2025",
+   "title": "Vinterväghållning Ragunda kommun",
+   "buyer": "Ragunda kommun",
+   "city": "HAMMARSTRAND",
+   "published": "2025-07-21",
+   "cpv": [
+    "34143000",
+    "45233139",
+    "45233141",
+    "90620000",
+    "90630000"
+   ],
+   "type": "can-standard",
+   "procedure": "9a19828f-02ff-4b86-8d12-c7801b563a09",
+   "estimated": 16000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/475764-2025",
+   "winners": [
+    "Bröderna Alfredssons Markentreprenad AB",
+    "Axavia Sverige AB",
+    "Terranor AB"
+   ],
+   "winnerIds": [
+    "5567971774",
+    "5592384431",
+    "5591859029",
+    "5591974281",
+    "5566878855"
+   ],
+   "winnerSize": "micro",
+   "tenderers": [
+    "Bröderna Alfredssons Markentreprenad AB",
+    "Fredriks Maskin & Entreprenad AB",
+    "Terranor AB",
+    "Synerco AB",
+    "Axavia Sverige AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 16000000,
+   "offers": 5,
+   "decided": "2025-06-26",
+   "signed": "2025-07-10",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "464107-2025",
+   "title": "Beläggningsarbeten och anläggningsarbeten i VA SYDs medlemskommuner",
+   "buyer": "VA SYD",
+   "city": "Malmö",
+   "published": "2025-07-16",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "847f0422-c4ea-48b0-ac6c-febc5946b86b",
+   "estimated": 600000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/464107-2025",
+   "winners": [
+    "Skanska Industrial Solutions AB",
+    "Veidekke Asfalt AB"
+   ],
+   "winnerIds": [
+    "556793-1638",
+    "556655-1338"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Skanska Industrial Solutions AB",
+    "Veidekke Asfalt AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 800000000,
+   "offers": 2,
+   "decided": null,
+   "signed": "2025-07-10",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "428521-2025",
+   "title": "Beläggning Ramavtal",
+   "buyer": "Värmdö kommun",
+   "city": "Gustavsberg",
+   "published": "2025-07-02",
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45200000",
+    "45233000",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "b844551c-6e41-4b62-9a8e-f28bcebb4605",
+   "estimated": 60000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/428521-2025",
+   "winners": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556076-6403",
+    "556855-3688",
+    "556302-3307",
+    "556098-8122",
+    "559432-0136",
+    "556793-1638",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Roadwayx AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    80000000,
+    80000000,
+    80000000
+   ],
+   "currency": "SEK",
+   "value": 80000000,
+   "offers": 7,
+   "decided": "2025-04-09",
+   "signed": "2025-06-11",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "429214-2025",
+   "title": "Beläggning Ramavtal",
+   "buyer": "Värmdö kommun",
+   "city": "Gustavsberg",
+   "published": "2025-07-02",
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45200000",
+    "45233000",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "b844551c-6e41-4b62-9a8e-f28bcebb4605",
+   "estimated": 60000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/429214-2025",
+   "winners": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556076-6403",
+    "556855-3688",
+    "556302-3307",
+    "556098-8122",
+    "559432-0136",
+    "556793-1638",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Roadwayx AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    80000000,
+    80000000,
+    80000000
+   ],
+   "currency": "SEK",
+   "value": 80000000,
+   "offers": 7,
+   "decided": "2025-04-09",
+   "signed": "2025-06-11",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "425840-2025",
+   "title": "Beläggning Ramavtal",
+   "buyer": "Värmdö kommun",
+   "city": "Gustavsberg",
+   "published": "2025-07-02",
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45200000",
+    "45233000",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "b844551c-6e41-4b62-9a8e-f28bcebb4605",
+   "estimated": 60000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/425840-2025",
+   "winners": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556076-6403",
+    "556855-3688",
+    "556302-3307",
+    "556098-8122",
+    "559432-0136",
+    "556793-1638",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Roadwayx AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    80000000,
+    80000000,
+    80000000
+   ],
+   "currency": "SEK",
+   "value": 80000000,
+   "offers": 7,
+   "decided": "2025-04-09",
+   "signed": "2025-06-11",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "427026-2025",
+   "title": "Beläggning Ramavtal",
+   "buyer": "Värmdö kommun",
+   "city": "Gustavsberg",
+   "published": "2025-07-02",
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45200000",
+    "45233000",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "b844551c-6e41-4b62-9a8e-f28bcebb4605",
+   "estimated": 60000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/427026-2025",
+   "winners": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556076-6403",
+    "556855-3688",
+    "556302-3307",
+    "556098-8122",
+    "559432-0136",
+    "556793-1638",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Roadwayx AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    80000000,
+    80000000,
+    80000000
+   ],
+   "currency": "SEK",
+   "value": 80000000,
+   "offers": 7,
+   "decided": "2025-04-09",
+   "signed": "2025-06-11",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "426735-2025",
+   "title": "Beläggning Ramavtal",
+   "buyer": "Värmdö kommun",
+   "city": "Gustavsberg",
+   "published": "2025-07-02",
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45200000",
+    "45233000",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "b844551c-6e41-4b62-9a8e-f28bcebb4605",
+   "estimated": 60000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/426735-2025",
+   "winners": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556076-6403",
+    "556855-3688",
+    "556302-3307",
+    "556098-8122",
+    "559432-0136",
+    "556793-1638",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Roadwayx AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    80000000,
+    80000000,
+    80000000
+   ],
+   "currency": "SEK",
+   "value": 80000000,
+   "offers": 7,
+   "decided": "2025-04-09",
+   "signed": "2025-06-11",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "429571-2025",
+   "title": "Beläggning Ramavtal",
+   "buyer": "Värmdö kommun",
+   "city": "Gustavsberg",
+   "published": "2025-07-02",
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45200000",
+    "45233000",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "b844551c-6e41-4b62-9a8e-f28bcebb4605",
+   "estimated": 60000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/429571-2025",
+   "winners": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556076-6403",
+    "556855-3688",
+    "556302-3307",
+    "556098-8122",
+    "559432-0136",
+    "556793-1638",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Roadwayx AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    80000000,
+    80000000,
+    80000000
+   ],
+   "currency": "SEK",
+   "value": 80000000,
+   "offers": 7,
+   "decided": "2025-04-09",
+   "signed": "2025-06-11",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "427396-2025",
+   "title": "Beläggning Ramavtal",
+   "buyer": "Värmdö kommun",
+   "city": "Gustavsberg",
+   "published": "2025-07-02",
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45200000",
+    "45233000",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "b844551c-6e41-4b62-9a8e-f28bcebb4605",
+   "estimated": 60000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/427396-2025",
+   "winners": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556076-6403",
+    "556855-3688",
+    "556302-3307",
+    "556098-8122",
+    "559432-0136",
+    "556793-1638",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Asfaltsgruppen Sverige AB",
+    "Lestra Entreprenad Sverige AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Roadwayx AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [
+    80000000,
+    80000000,
+    80000000
+   ],
+   "currency": "SEK",
+   "value": 80000000,
+   "offers": 7,
+   "decided": "2025-04-09",
+   "signed": "2025-06-11",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "425564-2025",
+   "title": "Väg- och ytmarkeringar",
+   "buyer": "Inköpssamverkan Motala",
+   "city": "Motala",
+   "published": "2025-07-01",
+   "cpv": [
+    "44811000",
+    "45233221"
+   ],
+   "type": "can-standard",
+   "procedure": "0b842028-7a9d-4a4e-a17f-85cc0a1adec7",
+   "estimated": 5000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/425564-2025",
+   "winners": [
+    "Svevia AB"
+   ],
+   "winnerIds": [
+    "559036-3809",
+    "559062-1974",
+    "556520-7478",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Cleanosol AB",
+    "Gästrike Trafikmålning AB",
+    "Saferoad Services AB",
+    "Svevia AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 5000000,
+   "offers": 4,
+   "decided": "2025-05-06",
+   "signed": "2025-05-07",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "423475-2025",
+   "title": "Väg- och ytmarkeringar",
+   "buyer": "Inköpssamverkan Motala",
+   "city": "Motala",
+   "published": "2025-07-01",
+   "cpv": [
+    "44811000",
+    "45233221"
+   ],
+   "type": "can-standard",
+   "procedure": "0b842028-7a9d-4a4e-a17f-85cc0a1adec7",
+   "estimated": 5000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/423475-2025",
+   "winners": [
+    "Svevia AB"
+   ],
+   "winnerIds": [
+    "559036-3809",
+    "559062-1974",
+    "556520-7478",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Cleanosol AB",
+    "Gästrike Trafikmålning AB",
+    "Saferoad Services AB",
+    "Svevia AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 5000000,
+   "offers": 4,
+   "decided": "2025-05-06",
+   "signed": "2025-05-07",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "412008-2025",
+   "title": "Utförande av Beläggning i Åsele väg 92, 365, 945, 945.01 Västerbottens län (AC) 2 åring",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-06-26",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "763ae8de-59b5-4379-a4b2-242ef37c62b0",
+   "estimated": 66000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/412008-2025",
+   "winners": [
+    "GOODWAY Entreprenad AB"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556302-3307",
+    "556768-9848",
+    "559143-1530"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "Peab Asfalt AB",
+    "NCC Industry Aktiebolag",
+    "Svevia AB (publ)",
+    "GOODWAY Entreprenad AB"
+   ],
+   "bids": [
+    32972360.5,
+    32972360.5,
+    32972360.5,
+    32972360.5
+   ],
+   "currency": "SEK",
+   "value": 131889442,
+   "offers": 4,
+   "decided": "2025-05-19",
+   "signed": "2025-06-02",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "414316-2025",
+   "title": "Ramavtal gällande mark- och beläggning till Lumire och Luleå hamn",
+   "buyer": "Luleå kommun",
+   "city": "Luleå",
+   "published": "2025-06-26",
+   "cpv": [
+    "45233100",
+    "45233130",
+    "45233161",
+    "45233162",
+    "45233222",
+    "45332200"
+   ],
+   "type": "can-standard",
+   "procedure": "d83d4dab-cda2-4bd5-af72-0c375bb81485",
+   "estimated": 150000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/414316-2025",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "559124-6797",
+    "556302-3307",
+    "556098-8122",
+    "559219-0218",
+    "559417-8567"
+   ],
+   "winnerSize": "large",
+   "tenderers": [
+    "NYAB Infrastruktur AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Install Infra I Norr AB",
+    "Civil Works Nordic AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 150000000,
+   "offers": 5,
+   "decided": "2025-05-06",
+   "signed": "2025-05-23",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "407512-2025",
+   "title": "Vinterväghållning",
+   "buyer": "Tyresö kommun",
+   "city": "TYRESÖ",
+   "published": "2025-06-25",
+   "cpv": [
+    "34143000",
+    "45233141",
+    "90620000"
+   ],
+   "type": "can-standard",
+   "procedure": "e4ebaab0-2cdf-4c86-ada6-4caf86a3194f",
+   "estimated": 40000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/407512-2025",
+   "winners": [
+    "Bellmans Åkeri & Entreprenad AB"
+   ],
+   "winnerIds": [
+    "5564029006"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Bellmans Åkeri & Entreprenad AB"
+   ],
+   "bids": [
+    7081820
+   ],
+   "currency": "SEK",
+   "value": 42000000,
+   "offers": 1,
+   "decided": "2025-05-30",
+   "signed": "2025-06-13",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "378812-2025",
+   "title": "Beläggningsarbeten",
+   "buyer": "Upphandlingscenter Falun Borlänge-regionen",
+   "city": "Ludvika",
+   "published": "2025-06-12",
+   "cpv": [
+    "44113600",
+    "44113620",
+    "45233000",
+    "45233100",
+    "45233120",
+    "45233220",
+    "45233222",
+    "45233228",
+    "45233250"
+   ],
+   "type": "can-standard",
+   "procedure": "eb3f277f-5b59-4139-99a7-2d885310c3f7",
+   "estimated": 40000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/378812-2025",
+   "winners": [
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556098-8122",
+    "556793-1638"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 65000000,
+   "offers": 3,
+   "decided": "2025-05-02",
+   "signed": "2025-05-03",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "377054-2025",
+   "title": "Vinterväghållning Lekebergs kommun",
+   "buyer": "Lekebergs Kommun",
+   "city": "FJUGESTA",
+   "published": "2025-06-11",
+   "cpv": [
+    "45233141",
+    "90620000",
+    "90630000"
+   ],
+   "type": "can-standard",
+   "procedure": "781eaf4b-f633-4ccc-b7d9-ebe59b8365bb",
+   "estimated": 20000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/377054-2025",
+   "winners": [
+    "Maskinring Örebro Ek.För"
+   ],
+   "winnerIds": [
+    "7164531639"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Maskinring Örebro Ek.För"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 20000000,
+   "offers": 1,
+   "decided": "2025-04-09",
+   "signed": "2025-05-12",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "338523-2025",
+   "title": "Räckes- och beläggningsåtgärder, E4 Huskvarna-Vättersmålen, Utförandeentreprenad, Jönköpings län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-05-26",
+   "cpv": [
+    "34928310",
+    "45233222",
+    "45233280",
+    "45341000"
+   ],
+   "type": "can-standard",
+   "procedure": "c4906704-d4a1-4f43-a092-5de8c6457b3e",
+   "estimated": 270000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/338523-2025",
+   "winners": [
+    "Skanska Sverige AB"
+   ],
+   "winnerIds": [
+    "556508-6583",
+    "556033-9086",
+    "556768-9848"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Veidekke Entreprenad AB",
+    "Skanska Sverige AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 237648000,
+   "offers": 3,
+   "decided": "2025-05-08",
+   "signed": "2025-05-23",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "335484-2025",
+   "title": "Snöröjning och halkbekämpning 2025",
+   "buyer": "NORRA VÄSTMANLANDS KOMMUNALTEKNIKFÖRBUND",
+   "city": "FAGERSTA",
+   "published": "2025-05-23",
+   "cpv": [
+    "45233141",
+    "90620000",
+    "90630000",
+    "98341140"
+   ],
+   "type": "can-standard",
+   "procedure": "a26630af-e6f0-4eb6-878d-f84369a6d2aa",
+   "estimated": 16000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/335484-2025",
+   "winners": [
+    "m4 gruppen Aktiebolag",
+    "Peab Anläggning AB",
+    "Rå riv & entreprenad ab",
+    "Ulvsbo Maskin AB"
+   ],
+   "winnerIds": [
+    "5565686721",
+    "5567632459",
+    "5568378797",
+    "5566765631",
+    "5567878318"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Peab Anläggning AB",
+    "EHAB AB",
+    "Ulvsbo Maskin AB",
+    "Rå riv & entreprenad ab",
+    "m4 gruppen Aktiebolag"
+   ],
+   "bids": [
+    104900,
+    344000,
+    344000,
+    344000,
+    344000,
+    344000,
+    355100,
+    355100,
+    355100,
+    355100,
+    355100,
+    457000,
+    457000,
+    457000,
+    457000,
+    457000,
+    690000,
+    690000,
+    690000,
+    690000,
+    690000,
+    1049000,
+    1049000,
+    1049000,
+    1049000
+   ],
+   "currency": "SEK",
+   "value": 16000000,
+   "offers": 5,
+   "decided": "2025-03-31",
+   "signed": "2025-05-09",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "302783-2025",
+   "title": "Markskötsel - ver 2",
+   "buyer": "STIFTELSEN BOLLEBYGDS HYRESBOSTÄDER",
+   "city": "BOLLEBYGD",
+   "published": "2025-05-13",
+   "cpv": [
+    "45233141",
+    "77300000",
+    "77314000",
+    "90620000"
+   ],
+   "type": "can-standard",
+   "procedure": "4af1df9d-6fc7-4458-9974-6b6be65c7f5a",
+   "estimated": 11000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/302783-2025",
+   "winners": [
+    "Tranemo Trädgårdstjänst Aktiebolag"
+   ],
+   "winnerIds": [
+    "5565184925",
+    "5561778472",
+    "5592703481",
+    "5591653984",
+    "5568689383",
+    "5567419980"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "LPE Sverige AB",
+    "Tranemo Trädgårdstjänst Aktiebolag",
+    "Trädgård & Markmiljö i Väst AB",
+    "M.I.A.S. Entreprenad AB",
+    "Hedås Fastighetsservice AB",
+    "Letf AB"
+   ],
+   "bids": [
+    11000000,
+    11000000,
+    11000000,
+    11000000,
+    11000000,
+    11000000
+   ],
+   "currency": "SEK",
+   "value": 11000000,
+   "offers": 6,
+   "decided": "2025-04-11",
+   "signed": "2025-05-01",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "269164-2025",
+   "title": "För utförande av varmmassabeläggning i mellersta regionen, W-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-04-25",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "d21c9c92-59bd-46a2-b16e-25da29fd5954",
+   "estimated": 79000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/269164-2025",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 101856458,
+   "offers": 1,
+   "decided": "2025-03-11",
+   "signed": "2025-03-24",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "265172-2025",
+   "title": "Ny Återvinningscentral",
+   "buyer": "Nyköpings kommun",
+   "city": "Nyköping",
+   "published": "2025-04-24",
+   "cpv": [
+    "45000000",
+    "45111210",
+    "45111212",
+    "45213000",
+    "45213270",
+    "45233222",
+    "45262521"
+   ],
+   "type": "can-standard",
+   "procedure": "fd6d5297-092d-46e5-aa4f-407823ec4a98",
+   "estimated": 1,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/265172-2025",
+   "winners": [
+    "S M Entreprenad Aktiebolag"
+   ],
+   "winnerIds": [
+    "559148-0412",
+    "559020-5869",
+    "556613-4929",
+    "556099-9202",
+    "556193-9215",
+    "556311-1102"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Exclusive construction Sweden AB",
+    "Infracon Sverige AB",
+    "NCC Sverige AB",
+    "Peab Sverige AB",
+    "S M Entreprenad Aktiebolag",
+    "Total Entreprenad i Motala AB"
+   ],
+   "bids": [
+    60383000
+   ],
+   "currency": "SEK",
+   "value": 60383000,
+   "offers": 6,
+   "decided": "2024-12-05",
+   "signed": "2024-12-06",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "265483-2025",
+   "title": "Ramavtal beläggningsarbeten",
+   "buyer": "Nyköpings kommun",
+   "city": "Nyköping",
+   "published": "2025-04-24",
+   "cpv": [
+    "44113620",
+    "45000000",
+    "45230000",
+    "45233000",
+    "45233222",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "3b10790d-12d7-404a-9128-0959f149a96f",
+   "estimated": 1,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/265483-2025",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556076-6403",
+    "556302-3307",
+    "556098-8122",
+    "556793-1638",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Asfaltsgruppen Sverige AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 160000000,
+   "offers": 5,
+   "decided": "2025-02-28",
+   "signed": "2025-03-01",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "264330-2025",
+   "title": "Ramavtal beläggningsarbeten",
+   "buyer": "Nyköpings kommun",
+   "city": "Nyköping",
+   "published": "2025-04-24",
+   "cpv": [
+    "44113620",
+    "45000000",
+    "45230000",
+    "45233000",
+    "45233222",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "3b10790d-12d7-404a-9128-0959f149a96f",
+   "estimated": 1,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/264330-2025",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556076-6403",
+    "556302-3307",
+    "556098-8122",
+    "556793-1638",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Asfaltsgruppen Sverige AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 160000000,
+   "offers": 5,
+   "decided": "2025-02-28",
+   "signed": "2025-03-01",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "265031-2025",
+   "title": "Ramavtal avseende Underhållsbeläggningar i Malmö stad 2025-2028",
+   "buyer": "Malmö stad, fastighets- och gatukontoret",
+   "city": "Malmö",
+   "published": "2025-04-24",
+   "cpv": [
+    "45000000",
+    "45233142",
+    "45233222",
+    "45262510"
+   ],
+   "type": "can-standard",
+   "procedure": "4ea7c2a5-2384-4bb9-8ece-d6839d2c75b7",
+   "estimated": 600000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/265031-2025",
+   "winners": [
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "5563023307",
+    "5560988122",
+    "5567931638"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [
+    210000000,
+    390000000
+   ],
+   "currency": "SEK",
+   "value": 600000000,
+   "offers": 3,
+   "decided": "2025-02-07",
+   "signed": "2025-03-01",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "256265-2025",
+   "title": "Utförande av Underhållsbeläggning Varm i Stockholms län (AB län) 2",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-04-18",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "35fc0312-7621-4586-bea0-13c92e48b423",
+   "estimated": 140000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/256265-2025",
+   "winners": [
+    "Skanska Industrial Solutions AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556098-8122",
+    "556793-1638"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 159965746,
+   "offers": 3,
+   "decided": "2025-03-28",
+   "signed": "2025-04-15",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "232320-2025",
+   "title": "Utförande av Beläggning Tankbeläggning inom Norrbottens län (BD)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-04-10",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "0d4567af-e150-4256-b6aa-f7559d5921b1",
+   "estimated": 25000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/232320-2025",
+   "winners": [
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 42435983,
+   "offers": 1,
+   "decided": "2025-03-19",
+   "signed": "2025-04-01",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "232250-2025",
+   "title": "Utförande av halvvarm beläggning väg Sjulsmark-Åkullsjön och Mjödvattnet-Norra Lappvattnet 2-åring AC-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-04-10",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "39d4ab49-37ac-454e-a4a8-7d3bc4f3c193",
+   "estimated": 104000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/232250-2025",
+   "winners": [
+    "GOODWAY Entreprenad AB"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556098-8122",
+    "559143-1530",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "GOODWAY Entreprenad AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 40995037,
+   "offers": 4,
+   "decided": "2025-03-20",
+   "signed": "2025-04-01",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "234843-2025",
+   "title": "Utförande av halvvarm Beläggning väg 99 Kuttainen - Karesuando och väg 900 Byaväg Kuttainen 2-åring BD-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-04-10",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "d3601d56-dc6a-43ee-8022-d7a041cf8c85",
+   "estimated": 100000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/234843-2025",
+   "winners": [
+    "Arctic Infra AB"
+   ],
+   "winnerIds": [
+    "559046-5315",
+    "556302-3307",
+    "1532726-8"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Arctic Infra AB",
+    "NCC Industry Aktiebolag",
+    "Sundström Ab, Oy Entreprenad"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 64444000,
+   "offers": 3,
+   "decided": "2025-03-17",
+   "signed": "2025-03-31",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "226040-2025",
+   "title": "Hantverkstjänster - Markarbeten (kvartersmark)",
+   "buyer": "Mölndals stad",
+   "city": "MÖLNDAL",
+   "published": "2025-04-08",
+   "cpv": [
+    "45112000",
+    "45112700",
+    "45112710",
+    "45232451",
+    "45232452",
+    "45233200",
+    "45233222",
+    "45233228",
+    "45233250",
+    "45236000",
+    "45342000",
+    "77310000"
+   ],
+   "type": "can-standard",
+   "procedure": "7265181b-5e8a-4996-8dde-6df085282a65",
+   "estimated": 92000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/226040-2025",
+   "winners": [],
+   "winnerIds": [],
+   "winnerSize": null,
+   "tenderers": [],
+   "bids": [],
+   "currency": "SEK",
+   "value": 92000000,
+   "offers": 13,
+   "decided": null,
+   "signed": null,
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "222489-2025",
+   "title": "För utförande av halvvarm massabeläggning och avvattning i mellersta regionen, C-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-04-07",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "16af53b6-7b19-4428-88ba-748c88205677",
+   "estimated": 42000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/222489-2025",
+   "winners": [
+    "GOODWAY Entreprenad AB"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "556098-8122",
+    "559143-1530"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Svevia AB (publ)",
+    "Peab Asfalt AB",
+    "GOODWAY Entreprenad AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 42281230,
+   "offers": 3,
+   "decided": "2025-03-19",
+   "signed": "2025-04-02",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "222471-2025",
+   "title": "För utförande av varmmassabeläggning i mellersta regionen, X-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-04-07",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "8c348713-738a-40f3-b0a6-d0103cd4e4fa",
+   "estimated": 112000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/222471-2025",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556793-1638",
+    "556302-3307"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Skanska Industrial Solutions AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 157842149,
+   "offers": 2,
+   "decided": "2025-03-12",
+   "signed": "2025-04-02",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "205975-2025",
+   "title": "Utförande av tankbeläggning Västerbottens län (AC)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-31",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "d4f7c38c-587d-47ec-9691-afa9a57b8e87",
+   "estimated": 36000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/205975-2025",
+   "winners": [
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 47530457,
+   "offers": 1,
+   "decided": "2025-03-05",
+   "signed": "2025-03-27",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "206107-2025",
+   "title": "Utförande av halvvarm Beläggning väg 835 Kainulasjärvi- Saarisuando BD-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-31",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "bb0a4271-8cda-492a-ad26-920cdaf9a73b",
+   "estimated": 50000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/206107-2025",
+   "winners": [
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "559124-6797",
+    "556302-3307"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Svevia AB (publ)",
+    "NYAB Infrastruktur AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 41774000,
+   "offers": 3,
+   "decided": "2025-03-14",
+   "signed": "2025-03-26",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "200297-2025",
+   "title": "Utförande av Beläggning Värme inom Västernorrlands län (Y) och Jämtlands län (Z)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-28",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "38922df3-44bc-49ac-89af-e1ce950ba302",
+   "estimated": 50000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/200297-2025",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556098-8122"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 96700493,
+   "offers": 2,
+   "decided": "2025-02-28",
+   "signed": "2025-03-24",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "201211-2025",
+   "title": "Utförande av Beläggning Tankbeläggning inom Västernorrlands län (Y) och Jämtlands län (Z)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-28",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "9c095261-0864-4dbc-9ed9-c569839b31af",
+   "estimated": 40000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/201211-2025",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 100385010,
+   "offers": 2,
+   "decided": "2025-02-28",
+   "signed": "2025-03-24",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "200351-2025",
+   "title": "Utförande av Beläggning Värme inom Norrbottens län (BD)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-28",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "1f905e45-77a9-45de-8620-d55ff8162e49",
+   "estimated": 66300000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/200351-2025",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 155140658,
+   "offers": 1,
+   "decided": "2025-03-03",
+   "signed": "2025-03-21",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "201542-2025",
+   "title": "Utförande av Beläggning Halvvarm massa inom Västernorrlands län (Y) och Jämtlands län (Z)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-28",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "3217ab28-5cef-4668-89f8-d29681efb420",
+   "estimated": 245000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/201542-2025",
+   "winners": [
+    "Peab Asfalt AB",
+    "GOODWAY Entreprenad AB"
+   ],
+   "winnerIds": [
+    "559143-1530",
+    "556098-8122",
+    "556768-9848",
+    "556302-3307"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "GOODWAY Entreprenad AB",
+    "Peab Asfalt AB",
+    "Svevia AB (publ)",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 438337494,
+   "offers": 4,
+   "decided": "2025-02-06",
+   "signed": "2025-03-24",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "200289-2025",
+   "title": "Utförande av Beläggning i Skellefteå väg E4, 875, 876, 888, 912 Västerbotten slän (AC) 2 åring",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-28",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "34fdbc7d-2c23-41b9-8b64-b8ce7dac43f7",
+   "estimated": 190000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/200289-2025",
+   "winners": [
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556098-8122",
+    "556793-1638"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 89498395,
+   "offers": 3,
+   "decided": "2025-02-21",
+   "signed": "2025-03-24",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "200969-2025",
+   "title": "Utförande av Beläggning Varmmassa inom Västernorrlands län (Y) och Jämtlands län (Z)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-28",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "3eb8d6b4-da96-4352-8ca2-71f41ff0b272",
+   "estimated": 129000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/200969-2025",
+   "winners": [
+    "NCC Industry Aktiebolag",
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "556793-1638",
+    "556302-3307",
+    "556098-8122"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Skanska Industrial Solutions AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 261151280,
+   "offers": 3,
+   "decided": "2025-02-10",
+   "signed": "2025-03-24",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "193429-2025",
+   "title": "För utförande av halvvarm massabeläggning i mellersta regionen, W-län och X-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-26",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "43db2731-ec84-44ec-ae74-d85ed7580dce",
+   "estimated": 91000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/193429-2025",
+   "winners": [
+    "GOODWAY Entreprenad AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "556793-1638",
+    "559143-1530",
+    "556098-8122",
+    "556302-3307"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Skanska Industrial Solutions AB",
+    "GOODWAY Entreprenad AB",
+    "Peab Asfalt AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 101695024,
+   "offers": 4,
+   "decided": "2025-03-05",
+   "signed": "2025-03-18",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "189660-2025",
+   "title": "Ramavtal beläggningsarbeten",
+   "buyer": "Uppsala kommun",
+   "city": "UPPSALA",
+   "published": "2025-03-25",
+   "cpv": [
+    "45000000",
+    "45233200",
+    "45233222",
+    "45233223"
+   ],
+   "type": "can-standard",
+   "procedure": "e33e9d86-2ec0-44e1-8684-f5319bfa4cf2",
+   "estimated": 220000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/189660-2025",
+   "winners": [
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "5567689848",
+    "5563023307",
+    "5560988122",
+    "5566551338",
+    "5567931638"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Svevia AB (publ)",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Veidekke Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [
+    220000000,
+    220000000,
+    220000000,
+    220000000,
+    220000000,
+    220000000
+   ],
+   "currency": "SEK",
+   "value": 220000000,
+   "offers": 5,
+   "decided": "2025-02-21",
+   "signed": "2025-03-11",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "184959-2025",
+   "title": "Utförande av halvvarm Beläggning väg 691 Avafors - Forshed 2-åring BD-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-21",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "de83368f-9ae2-478f-a7e8-0d57b4202950",
+   "estimated": 76000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/184959-2025",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 83575046,
+   "offers": 1,
+   "decided": "2025-02-24",
+   "signed": "2025-03-12",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "185204-2025",
+   "title": "För utförande av varmmassabeläggning i mellersta regionen, W-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-21",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "f9d2f708-298f-46b8-a11e-d2b4d7cfe3dc",
+   "estimated": 104000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/185204-2025",
+   "winners": [
+    "Skanska Industrial Solutions AB",
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556302-3307",
+    "556793-1638"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Peab Asfalt AB",
+    "NCC Industry Aktiebolag",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 78975332,
+   "offers": 3,
+   "decided": "2025-02-12",
+   "signed": "2025-03-18",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "183153-2025",
+   "title": "Utförande av Beläggning i Skellefteå väg E4, 95, 804, 839, 854, 857, 919, 919.01 Västerbottens län (AC)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-21",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "c6d77665-23f9-4b55-b22f-1a07f0c3ae26",
+   "estimated": 135800000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/183153-2025",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 135800000,
+   "offers": 1,
+   "decided": "2025-02-21",
+   "signed": "2025-03-14",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "184915-2025",
+   "title": "Utförande av Beläggning i Umeå väg E4, 652, 662, 663.01 Västerbottens län (AC)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-21",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "b0bc3fae-9cd6-48a3-80f0-ea272167d250",
+   "estimated": 87000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/184915-2025",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556302-3307",
+    "556793-1638"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Peab Asfalt AB",
+    "NCC Industry Aktiebolag",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 71649422,
+   "offers": 3,
+   "decided": "2025-02-06",
+   "signed": "2025-03-17",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "183050-2025",
+   "title": "Utförande av Beläggning väg E10 Hakkas - Björkberget inom Norrbottens län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-21",
+   "cpv": [
+    "45233140",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "b300b27c-ff80-48d3-b9dd-909fd42e9350",
+   "estimated": 80000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/183050-2025",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556302-3307",
+    "556793-1638"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Peab Asfalt AB",
+    "NCC Industry Aktiebolag",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 70518227,
+   "offers": 3,
+   "decided": "2025-02-17",
+   "signed": "2025-03-14",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "184182-2025",
+   "title": "Utförande av Beläggning väg 97 Vuollerim – Mattisudden (inkl väg 680) inom Norrbottens län (BD)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-21",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "abbf43f6-f080-4e41-bd14-134dec25ab2c",
+   "estimated": 64000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/184182-2025",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "556302-3307",
+    "556704-4028"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Svevia AB (publ)",
+    "NCC Industry Aktiebolag",
+    "ABL i Boden AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 68879754,
+   "offers": 3,
+   "decided": "2025-02-17",
+   "signed": "2025-03-12",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "185029-2025",
+   "title": "Utförande av Beläggning väg E10 Kiruna – Rautasälven Ö inom Norrbottens län (BD)",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-21",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "can-standard",
+   "procedure": "3d285d7a-df38-4e44-897c-52d8988676c0",
+   "estimated": 90000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/185029-2025",
+   "winners": [
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556302-3307"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "NCC Industry Aktiebolag"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 89579958,
+   "offers": 1,
+   "decided": "2025-02-17",
+   "signed": "2025-03-12",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "184003-2025",
+   "title": "För utförande av avvattning, mellersta regionen, D-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-21",
+   "cpv": [
+    "45233229",
+    "45233250"
+   ],
+   "type": "can-standard",
+   "procedure": "08663590-19ba-451c-9833-09a830c75eda",
+   "estimated": 25000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/184003-2025",
+   "winners": [
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "559112-8623",
+    "559143-1530",
+    "559316-2737",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "E&K Trafiksäkerhet AB",
+    "GOODWAY Entreprenad AB",
+    "Schakt och transport i Sörmland Aktiebolag",
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 22821251,
+   "offers": 4,
+   "decided": "2025-02-26",
+   "signed": "2025-03-18",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "178030-2025",
+   "title": "Beläggningsarbeten",
+   "buyer": "Upphandlingscenter Falun Borlänge-regionen",
+   "city": "Ludvika",
+   "published": "2025-03-19",
+   "cpv": [
+    "45233000",
+    "45233100",
+    "45233200",
+    "45233210",
+    "45233220",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233250",
+    "45233251",
+    "45233252",
+    "45233253",
+    "45233260",
+    "45233270",
+    "45233300"
+   ],
+   "type": "can-standard",
+   "procedure": "0dd1e8b7-7c07-40ef-b42f-f6d803b24fe9",
+   "estimated": 40000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/178030-2025",
+   "winners": [],
+   "winnerIds": [],
+   "winnerSize": null,
+   "tenderers": [],
+   "bids": [],
+   "currency": "SEK",
+   "value": 40000000,
+   "offers": 3,
+   "decided": null,
+   "signed": null,
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "162116-2025",
+   "title": "För utförande av beläggningsarbeten varmt DH03,04 2025-2026 Västra Regionen",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-13",
+   "cpv": [
+    "45233139",
+    "45233220",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "aeb9019c-b085-4d67-a4d9-edc90e8a5820",
+   "estimated": 100000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/162116-2025",
+   "winners": [
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "556793-1638",
+    "556098-8122"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Skanska Industrial Solutions AB",
+    "Peab Asfalt AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 126888000,
+   "offers": 1,
+   "decided": "2025-01-28",
+   "signed": "2025-03-04",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "152846-2025",
+   "title": "För utförande av värmebeläggning, mellersta regionen, T-län och S-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-10",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "521fef93-fb52-4a9a-bb58-655071153627",
+   "estimated": 76000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/152846-2025",
+   "winners": [
+    "NCC Industry Aktiebolag",
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556768-9848",
+    "556098-8122"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Svevia AB (publ)",
+    "Peab Asfalt AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 85582830,
+   "offers": 1,
+   "decided": "2025-01-16",
+   "signed": "2025-01-29",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "151202-2025",
+   "title": "För utförande av varmmassabeläggning i mellersta regionen, X-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-07",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "6a882086-f3f2-4393-8657-e8ec46e9351b",
+   "estimated": 76000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/151202-2025",
+   "winners": [
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556793-1638"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "NCC Industry Aktiebolag",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 63859840,
+   "offers": 2,
+   "decided": "2025-02-12",
+   "signed": "2025-03-04",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "149544-2025",
+   "title": "Ramavtal för vägmarkeringar",
+   "buyer": "Norrköpings kommun",
+   "city": "Norrköping",
+   "published": "2025-03-07",
+   "cpv": [
+    "45000000",
+    "45233221"
+   ],
+   "type": "can-standard",
+   "procedure": "2ebe81a0-52e1-4bf0-884c-bd070befb1e0",
+   "estimated": 15000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/149544-2025",
+   "winners": [
+    "Cleanosol AB"
+   ],
+   "winnerIds": [
+    "559036-3809",
+    "559062-1974",
+    "FI2318500-1",
+    "556520-7478",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Cleanosol AB",
+    "Gästrike Trafikmålning AB",
+    "Hot Mix Oy",
+    "Saferoad Services AB",
+    "Svevia AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 30000000,
+   "offers": 5,
+   "decided": "2025-02-11",
+   "signed": "2025-02-12",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "137556-2025",
+   "title": "För utförande av Tankbeläggning i Mellersta regionen, W-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-03",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "056cd5d4-9eaf-49d5-b5c2-ec7824104aa9",
+   "estimated": 86000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/137556-2025",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 74501757,
+   "offers": 2,
+   "decided": "2025-01-30",
+   "signed": "2025-02-20",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "137027-2025",
+   "title": "Entreprenad Asfalt",
+   "buyer": "Växjö kommun",
+   "city": "VÄXJÖ",
+   "published": "2025-03-03",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "79b6b0b4-1447-4722-bb47-3efecf2df9ac",
+   "estimated": 145000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/137027-2025",
+   "winners": [
+    "Peab Asfalt AB"
+   ],
+   "winnerIds": [
+    "5560988122",
+    "5567931638",
+    "5593649402"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB",
+    "Asfaltbolaget Sverige AB"
+   ],
+   "bids": [
+    14000000
+   ],
+   "currency": "SEK",
+   "value": 140000000,
+   "offers": 3,
+   "decided": "2025-02-10",
+   "signed": "2025-02-25",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "137434-2025",
+   "title": "För utförande av varmmassabeläggning i region mellersta, S-län och T-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-03",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "5c24f2e8-76ca-4c12-ac39-c1a79c462f38",
+   "estimated": 210000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/137434-2025",
+   "winners": [
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556793-1638",
+    "556302-3307",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB",
+    "NCC Industry Aktiebolag",
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 212461316,
+   "offers": 3,
+   "decided": "2025-02-13",
+   "signed": "2025-02-25",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "139764-2025",
+   "title": "För utförande av varmmassabeläggning i mellersta regionen, C-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-03-03",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "40bdfe11-5ed1-464c-b95e-7fe76649f3e3",
+   "estimated": 202000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/139764-2025",
+   "winners": [
+    "Peab Asfalt AB",
+    "GOODWAY Entreprenad AB"
+   ],
+   "winnerIds": [
+    "559143-1530",
+    "556098-8122",
+    "556302-3307",
+    "556768-9848",
+    "556793-1638"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "GOODWAY Entreprenad AB",
+    "Peab Asfalt AB",
+    "NCC Industry Aktiebolag",
+    "Svevia AB (publ)",
+    "Skanska Industrial Solutions AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 201352698,
+   "offers": 2,
+   "decided": "2025-02-13",
+   "signed": "2025-02-25",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "121149-2025",
+   "title": "För utförande av tankbeläggning mellersta regionen, X-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-02-24",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "ea334675-9735-41d9-bc9e-d7f836baa4a1",
+   "estimated": 18000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/121149-2025",
+   "winners": [
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 26360724,
+   "offers": 2,
+   "decided": "2025-01-29",
+   "signed": "2025-02-18",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "123045-2025",
+   "title": "För utförande av Tankbeläggning i Mellersta regionen, S-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-02-24",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "7347415d-9b0f-4473-b8b3-31b3d5d2da27",
+   "estimated": 25000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/123045-2025",
+   "winners": [
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556098-8122",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Peab Asfalt AB",
+    "Svevia AB (publ)"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 23953384,
+   "offers": 2,
+   "decided": "2025-01-30",
+   "signed": "2025-02-17",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "113224-2025",
+   "title": "För utförande av vägmarkeringar underhåll inom Mellersta Regionen, Gävleborgs län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-02-20",
+   "cpv": [
+    "45233221"
+   ],
+   "type": "can-standard",
+   "procedure": "7e7184b3-fe04-4c44-99ea-adc382586348",
+   "estimated": 66000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/113224-2025",
+   "winners": [
+    "Hot Mix Oy Finland"
+   ],
+   "winnerIds": [
+    "559036-3809",
+    "556768-9848",
+    "556520-7478",
+    "2318500-1",
+    "559062-1974"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Cleanosol AB",
+    "Svevia AB (publ)",
+    "Saferoad Services AB",
+    "Hot Mix Oy Finland",
+    "Gästrike Trafikmålning AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 76733604,
+   "offers": 5,
+   "decided": "2024-12-20",
+   "signed": "2025-02-05",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "113291-2025",
+   "title": "För utförande av vägmarkeringar underhåll inom Östra regionen, Stockholms län och Gotlands län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-02-20",
+   "cpv": [
+    "45233221"
+   ],
+   "type": "can-standard",
+   "procedure": "be65fa85-14ab-4d58-a3ca-0901d732d8b8",
+   "estimated": 160000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/113291-2025",
+   "winners": [
+    "Cleanosol AB"
+   ],
+   "winnerIds": [
+    "559036-3809",
+    "556520-7478",
+    "2318500-1"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Cleanosol AB",
+    "Saferoad Services AB",
+    "Hot Mix Oy Finland"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 128800004,
+   "offers": 3,
+   "decided": "2025-01-28",
+   "signed": "2025-02-13",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "105161-2025",
+   "title": "Markskötsel",
+   "buyer": "STIFTELSEN BOLLEBYGDS HYRESBOSTÄDER",
+   "city": "BOLLEBYGD",
+   "published": "2025-02-17",
+   "cpv": [
+    "45233141",
+    "50800000",
+    "77300000",
+    "90620000"
+   ],
+   "type": "can-standard",
+   "procedure": "c15a6ea5-424f-4f46-94ac-928b02a0a478",
+   "estimated": 11000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/105161-2025",
+   "winners": [],
+   "winnerIds": [],
+   "winnerSize": null,
+   "tenderers": [],
+   "bids": [],
+   "currency": "SEK",
+   "value": 11000000,
+   "offers": 7,
+   "decided": null,
+   "signed": null,
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "100089-2025",
+   "title": "För utförande av värmebeläggning, mellersta regionen, C-län och U-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-02-14",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "9ff8687b-78f5-45d3-994a-bc75000ab881",
+   "estimated": 96500000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/100089-2025",
+   "winners": [
+    "Svevia AB (publ)",
+    "NCC Industry Aktiebolag"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "556302-3307",
+    "556098-8122"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Svevia AB (publ)",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 88627033,
+   "offers": 3,
+   "decided": "2025-01-16",
+   "signed": "2025-01-30",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "84102-2025",
+   "title": "Asfaltbeläggningar Hässleholms kommun",
+   "buyer": "Hässleholms kommun",
+   "city": "Hässleholm",
+   "published": "2025-02-07",
+   "cpv": [
+    "44113300",
+    "44113310",
+    "44113330",
+    "44113620",
+    "45233100",
+    "45233130",
+    "45233210",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "95479525-1681-4385-8a3e-b81e3fcc8b8f",
+   "estimated": 120000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/84102-2025",
+   "winners": [
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "556302-3307",
+    "556098-8122",
+    "556793-1638",
+    "556768-9848",
+    "556655-1338"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Ncc Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (PUBL)",
+    "Veidekke Asfalt AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 120000000,
+   "offers": 5,
+   "decided": "2024-11-08",
+   "signed": "2024-11-25",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "81924-2025",
+   "title": "För utförande av varmmassabeläggning, mellersta regionen, D-län och U-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-02-06",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "can-standard",
+   "procedure": "f902ba95-563f-498c-8a0c-5b3125b50af6",
+   "estimated": 235000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/81924-2025",
+   "winners": [
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556768-9848",
+    "556793-1638",
+    "556302-3307",
+    "556098-8122"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Svevia AB (publ)",
+    "Skanska Industrial Solutions AB",
+    "NCC Industry Aktiebolag",
+    "Peab Asfalt AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 231433049,
+   "offers": 2,
+   "decided": "2025-01-16",
+   "signed": "2025-01-30",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "72239-2025",
+   "title": "Beläggningsarbeten och anläggningsarbeten i Sollentuna kommun",
+   "buyer": "Sollentuna kommun",
+   "city": "Sollentuna",
+   "published": "2025-02-03",
+   "cpv": [
+    "45000000",
+    "45233222",
+    "45233223"
+   ],
+   "type": "can-standard",
+   "procedure": "a110fddc-6a97-4f94-8dbf-b3d981275956",
+   "estimated": 100000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/72239-2025",
+   "winners": [
+    "Dipart Entreprenad AB",
+    "Ncc Industry Aktiebolag",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (PUBL)"
+   ],
+   "winnerIds": [
+    "556076-6403",
+    "559148-8076",
+    "556544-3552",
+    "556302-3307",
+    "556626-8537",
+    "556098-8122",
+    "556793-1638",
+    "556768-9848",
+    "556655-1338"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Asfaltsgruppen Sverige AB",
+    "Spectra Sverige AB",
+    "Dipart Entreprenad AB",
+    "Ncc Industry Aktiebolag",
+    "Orca Entreprenad AB",
+    "Peab Asfalt AB",
+    "Skanska Industrial Solutions AB",
+    "Svevia AB (PUBL)",
+    "Veidekke Asfalt AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 100000000,
+   "offers": 9,
+   "decided": "2024-02-06",
+   "signed": "2024-02-08",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "69292-2025",
+   "title": "Vinterväghållning",
+   "buyer": "Räddningstjänstförbundet Storgöteborg",
+   "city": "Göteborg",
+   "published": "2025-01-31",
+   "cpv": [
+    "45000000",
+    "45233141",
+    "90620000",
+    "90630000"
+   ],
+   "type": "can-standard",
+   "procedure": "6be0a587-1ff6-4539-8c89-dac6eee670e6",
+   "estimated": 3400000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/69292-2025",
+   "winners": [
+    "Hedås Fastighetservice AB",
+    "Stockens Grönsaker AB",
+    "Grävlingen Entreprenad AB",
+    "Peab Anläggning AB"
+   ],
+   "winnerIds": [
+    "559474-7122",
+    "559030-5495",
+    "559100-7314",
+    "556868-9383",
+    "556442-0247",
+    "556518-4925",
+    "556568-6721",
+    "556418-2813"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Entreprenadspecialisten i GBG AB",
+    "Grävlingen Entreprenad AB",
+    "Grönab Entreprenad AB",
+    "Hedås Fastighetservice AB",
+    "Kållered Entreprenad AB",
+    "LPE Sverige AB",
+    "Peab Anläggning AB",
+    "Stockens Grönsaker AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 4800000,
+   "offers": 6,
+   "decided": "2024-11-27",
+   "signed": "2024-11-28",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "48036-2025",
+   "title": "Snöröjning, Åre kommun",
+   "buyer": "Åre kommun",
+   "city": "JÄRPEN",
+   "published": "2025-01-23",
+   "cpv": [
+    "45233141",
+    "90620000"
+   ],
+   "type": "can-standard",
+   "procedure": "6e404337-9401-44a7-a27c-fa117b4df4ab",
+   "estimated": 6600000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/48036-2025",
+   "winners": [
+    "Reaxcer AB"
+   ],
+   "winnerIds": [
+    "5566878855"
+   ],
+   "winnerSize": "medium",
+   "tenderers": [
+    "Reaxcer AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 6600000,
+   "offers": null,
+   "decided": "2024-12-03",
+   "signed": "2024-12-16",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "35217-2025",
+   "title": "VägAssistans störnings- och bärgningshantering inom område Göteborg",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2025-01-17",
+   "cpv": [
+    "34114100",
+    "34114110",
+    "34144200",
+    "34144220",
+    "45233139",
+    "45233141",
+    "50118000",
+    "50118100",
+    "50118110",
+    "50118400",
+    "63712200",
+    "63725000"
+   ],
+   "type": "can-standard",
+   "procedure": "c36a5dbf-66de-435a-9740-2e5e5c1a0db7",
+   "estimated": 140000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/35217-2025",
+   "winners": [
+    "Assistansbolaget Rescue Europe AB"
+   ],
+   "winnerIds": [
+    "559124-5138",
+    "556804-9190",
+    "559248-8265",
+    "556174-7097"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Reines Bilbärgning AB",
+    "Bärgningstjänst Fjärås AB",
+    "Assistansbolaget Rescue Europe AB",
+    "RedGo Sweden AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 136333000,
+   "offers": 4,
+   "decided": "2024-06-24",
+   "signed": "2025-01-14",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "792686-2024",
+   "title": "Väglinjemarkering",
+   "buyer": "Värnamo kommun",
+   "city": "Värnamo",
+   "published": "2024-12-24",
+   "cpv": [
+    "45233221"
+   ],
+   "type": "can-standard",
+   "procedure": "0ce86f1b-d95d-441d-9685-202121644255",
+   "estimated": 3200000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/792686-2024",
+   "winners": [
+    "Svensk Linjemarkering AB"
+   ],
+   "winnerIds": [
+    "559036-3809",
+    "556520-7478",
+    "FI2318500-1",
+    "556924-9740",
+    "556853-2849",
+    "556768-9848"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Cleanosol AB",
+    "EKC Sverige AB",
+    "Hot Mix Oy",
+    "Linjeexperten Sverige AB",
+    "Svensk Linjemarkering AB",
+    "Svevia AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 3600000,
+   "offers": 6,
+   "decided": "2024-12-09",
+   "signed": "2024-12-10",
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  },
+  {
+   "id": "779705-2024",
+   "title": "Snö och halkbekämpning Halmstad Hylte Laholm",
+   "buyer": "Region Halland",
+   "city": "HALMSTAD",
+   "published": "2024-12-19",
+   "cpv": [
+    "45233141",
+    "90620000",
+    "90630000"
+   ],
+   "type": "can-standard",
+   "procedure": "1b0a7ca9-4dd1-4f28-9a2f-31d3f4fbcf17",
+   "estimated": 5000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/779705-2024",
+   "winners": [
+    "Mark & Trädgård Skottorp AB",
+    "Torups Park & Fastighets Service AB"
+   ],
+   "winnerIds": [
+    "5568780521",
+    "5592253321",
+    "5568701501"
+   ],
+   "winnerSize": null,
+   "tenderers": [
+    "Mark & Trädgård Skottorp AB",
+    "Torups Park & Fastighets Service AB",
+    "Thorssons Entreprenad AB"
+   ],
+   "bids": [],
+   "currency": "SEK",
+   "value": 5000000,
+   "offers": 3,
+   "decided": "2024-09-24",
+   "signed": null,
+   "procedureType": "open",
+   "firstSeen": "2026-12-17T18:32:47.244Z"
+  }
+ ]
+}
