@@ -1,0 +1,22 @@
+name: Belaggningsbevakning
+options:
+  bundleIdPrefix: se.example
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  Belaggningsbevakning:
+    type: application
+    platform: iOS
+    sources: [Belaggningsbevakning]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: se.example.belaggningsbevakning
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: Belaggningsbevakning/Info.plist
+      properties:
+        CFBundleDisplayName: Beläggningsbevakning
+        UILaunchScreen: {}
+        UIBackgroundModes: [fetch]
+        BGTaskSchedulerPermittedIdentifiers: [se.example.belaggningsbevakning.refresh]

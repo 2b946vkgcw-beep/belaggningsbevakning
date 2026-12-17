@@ -1,0 +1,7 @@
+{
+  "country": "SWE",
+  "daysBack": 120,
+  "cpvCodes": ["45233220", "45233222", "45233223", "45233251", "45233252", "45233141", "45233142"],
+  "keywords": ["underhållsbeläggning", "beläggning", "asfalt", "slitlager", "vägunderhåll"],
+  "requireKeyword": false
+}

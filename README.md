@@ -1,0 +1,31 @@
+# Beläggningsbevakning
+
+Bevakar offentliga upphandlingar inom underhållsbeläggning och asfalt. Allt sköts från iPhone, ingen Mac behövs.
+
+- **Hämtning:** GitHub Actions hämtar annonser från TED (EU:s öppna annonsdatabas) varje morgon och vardagar vid lunch.
+- **Appen:** en webbapp på GitHub Pages som läggs på hemskärmen.
+- **Notiser:** varje ny upphandling blir ett ärende (issue). GitHub-appen ger pushnotis.
+
+## Kom igång (på iPhone)
+1. **Slå på GitHub Pages:** repot → *Settings* → *Pages* → *Source: Deploy from a branch* → `main` och mappen `/docs` → *Save*.
+2. **Kör första hämtningen:** *Actions* → *Hämta upphandlingar* → *Run workflow*. Den första körningen fyller listan och skickar inga notiser.
+3. **Lägg appen på hemskärmen:** öppna `https://<ditt-användarnamn>.github.io/<repo>/` i Safari → *Dela* → *Lägg till på hemskärmen*.
+4. **Notiser:** installera GitHub-appen från App Store. Gå till repot → *Watch* → *All activity*, och slå på pushnotiser i appens inställningar.
+
+## Ändra bevakningen
+Redigera `config.json` (pennan i GitHub-appen eller på webben):
+- `cpvCodes`: vilka CPV-koder som söks
+- `keywords` och `requireKeyword`: kräv att något av orden finns i titeln
+- `daysBack`: hur långt bakåt sökningen går
+- `country`: land (`SWE`)
+
+## I appen
+- Tryck på ☆ för att bevaka en upphandling. Fliken *Bevakade* sorteras på sista anbudsdag.
+- I detaljvyn lägger 📅 sista anbudsdag i iPhones Kalender med en påminnelse 3 dagar innan.
+- Anteckningar och bevakningar sparas på telefonen.
+
+## Begränsning
+TED täcker upphandlingar över EU:s tröskelvärden samt frivilligt annonserade. Mindre kommunala
+upphandlingar annonseras ofta bara i svenska databaser (e-Avrop, Mercell/TendSign, Kommers m.fl.).
+
+`ios/` innehåller en native SwiftUI-version som kräver Mac och Xcode. Den behövs inte för webbappen.
