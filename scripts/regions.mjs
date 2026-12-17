@@ -31,7 +31,7 @@ const byLetter = new Map(LAN.map(([, l, name]) => [l, name]));
 const nuts2 = new Map([["SE11", "Stockholms län"]]);
 
 /** Returnerar lista med länsnamn för en annons. */
-export function regionsFor(nutsCodes, title) {
+export function regionsFor(nutsCodes, title, buyer = "") {
   const out = new Set();
   for (const code of nutsCodes) {
     const c = String(code).toUpperCase();
@@ -44,7 +44,7 @@ export function regionsFor(nutsCodes, title) {
   for (const m of title.matchAll(/(?:^|[\s(,])([A-Z]{1,2})[\s-]?län\b/g)) {
     if (byLetter.has(m[1])) out.add(byLetter.get(m[1]));
   }
-  const t = title.toLowerCase();
+  const t = `${title} ${/trafikverket/i.test(buyer) ? "" : buyer}`.toLowerCase();
   for (const [, , name, words] of LAN) if (words.some((w) => t.includes(w))) out.add(name);
   return [...out];
 }

@@ -91,7 +91,7 @@ function common(n) {
     procedure: strings(n["procedure-identifier"])[0] ?? null,
     estimated: num(n["estimated-value-proc"]),
     url: html.SWE ?? html.swe ?? html.ENG ?? `https://ted.europa.eu/sv/notice/-/detail/${id}`,
-    regions: regionsFor(strings(n["place-of-performance"]), localized(n["notice-title"])),
+    regions: regionsFor(strings(n["place-of-performance"]), localized(n["notice-title"]), localized(n["buyer-name"])),
   };
 }
 
