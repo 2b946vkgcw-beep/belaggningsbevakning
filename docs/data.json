@@ -1,1 +1,1066 @@
-{"updated":null,"count":0,"tenders":[]}
+{
+ "updated": "2026-12-17T18:16:25.338Z",
+ "count": 61,
+ "tenders": [
+  {
+   "id": "876581-2026",
+   "title": "Sverige – Vägarbeten – Beläggning Halvvarm Väg 827 BD-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-17",
+   "deadline": "2027-02-15",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/876581-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "878805-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Beläggningsarbeten",
+   "buyer": "Serviceförvaltningen (SEF)",
+   "city": "Malmö",
+   "published": "2026-12-17",
+   "deadline": "2027-02-09",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/878805-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "878931-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Underhållsbeläggning Varmmassa Södermanlands län D75 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-17",
+   "deadline": "2027-02-08",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/878931-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "874571-2026",
+   "title": "Sverige – Vägarbeten – Beläggning Varm Väg 600, 689, 690, 691 BD-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-16",
+   "deadline": "2027-01-18",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/874571-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "870441-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Underhållsbeläggning varmmassa Värmlands län (S49, S50) 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-15",
+   "deadline": "2027-02-08",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/870441-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "868635-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Mark- och asfaltbeläggningsarbeten år 2027-2030",
+   "buyer": "Kramfors kommun",
+   "city": "Kramfors",
+   "published": "2026-12-15",
+   "deadline": "2027-01-22",
+   "cpv": [
+    "45220000",
+    "45230000",
+    "45233000",
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/868635-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "865259-2026",
+   "title": "Sverige – Vägmarkeringsarbeten – Vägmarkeringar AC-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-14",
+   "deadline": null,
+   "cpv": [
+    "45222000",
+    "45233221"
+   ],
+   "type": "can-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/865259-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "866614-2026",
+   "title": "Sverige – Anläggningsarbete – Beläggningstjänster",
+   "buyer": "Grums kommun",
+   "city": "Grums",
+   "published": "2026-12-14",
+   "deadline": "2027-01-29",
+   "cpv": [
+    "44113330",
+    "44113620",
+    "45000000",
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/866614-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "864917-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Underhållsbeläggning varmmassa Gävleborgs län (X3) 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-14",
+   "deadline": "2027-02-08",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/864917-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "866078-2026",
+   "title": "Sverige – Vägarbeten – Beläggning Tank Y-län & Z-län, Y20 & Z20",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-14",
+   "deadline": "2027-02-15",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/866078-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "867847-2026",
+   "title": "Sverige – Vägarbeten – Beläggning Varm Y&Z-län, Beläggningsgrupp Y2, Z1 & Z2",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-14",
+   "deadline": "2027-02-01",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/867847-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "864221-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Beläggningsarbeten med tillhörande anläggningsarbeten i Kristianstads kommun",
+   "buyer": "Kristianstads kommun",
+   "city": "Kristianstad",
+   "published": "2026-12-11",
+   "deadline": null,
+   "cpv": [
+    "45000000",
+    "45230000",
+    "45233200",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/864221-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "860605-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Underhållsbeläggning varmmassa Örebro län (T3) 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-10",
+   "deadline": "2027-02-08",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/860605-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "860651-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Underhållsbeläggning varmmassa Värmlands län (S49, S50) 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-10",
+   "deadline": "2027-02-08",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/860651-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "848414-2026",
+   "title": "Sverige – Andra samhälleliga och personliga tjänster – Vägmarkering i Österåkers kommun",
+   "buyer": "Österåkers kommun",
+   "city": "ÅKERSBERGA",
+   "published": "2026-12-07",
+   "deadline": null,
+   "cpv": [
+    "45233221",
+    "98000000"
+   ],
+   "type": "can-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/848414-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "846146-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Underhållsbeläggning halvvarmt Gävleborgs län (X5) 2027",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-04",
+   "deadline": "2027-02-01",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/846146-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "846717-2026",
+   "title": "Sverige – Vägarbeten – Dynamiskt inköpssystem (DIS) avseende anläggningsarbeten",
+   "buyer": "Upphandlingsenheten Mora, Orsa och Älvdalen",
+   "city": "Mora",
+   "published": "2026-12-04",
+   "deadline": null,
+   "cpv": [
+    "45111200",
+    "45112000",
+    "45112100",
+    "45233140",
+    "45233141",
+    "45233142",
+    "90620000",
+    "90630000"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/846717-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "844125-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Underhållsbeläggning halvvarmt Gävleborgs län (X10) 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-04",
+   "deadline": "2027-02-01",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/844125-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "839441-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Underhållsbeläggning halvvamt Dalarnas län (W11) 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-03",
+   "deadline": "2027-02-01",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/839441-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "837551-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Tankbeläggning Värmlands län (S24) 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-02",
+   "deadline": "2027-02-01",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/837551-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "832691-2026",
+   "title": "Sverige – Byggtekniska konsulttjänster och byggnadstjänster – Ombeläggning av farbaneplattor i stål och aluminium",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-01",
+   "deadline": "2027-01-22",
+   "cpv": [
+    "44113800",
+    "44113810",
+    "45233200",
+    "45233228",
+    "45233250",
+    "71310000"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/832691-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "829056-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Värmebeläggning i Uppsala län C37 2027-2029",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-11-30",
+   "deadline": "2027-02-01",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/829056-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "829065-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Halvvarm massabeläggning och avvattning Uppsala län C22 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-11-30",
+   "deadline": "2027-01-25",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/829065-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "830659-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Underhållsbeläggning varmmassa Örebro län (T2) 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-11-30",
+   "deadline": "2027-01-25",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/830659-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "831611-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Underhållsbeläggning halvvarmt Dalarnas län (W10), 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-11-30",
+   "deadline": "2027-01-25",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/831611-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "830663-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Tankbeläggning Uppsala län C2 2027-2029",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-11-30",
+   "deadline": "2027-02-01",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/830663-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "830882-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Underhållsbeläggning varmmassa Värmlands län (S47, S48), 2027- 2028/2029",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-11-30",
+   "deadline": "2027-01-25",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/830882-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "830937-2026",
+   "title": "Sverige – Snöröjning – Drift och avhjälpande underhåll av yttremiljö",
+   "buyer": "Region Halland",
+   "city": "Halmstad",
+   "published": "2026-11-30",
+   "deadline": "2027-02-02",
+   "cpv": [
+    "45233141",
+    "77300000",
+    "77310000",
+    "77313000",
+    "77314000",
+    "90620000",
+    "90630000"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/830937-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "830437-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Värmebeläggning i Västmanlands län U31 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-11-30",
+   "deadline": "2027-02-01",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/830437-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "828123-2026",
+   "title": "Sverige – Ytbehandling av vägar – Ramavtal mark- och beläggningsarbeten",
+   "buyer": "Österåkers kommun",
+   "city": "ÅKERSBERGA",
+   "published": "2026-11-27",
+   "deadline": "2026-12-01",
+   "cpv": [
+    "45000000",
+    "45112000",
+    "45233220"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/828123-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "824955-2026",
+   "title": "Sverige – Anläggningsarbete – Nyköpings Resecentrum Markentreprenad",
+   "buyer": "Nyköpings kommun",
+   "city": "Nyköping",
+   "published": "2026-11-27",
+   "deadline": "2027-01-23",
+   "cpv": [
+    "34996100",
+    "45000000",
+    "45200000",
+    "45220000",
+    "45230000",
+    "45233222",
+    "45233223",
+    "45262620"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/824955-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "801427-2026",
+   "title": "Sverige – Ytbehandling av vägar – Ramavtal mark- och beläggningsarbeten",
+   "buyer": "Österåkers kommun",
+   "city": "ÅKERSBERGA",
+   "published": "2026-11-18",
+   "deadline": "2026-11-30",
+   "cpv": [
+    "45000000",
+    "45112000",
+    "45233220"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/801427-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "798129-2026",
+   "title": "Sverige – Anläggningsarbete för motorvägar, vägar, järnvägar samt start- och landningsbanor – Beläggningsarbeten och anläggningsarbeten i Habo kommun",
+   "buyer": "Habo kommun",
+   "city": "Habo",
+   "published": "2026-11-17",
+   "deadline": null,
+   "cpv": [
+    "43000000",
+    "44113000",
+    "45233000",
+    "45233200",
+    "45233210",
+    "45233220",
+    "45233222",
+    "45233250",
+    "45233260",
+    "45233270",
+    "45233280",
+    "45233290"
+   ],
+   "type": "can-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/798129-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "799685-2026",
+   "title": "Sverige – Anläggnings- och tillhörande arbeten för rörledningar och kablar – Ramavtal markentreprenad på Solna sjukhusområde",
+   "buyer": "Locum AB",
+   "city": "Stockholm",
+   "published": "2026-11-17",
+   "deadline": "2027-01-19",
+   "cpv": [
+    "45232000",
+    "45232100",
+    "45232130",
+    "45232150",
+    "45232400",
+    "45232410",
+    "45232411",
+    "45232420",
+    "45233000",
+    "45233200",
+    "45233210",
+    "45233220",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233224",
+    "45233225",
+    "45233226",
+    "45233228",
+    "45233250",
+    "45233251",
+    "45233252",
+    "45233253",
+    "45233260",
+    "45233262",
+    "45233300",
+    "45233310",
+    "45233320",
+    "45233330",
+    "45233340",
+    "45236000",
+    "90722100"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/799685-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "793770-2026",
+   "title": "Sverige – Anläggningsarbete – Drift och underhåll av gator och vägar i västra Göteborg",
+   "buyer": "Stadsmiljöförvaltningen",
+   "city": "Göteborg",
+   "published": "2026-11-16",
+   "deadline": null,
+   "cpv": [
+    "45000000",
+    "45233130",
+    "45233139",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/793770-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "775961-2026",
+   "title": "Sverige – Anläggningsarbete för motorvägar, vägar, järnvägar samt start- och landningsbanor – Beläggningsarbeten och anläggningsarbeten i Degerfors kommun",
+   "buyer": "Degerfors Kommun",
+   "city": "Degerfors",
+   "published": "2026-11-09",
+   "deadline": "2026-12-11",
+   "cpv": [
+    "45233000",
+    "45233222",
+    "45233223",
+    "45233228"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/775961-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "775688-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Beläggningsentreprenad, ramavtal",
+   "buyer": "Ale kommun",
+   "city": "Alafors",
+   "published": "2026-11-09",
+   "deadline": "2026-12-07",
+   "cpv": [
+    "44113300",
+    "44113600",
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/775688-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "771395-2026",
+   "title": "Sverige – Vägmarkeringsarbeten – Ramavtal för vägmarkering",
+   "buyer": "Trafikkontoret",
+   "city": "Stockholm",
+   "published": "2026-11-06",
+   "deadline": "2026-12-07",
+   "cpv": [
+    "34922100",
+    "44811000",
+    "45233221"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/771395-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "771861-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Hårdgjord yta, Enköping",
+   "buyer": "Fortifikationsverket",
+   "city": "ESKILSTUNA",
+   "published": "2026-11-06",
+   "deadline": null,
+   "cpv": [
+    "45222000",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/771861-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "769907-2026",
+   "title": "Sverige – Vägmarkeringsarbeten – Vägmarkeringar Y-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-11-05",
+   "deadline": "2026-12-14",
+   "cpv": [
+    "45222000",
+    "45233221"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/769907-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "753707-2026",
+   "title": "Sverige – Ytbehandling av vägar – Beläggningsarbeten, ramavtal",
+   "buyer": "FALKÖPINGS KOMMUN",
+   "city": "Falköping",
+   "published": "2026-10-30",
+   "deadline": "2026-11-30",
+   "cpv": [
+    "45233220",
+    "45233222",
+    "45233223",
+    "45233228"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/753707-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "755869-2026",
+   "title": "Sverige – Ytbehandling av vägar – Ramavtal mark- och beläggningsarbeten",
+   "buyer": "Österåkers kommun",
+   "city": "ÅKERSBERGA",
+   "published": "2026-10-30",
+   "deadline": "2026-11-30",
+   "cpv": [
+    "45000000",
+    "45112000",
+    "45233220"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/755869-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "752317-2026",
+   "title": "Sverige – Anläggningsarbete – Löpande markarbeten bygg och anläggning inklusive entreprenadmaskiner",
+   "buyer": "Sigtuna kommun",
+   "city": "Märsta",
+   "published": "2026-10-29",
+   "deadline": "2026-11-28",
+   "cpv": [
+    "45000000",
+    "45112000",
+    "45112100",
+    "45112200",
+    "45112300",
+    "45112400",
+    "45112500",
+    "45210000",
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/752317-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "744658-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Asfalteringsarbeten",
+   "buyer": "Karlskrona kommun",
+   "city": "Karlskrona",
+   "published": "2026-10-27",
+   "deadline": "2026-11-30",
+   "cpv": [
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233250",
+    "45233251"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/744658-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "740897-2026",
+   "title": "Sverige – Vägarbeten – Beläggning Halvvarm Y-län, Beläggningsgrupp Y10 & Y11",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-10-26",
+   "deadline": "2026-12-07",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/740897-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "740434-2026",
+   "title": "Sverige – Underhåll av allmänna vägar – För utförande av varmmassabeläggning i Västra regionen, DH03-04 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-10-26",
+   "deadline": "2026-11-30",
+   "cpv": [
+    "45233139",
+    "45233220",
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/740434-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "730246-2026",
+   "title": "Sverige – Vägmarkeringsarbeten – Vägmarkeringar Z-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-10-22",
+   "deadline": "2026-11-30",
+   "cpv": [
+    "45222000",
+    "45233221"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/730246-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "712484-2026",
+   "title": "Sverige – Underhåll av allmänna vägar – För utförande av TSK- och varmmassabeläggning inom projekt E45 Stallbacka – Trestad C i Västra regionen 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-10-15",
+   "deadline": "2026-11-30",
+   "cpv": [
+    "45233139",
+    "45233220",
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/712484-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "700540-2026",
+   "title": "Sverige – Underhåll av allmänna vägar – Utförande entreprenad beläggning tank DG, DH, DM, DV Västra Regionen",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-10-12",
+   "deadline": "2026-11-23",
+   "cpv": [
+    "45233139",
+    "45233220",
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/700540-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "689051-2026",
+   "title": "Sverige – Anläggningsarbete för motorvägar, vägar, järnvägar samt start- och landningsbanor – Beläggningsarbeten",
+   "buyer": "Skellefteå kommun",
+   "city": "Skellefteå",
+   "published": "2026-10-06",
+   "deadline": "2026-11-04",
+   "cpv": [
+    "45233000",
+    "45233200",
+    "45233220",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45235000"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/689051-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "676423-2026",
+   "title": "Sverige – Vägmarkeringsarbeten – Vägmarkeringar AC-län",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-10-01",
+   "deadline": "2026-11-09",
+   "cpv": [
+    "45222000",
+    "45233221"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/676423-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "663908-2026",
+   "title": "Sverige – Anläggningsarbete för vatten- och avloppsledningar – Norrby södra",
+   "buyer": "Haninge kommun",
+   "city": "HANINGE",
+   "published": "2026-09-28",
+   "deadline": "2026-09-30",
+   "cpv": [
+    "45231300",
+    "45232100",
+    "45232332",
+    "45233251",
+    "45233310",
+    "45310000",
+    "45316100",
+    "45332200"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/663908-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "650131-2026",
+   "title": "Sverige – Anläggningsarbete – Beläggningsarbeten",
+   "buyer": "Vellinge kommun",
+   "city": "Vellinge",
+   "published": "2026-09-21",
+   "deadline": "2026-11-06",
+   "cpv": [
+    "45000000",
+    "45233000",
+    "45233100",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233260"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/650131-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "648846-2026",
+   "title": "Sverige – Anläggningsarbete för vatten- och avloppsledningar – Norrby södra",
+   "buyer": "Haninge kommun",
+   "city": "HANINGE",
+   "published": "2026-09-21",
+   "deadline": "2026-09-27",
+   "cpv": [
+    "45231300",
+    "45232100",
+    "45232332",
+    "45233251",
+    "45233310",
+    "45310000",
+    "45316100",
+    "45332200"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/648846-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "645081-2026",
+   "title": "Sverige – Andra samhälleliga och personliga tjänster – Vägmarkering i Österåkers kommun",
+   "buyer": "Österåkers kommun",
+   "city": "ÅKERSBERGA",
+   "published": "2026-09-18",
+   "deadline": "2026-10-19",
+   "cpv": [
+    "45233221",
+    "98000000"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/645081-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "631467-2026",
+   "title": "Sverige – Vägbeläggningsarbeten – Mark- och asfaltsbeläggningsarbeten",
+   "buyer": "Sandvikens kommun",
+   "city": "Sandviken",
+   "published": "2026-09-14",
+   "deadline": null,
+   "cpv": [
+    "45000000",
+    "45230000",
+    "45233200",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/631467-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "630383-2026",
+   "title": "Sverige – Vägmarkeringsarbeten – För utförande av vägmarkering inom Västra Götalands län (O) område Fyrbodal",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-09-14",
+   "deadline": "2026-10-16",
+   "cpv": [
+    "45233221"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/630383-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "617693-2026",
+   "title": "Sverige – Transporter (utom avfallstransport) – Halkbekämpning, Eda",
+   "buyer": "Teknik i Väst AB",
+   "city": "ARVIKA",
+   "published": "2026-09-08",
+   "deadline": null,
+   "cpv": [
+    "34000000",
+    "34100000",
+    "34140000",
+    "34143000",
+    "34144420",
+    "34920000",
+    "34927100",
+    "44113900",
+    "44113910",
+    "45233141",
+    "60000000",
+    "90620000"
+   ],
+   "type": "can-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/617693-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "612434-2026",
+   "title": "Sverige – Anläggningsarbete – Mindre markarbeten, drift och underhåll inkl jour",
+   "buyer": "Huddinge kommun",
+   "city": "Huddinge",
+   "published": "2026-09-04",
+   "deadline": null,
+   "cpv": [
+    "45000000",
+    "45233210",
+    "45233220",
+    "45233222"
+   ],
+   "type": "can-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/612434-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "590458-2026",
+   "title": "Sverige – Anläggningsarbete för vatten- och avloppsledningar – Norrby södra",
+   "buyer": "Haninge kommun",
+   "city": "HANINGE",
+   "published": "2026-08-27",
+   "deadline": "2026-09-20",
+   "cpv": [
+    "45231300",
+    "45232100",
+    "45232332",
+    "45233251",
+    "45233310",
+    "45310000",
+    "45316100",
+    "45332200"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/590458-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  },
+  {
+   "id": "579470-2026",
+   "title": "Sverige – Anläggningsarbete för motorvägar, vägar, järnvägar samt start- och landningsbanor – Beläggningsarbeten och anläggningsarbeten i Habo kommun",
+   "buyer": "Habo kommun",
+   "city": "Habo",
+   "published": "2026-08-21",
+   "deadline": "2026-09-22",
+   "cpv": [
+    "43000000",
+    "44113000",
+    "45233000",
+    "45233200",
+    "45233210",
+    "45233220",
+    "45233222",
+    "45233250",
+    "45233260",
+    "45233270",
+    "45233280",
+    "45233290"
+   ],
+   "type": "cn-standard",
+   "url": "https://ted.europa.eu/sv/notice/-/detail/579470-2026",
+   "firstSeen": "2026-12-17T18:16:25.338Z"
+  }
+ ]
+}
