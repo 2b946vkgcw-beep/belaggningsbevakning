@@ -50,3 +50,15 @@ export function regionsFor(nutsCodes, title, buyer = "") {
 }
 
 export const ALL_LAN = LAN.map(([, , name]) => name);
+
+// Trafikverkets regionindelning (från 2023)
+export const TRV_REGIONS = {
+  "Norra": ["Norrbottens län", "Västerbottens län", "Jämtlands län", "Västernorrlands län"],
+  "Mellersta": ["Dalarnas län", "Gävleborgs län", "Södermanlands län", "Uppsala län", "Värmlands län", "Västmanlands län", "Örebro län"],
+  "Östra": ["Stockholms län", "Gotlands län"],
+  "Sydöstra": ["Östergötlands län", "Jönköpings län", "Kalmar län"],
+  "Västra": ["Västra Götalands län", "Hallands län"],
+  "Södra": ["Skåne län", "Blekinge län", "Kronobergs län"],
+};
+export const trvRegionsFor = (lanList = []) =>
+  Object.keys(TRV_REGIONS).filter((r) => lanList.some((l) => TRV_REGIONS[r].includes(l)));

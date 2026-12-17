@@ -2,7 +2,18 @@
 import { readFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 
-const { tenders = [], awards = [] } = JSON.parse(readFileSync("new.json", "utf8"));
+import { trvRegionsFor } from "./regions.mjs";
+
+const config = JSON.parse(readFileSync("config.json", "utf8"));
+const wanted = config.notifyRegions ?? [];
+// Notis bara för valda Trafikverket-regioner. Poster utan känt län tas med så att inget missas.
+const relevant = (x) => !wanted.length || !(x.regions ?? []).length || trvRegionsFor(x.regions).some((r) => wanted.includes(r));
+const tag = (x) => { const r = trvRegionsFor(x.regions); return r.length ? `[${r.join("/")}] ` : ""; };
+
+const all = JSON.parse(readFileSync("new.json", "utf8"));
+const tenders = (all.tenders ?? []).filter(relevant);
+const awards = (all.awards ?? []).filter(relevant);
+console.log(`Notiser: ${tenders.length} upphandlingar, ${awards.length} tilldelningar (regioner: ${wanted.join(", ") || "alla"})`);
 const msek = (v) => (v ? `${(v / 1e6).toLocaleString("sv-SE", { maximumFractionDigits: 1 })} MSEK` : "–");
 const gh = (...args) => { try { execFileSync("gh", args, { stdio: "inherit" }); } catch (e) { console.warn(e.message); } };
 
@@ -11,9 +22,10 @@ gh("label", "create", "tilldelning", "--color", "0E8A16", "--force");
 
 for (const t of tenders.slice(0, 25)) {
   gh("issue", "create", "--label", "ny-upphandling",
-    "--title", `${t.buyer}: ${t.title}`.slice(0, 240),
+    "--title", `${tag(t)}${t.buyer}: ${t.title}`.slice(0, 240),
     "--body", [
       `**Beställare:** ${t.buyer}${t.city ? ` (${t.city})` : ""}`,
+      (t.regions ?? []).length ? `**Län:** ${t.regions.join(", ")}` : "",
       `**Publicerad:** ${t.published ?? "–"}`,
       `**Sista anbudsdag:** ${t.deadline ?? "se annonsen"}`,
       t.estimated ? `**Uppskattat värde:** ${msek(t.estimated)}` : "",
@@ -23,9 +35,10 @@ for (const t of tenders.slice(0, 25)) {
 
 for (const a of awards.slice(0, 25)) {
   gh("issue", "create", "--label", "tilldelning",
-    "--title", `🏆 ${a.winners.join(", ") || "Tilldelad"} vann: ${a.buyer} – ${a.title}`.slice(0, 240),
+    "--title", `🏆 ${tag(a)}${a.winners.join(", ") || "Tilldelad"} vann: ${a.buyer} – ${a.title}`.slice(0, 240),
     "--body", [
       `**Beställare:** ${a.buyer}`,
+      (a.regions ?? []).length ? `**Län:** ${a.regions.join(", ")}` : "",
       `**Vinnare:** ${a.winners.join(", ") || "–"}`,
       `**Kontraktsvärde:** ${msek(a.value)}`,
       `**Antal anbud:** ${a.offers ?? "–"}`,

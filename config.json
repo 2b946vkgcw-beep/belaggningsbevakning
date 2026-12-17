@@ -18,5 +18,9 @@
     "vägunderhåll"
   ],
   "requireKeyword": false,
-  "awardsDaysBack": 730
+  "awardsDaysBack": 730,
+  "notifyRegions": [
+    "Mellersta",
+    "Norra"
+  ]
 }

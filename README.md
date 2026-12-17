@@ -18,6 +18,7 @@ Redigera `config.json` (pennan i GitHub-appen eller på webben):
 - `keywords` och `requireKeyword`: kräv att något av orden finns i titeln
 - `daysBack`: hur långt bakåt sökningen går
 - `country`: land (`SWE`)
+- `notifyRegions`: Trafikverket-regioner som ger notis (standard `["Mellersta", "Norra"]`; tom lista = hela Sverige). Poster utan känt län ger alltid notis.
 - `awardsDaysBack`: hur långt bakåt tilldelningar hämtas (standard 730 dagar)
 
 ## Tilldelningar
@@ -28,6 +29,10 @@ Statistiken överst visar vem som vunnit flest kontrakt i urvalet.
 Tilldelningsmeddelandet publiceras först när avtalet är tecknat. Själva **tilldelningsbeslutet** är en allmän
 handling. Knappen *Begär ut tilldelningsbeslut* öppnar ett färdigt mejl, till Trafikverkets registratur när
 beställaren är Trafikverket. Knappen visas också på stängda upphandlingar som ännu inte har någon tilldelning.
+
+## Regioner och län
+Väljaren *📍* filtrerar på Trafikverkets regioner (Norra, Mellersta, Östra, Sydöstra, Västra, Södra) eller enskilda län.
+Standard är **Mellersta + Norra**. Länet hämtas från TED:s utförandeort, med titel och beställarnamn som reserv.
 
 ## I appen
 - Tryck på ☆ för att bevaka en upphandling. Fliken *Bevakade* sorteras på sista anbudsdag.

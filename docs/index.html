@@ -137,7 +137,8 @@ let starred = new Set(store.get("starred", []));
 let readIds = new Set(store.get("read", []));
 let notes = store.get("notes", {});
 const prevVisit = store.get("lastVisit", null);
-let state = { tab: "all", q: "", open: true, onlyNew: false, kw: false, trv: true, year: null, winner: null, lan: store.get("lan", null) };
+const DEFAULT_AREA = "R:Mellersta+Norra"; // viktigaste områdena
+let state = { tab: "all", q: "", open: true, onlyNew: false, kw: false, trv: true, year: null, winner: null, lan: store.get("lan", DEFAULT_AREA) };
 let data = { items: [], updated: null };
 let awards = { items: [], updated: null };
 
@@ -177,7 +178,7 @@ const TRV_REGIONS = {
   "Västra": ["Västra Götalands län", "Hallands län"],
   "Södra": ["Skåne län", "Blekinge län", "Kronobergs län"],
 };
-const lanSetFor = (v) => v?.startsWith("R:") ? TRV_REGIONS[v.slice(2)] ?? [] : [v];
+const lanSetFor = (v) => v?.startsWith("R:") ? v.slice(2).split("+").flatMap((r) => TRV_REGIONS[r] ?? []) : [v];
 const matchLan = (x) => {
   if (!state.lan) return true;
   const r = x.regions ?? [];
@@ -186,7 +187,7 @@ const matchLan = (x) => {
   return r.some((l) => set.includes(l));
 };
 const trvRegionOf = (x) => [...new Set((x.regions ?? []).flatMap((l) => Object.keys(TRV_REGIONS).filter((r) => TRV_REGIONS[r].includes(l))))].join(", ");
-const lanLabel = (v) => v === NO_LAN ? "län saknas" : v.startsWith("R:") ? `Region ${v.slice(2)}` : v;
+const lanLabel = (v) => v === NO_LAN ? "län saknas" : v.startsWith("R:") ? `Region ${v.slice(2).replace("+", " + ")}` : v;
 const place = (x) => (x.regions ?? []).length ? x.regions.map((r) => r.replace(/s? län$/, "")).join(", ") : x.city;
 const matchQ = (x, extra = "") => { const q = state.q.trim().toLowerCase(); return !q || `${x.title} ${x.buyer} ${x.city} ${extra}`.toLowerCase().includes(q); };
 
@@ -221,11 +222,12 @@ function lanSelect() {
   for (const x of src) { const r = x.regions ?? []; if (!r.length) none++; for (const l of r) counts.set(l, (counts.get(l) ?? 0) + 1); }
   const opts = [...counts.entries()].sort((a, b) => a[0].localeCompare(b[0], "sv"))
     .map(([l, n]) => `<option value="${esc(l)}" ${state.lan === l ? "selected" : ""}>${esc(l)} (${n})</option>`).join("");
-  const regionOpts = Object.entries(TRV_REGIONS).map(([name, lan]) => {
+  const regionOpt = (v) => {
+    const lan = lanSetFor(v);
     const n = src.filter((x) => (x.regions ?? []).some((l) => lan.includes(l))).length;
-    const v = `R:${name}`;
-    return `<option value="${v}" ${state.lan === v ? "selected" : ""}>Region ${name} (${n})</option>`;
-  }).join("");
+    return `<option value="${v}" ${state.lan === v ? "selected" : ""}>${lanLabel(v)} (${n})</option>`;
+  };
+  const regionOpts = [DEFAULT_AREA, ...Object.keys(TRV_REGIONS).map((r) => `R:${r}`)].map(regionOpt).join("");
   return `<select class="chip lan ${state.lan ? "on" : ""}" id="lan" aria-label="Region eller län">
     <option value="">📍 Hela Sverige</option>
     <optgroup label="Trafikverkets regioner">${regionOpts}</optgroup>
