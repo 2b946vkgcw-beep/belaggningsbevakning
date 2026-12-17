@@ -21,6 +21,8 @@
   "awardsDaysBack": 730,
   "notifyRegions": [
     "Mellersta",
-    "Norra"
+    "Norra",
+    "Östra",
+    "Sydöstra"
   ]
 }

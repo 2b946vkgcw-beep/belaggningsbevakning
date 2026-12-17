@@ -137,7 +137,9 @@ let starred = new Set(store.get("starred", []));
 let readIds = new Set(store.get("read", []));
 let notes = store.get("notes", {});
 const prevVisit = store.get("lastVisit", null);
-const DEFAULT_AREA = "R:Mellersta+Norra"; // viktigaste områdena
+const DEFAULT_AREA = "R:Mellersta+Norra+Östra+Sydöstra"; // "Mina regioner"
+// Den som sparat förra standardvalet flyttas till det nya
+if (store.get("lan", null) === "R:Mellersta+Norra") store.set("lan", DEFAULT_AREA);
 let state = { tab: "all", q: "", open: true, onlyNew: false, kw: false, trv: true, year: null, winner: null, lan: store.get("lan", DEFAULT_AREA) };
 let data = { items: [], updated: null };
 let awards = { items: [], updated: null };
@@ -187,7 +189,7 @@ const matchLan = (x) => {
   return r.some((l) => set.includes(l));
 };
 const trvRegionOf = (x) => [...new Set((x.regions ?? []).flatMap((l) => Object.keys(TRV_REGIONS).filter((r) => TRV_REGIONS[r].includes(l))))].join(", ");
-const lanLabel = (v) => v === NO_LAN ? "län saknas" : v.startsWith("R:") ? `Region ${v.slice(2).replace("+", " + ")}` : v;
+const lanLabel = (v) => v === DEFAULT_AREA ? "⭐ Mina regioner" : v === NO_LAN ? "län saknas" : v.startsWith("R:") ? `Region ${v.slice(2).replace("+", " + ")}` : v;
 const place = (x) => (x.regions ?? []).length ? x.regions.map((r) => r.replace(/s? län$/, "")).join(", ") : x.city;
 const matchQ = (x, extra = "") => { const q = state.q.trim().toLowerCase(); return !q || `${x.title} ${x.buyer} ${x.city} ${extra}`.toLowerCase().includes(q); };
 
