@@ -77,7 +77,8 @@ function normalize(n) {
   const deadlines = strings(n["deadline-receipt-tender-date-lot"]).map(day).filter(Boolean).sort();
   return {
     id,
-    title: localized(n["notice-title"]) || "Utan titel",
+    // TED-titlar ser ut som "Sverige – Vägarbeten – Egentlig titel"
+    title: localized(n["notice-title"]).replace(/^Sverige\s+[–-]\s+[^–]+?\s+[–-]\s+/, "") || "Utan titel",
     buyer: localized(n["buyer-name"]) || "Okänd beställare",
     city: localized(n["buyer-city"]),
     published: day(strings(n["publication-date"])[0]),
