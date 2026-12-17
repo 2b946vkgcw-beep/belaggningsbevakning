@@ -25,5 +25,6 @@
     "Östra",
     "Sydöstra"
   ],
-  "notifyTank": false
+  "notifyTank": false,
+  "notifyMarking": false
 }

@@ -10,7 +10,8 @@ const wanted = config.notifyRegions ?? [];
 // Ren tankbeläggning (samma regel som i appen)
 const isTank = (x) => /tank/i.test(x.title) && !/massa|varm|asfalt|\babt?\b|\babs\b/i.test(x.title);
 const inRegion = (x) => !wanted.length || !(x.regions ?? []).length || trvRegionsFor(x.regions).some((r) => wanted.includes(r));
-const relevant = (x) => inRegion(x) && (config.notifyTank !== false || !isTank(x));
+const isMarking = (x) => /markering|linjemål|vägmålning/i.test(x.title) && !/beläggning|asfalt|massa/i.test(x.title);
+const relevant = (x) => inRegion(x) && (config.notifyTank !== false || !isTank(x)) && (config.notifyMarking !== false || !isMarking(x));
 const tag = (x) => { const r = trvRegionsFor(x.regions); return r.length ? `[${r.join("/")}] ` : ""; };
 
 const all = JSON.parse(readFileSync("new.json", "utf8"));

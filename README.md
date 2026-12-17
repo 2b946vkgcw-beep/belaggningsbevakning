@@ -20,6 +20,7 @@ Redigera `config.json` (pennan i GitHub-appen eller på webben):
 - `country`: land (`SWE`)
 - `notifyRegions`: Trafikverket-regioner som ger notis (standard `["Mellersta", "Norra", "Östra", "Sydöstra"]`; tom lista = hela Sverige). Poster utan känt län ger alltid notis.
 - `notifyTank`: `false` = ingen notis om rena tankbeläggningar
+- `notifyMarking`: `false` = ingen notis om rena vägmarkeringar
 - `awardsDaysBack`: hur långt bakåt tilldelningar hämtas (standard 730 dagar)
 
 ## Tilldelningar
@@ -37,6 +38,7 @@ Standard är **⭐ Mina regioner** (Mellersta, Norra, Östra, Sydöstra). Länet
 
 ## I appen
 - *Dölj tank* (på från början) döljer rena tankbeläggningar. Blandade jobb, t.ex. "tankbeläggning och massabeläggning", visas.
+- *Dölj vägmarkering* (på från början) döljer rena vägmarkeringsjobb. Blandade jobb, t.ex. "Asfalt och Linjemålning", visas.
 - Tryck på ☆ för att bevaka en upphandling. Fliken *Bevakade* sorteras på sista anbudsdag.
 - I detaljvyn lägger 📅 sista anbudsdag i iPhones Kalender med en påminnelse 3 dagar innan.
 - Anteckningar och bevakningar sparas på telefonen.
