@@ -96,7 +96,7 @@
   .sep { flex: none; width: 1px; background: var(--line); margin: 4px 2px; }
   .stats .tap { cursor: pointer; }
   .stats .tap span:first-child { color: var(--accent); }
-  select.chip { -webkit-appearance: none; appearance: none; font: inherit; font-size: 14px; padding-right: 26px; max-width: 220px;
+  select.chip { -webkit-appearance: none; appearance: none; font: inherit; font-size: 16px; padding-right: 26px; max-width: 220px;
     background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
     background-position: calc(100% - 14px) 52%, calc(100% - 9px) 52%; background-size: 5px 5px; background-repeat: no-repeat; flex: none; }
   select.chip.on { background-color: var(--accent); border-color: var(--accent); color: #fff; }
@@ -486,7 +486,8 @@ $("#chips").addEventListener("change", (e) => {
   state.lan = e.target.value || null; store.set("lan", state.lan); window.scrollTo(0, 0); render();
 });
 $("#chips").addEventListener("click", (e) => {
-  const b = e.target.closest(".chip"); if (!b) return;
+  // Bara knappar – ett tryck på regionlistan får inte rita om raden (då stängs listan direkt på iPhone)
+  const b = e.target.closest("button.chip"); if (!b) return;
   if (b.dataset.year) state.year = state.year === b.dataset.year ? null : b.dataset.year;
   else if ("clearwinner" in b.dataset) state.winner = null;
   else state[b.dataset.k] = !state[b.dataset.k];
