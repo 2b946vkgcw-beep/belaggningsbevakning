@@ -2,6 +2,7 @@
 <html lang="sv">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Beläggningsbevakning</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -120,6 +121,7 @@
 <dialog id="detail"><div class="sheet" id="sheet"></div></dialog>
 
 <script>
+const APP_VERSION = "2026-12-17.2"; // höj vid varje ändring av appen
 const KEYWORDS = ["underhållsbeläggning", "beläggning", "asfalt", "slitlager", "vägunderhåll", "ytbehandling", "lagning"];
 const CPV = {
   "45233220": "Ytbeläggningsarbeten för vägar", "45233222": "Beläggnings- och asfalteringsarbeten",
@@ -330,7 +332,7 @@ function renderInfo() {
     <div class="group"><div><p><b>Notiser:</b> Varje ny upphandling och tilldelning skapas som ett ärende i GitHub. Installera GitHub-appen och slå på notiser för att få en push på telefonen.</p>
     <p style="margin:0"><b>Ändra sökningen:</b> Redigera <code>config.json</code> i GitHub-repot.</p></div></div>
     ${repo ? `<a class="btn sec" href="${repo}/issues">Visa notiser (ärenden)</a><a class="btn sec" href="${repo}/actions">Hämta nu (kör manuellt)</a>` : ""}
-    <p class="meta">Bevakningar och anteckningar sparas bara på den här telefonen.</p>
+    <p class="meta">Bevakningar och anteckningar sparas bara på den här telefonen.<br>Version ${APP_VERSION}</p>
   </div>`;
 }
 
@@ -509,7 +511,21 @@ async function getJson(url) {
     return { updated: d.updated, items: d.items ?? d.tenders ?? [] };
   } catch { return { items: [], updated: null }; }
 }
+// Hemskärmsappar på iPhone kan visa en gammal sparad version. Jämför med den publicerade
+// sidan och ladda om med ny adress (som går förbi cachen) om den är nyare.
+async function checkForUpdate() {
+  try {
+    const html = await (await fetch(`index.html?t=${Date.now()}`, { cache: "no-store" })).text();
+    const live = html.match(/const APP_VERSION = "([^"]+)"/)?.[1];
+    if (live && live !== APP_VERSION && sessionStorage.getItem("reloadedFor") !== live) {
+      sessionStorage.setItem("reloadedFor", live);
+      location.replace(`${location.pathname}?v=${encodeURIComponent(live)}`);
+    }
+  } catch { /* offline */ }
+}
+
 async function load() {
+  checkForUpdate();
   [data, awards] = await Promise.all([getJson("data.json"), getJson("awards.json")]);
   render();
 }
