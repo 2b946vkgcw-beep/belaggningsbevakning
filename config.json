@@ -1,4 +1,7 @@
 {
+  "buyers": [
+    "Trafikverket"
+  ],
   "country": "SWE",
   "daysBack": 120,
   "cpvCodes": [

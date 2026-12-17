@@ -147,7 +147,7 @@ let awards = { items: [], updated: null };
 const CHIPS = {
   all: [["open", "Öppna"], ["noTank", "Dölj tank"], ["noMarking", "Dölj vägmarkering"], ["onlyNew", "Nya"], ["kw", "Nyckelord"]],
   starred: [["open", "Öppna"], ["noTank", "Dölj tank"], ["noMarking", "Dölj vägmarkering"]],
-  awards: [["trv", "Trafikverket"], ["noTank", "Dölj tank"], ["noMarking", "Dölj vägmarkering"], ["onlyNew", "Nya"]],
+  awards: [["noTank", "Dölj tank"], ["noMarking", "Dölj vägmarkering"], ["onlyNew", "Nya"]],
 };
 
 const $ = (s) => document.querySelector(s);
@@ -213,7 +213,7 @@ const awardYear = (a) => (a.decided ?? a.published ?? "").slice(0, 4);
 
 function visibleAwards() {
   return awards.items.filter((a) =>
-    (!state.trv || isTrv(a)) && (!state.onlyNew || isNew(a)) && matchLan(a) && (!state.noTank || !isTank(a)) && (!state.noMarking || !isMarking(a)) &&
+    (!state.onlyNew || isNew(a)) && matchLan(a) && (!state.noTank || !isTank(a)) && (!state.noMarking || !isMarking(a)) &&
     (!state.year || awardYear(a) === state.year) &&
     (!state.winner || a.winners.includes(state.winner)) &&
     matchQ(a, `${a.winners.join(" ")} ${a.tenderers.join(" ")}`));

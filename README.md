@@ -14,6 +14,7 @@ Bevakar offentliga upphandlingar inom underhållsbeläggning och asfalt. Allt sk
 
 ## Ändra bevakningen
 Redigera `config.json` (pennan i GitHub-appen eller på webben):
+- `buyers`: bara dessa beställare hämtas (standard `["Trafikverket"]`; tom lista = alla, även kommuner)
 - `cpvCodes`: vilka CPV-koder som söks
 - `keywords` och `requireKeyword`: kräv att något av orden finns i titeln
 - `daysBack`: hur långt bakåt sökningen går
@@ -25,7 +26,7 @@ Redigera `config.json` (pennan i GitHub-appen eller på webben):
 
 ## Tilldelningar
 Fliken 🏆 *Tilldelningar* visar meddelanden om tilldelning från TED: vinnare, kontraktsvärde, alla anbudssummor,
-anbudsgivare, antal anbud, datum för tilldelningsbeslut och avtal. Filtret *Trafikverket* är på från början.
+anbudsgivare, antal anbud, datum för tilldelningsbeslut och avtal.
 Statistiken överst visar vem som vunnit flest kontrakt i urvalet.
 
 Tilldelningsmeddelandet publiceras först när avtalet är tecknat. Själva **tilldelningsbeslutet** är en allmän

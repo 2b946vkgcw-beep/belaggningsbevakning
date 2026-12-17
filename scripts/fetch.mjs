@@ -138,18 +138,22 @@ function merge(file, fetched, keepDays, keep = () => true) {
   return { items, fresh: firstRun ? [] : fresh, now };
 }
 
+// Endast utvalda beställare (t.ex. Trafikverket). Tom lista = alla.
+const buyers = (config.buyers ?? []).map((b) => b.toLowerCase());
+const buyerOk = (x) => !buyers.length || buyers.some((b) => (x.buyer ?? "").toLowerCase().includes(b));
+
 // 1. Pågående upphandlingar
 const kw = (config.keywords ?? []).map((k) => k.toLowerCase());
 let tenders = (await search(`${base(config.daysBack)} SORT BY publication-date DESC`, TENDER_FIELDS))
-  .map(normalizeTender).filter((t) => !NON_TENDER_TYPES.test(t.type));
+  .map(normalizeTender).filter((t) => !NON_TENDER_TYPES.test(t.type) && buyerOk(t));
 if (config.requireKeyword && kw.length) tenders = tenders.filter((t) => kw.some((k) => t.title.toLowerCase().includes(k)));
-const T = merge("docs/data.json", tenders, 365, (t) => !NON_TENDER_TYPES.test(t.type ?? ""));
+const T = merge("docs/data.json", tenders, 365, (t) => !NON_TENDER_TYPES.test(t.type ?? "") && buyerOk(t));
 
 // 2. Tilldelningar
 const A = merge("docs/awards.json",
   (await search(`${base(config.awardsDaysBack ?? 730)} AND notice-type IN (can-standard can-social can-desg can-tran veat) SORT BY publication-date DESC`, AWARD_FIELDS))
-    .map(normalizeAward).filter((a) => AWARD_TYPES.test(a.type)),
-  config.awardsDaysBack ?? 730);
+    .map(normalizeAward).filter((a) => AWARD_TYPES.test(a.type) && buyerOk(a)),
+  config.awardsDaysBack ?? 730, buyerOk);
 
 // Koppla ihop: upphandling → tilldelning via procedure-identifier
 const awardByProc = new Map(A.items.filter((a) => a.procedure).map((a) => [a.procedure, a.id]));
