@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:34:43.092Z",
+ "updated": "2026-12-17T18:42:13.468Z",
  "count": 159,
  "items": [
   {
@@ -47,7 +47,10 @@
    "decided": "2026-11-26",
    "signed": "2026-12-09",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "864221-2026",
@@ -91,7 +94,10 @@
    "decided": "2026-10-02",
    "signed": "2026-11-04",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Skåne län"
+   ]
   },
   {
    "id": "848414-2026",
@@ -141,7 +147,8 @@
    "decided": "2026-11-05",
    "signed": "2026-11-18",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": []
   },
   {
    "id": "798129-2026",
@@ -196,7 +203,10 @@
    "decided": "2026-10-09",
    "signed": "2026-10-09",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Jönköpings län"
+   ]
   },
   {
    "id": "793770-2026",
@@ -236,7 +246,10 @@
    "decided": "2026-10-26",
    "signed": "2026-11-12",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "771861-2026",
@@ -307,7 +320,10 @@
    "decided": "2026-09-22",
    "signed": "2026-10-26",
    "procedureType": "neg-w-call",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Uppsala län"
+   ]
   },
   {
    "id": "631467-2026",
@@ -352,7 +368,10 @@
    "decided": "2026-05-08",
    "signed": "2026-05-28",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Gävleborgs län"
+   ]
   },
   {
    "id": "617693-2026",
@@ -397,7 +416,8 @@
    "decided": "2026-08-10",
    "signed": "2026-09-06",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": []
   },
   {
    "id": "612434-2026",
@@ -442,7 +462,10 @@
    "decided": "2026-05-19",
    "signed": "2026-07-07",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "470718-2026",
@@ -484,7 +507,10 @@
    "decided": "2026-02-23",
    "signed": "2026-02-23",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Södermanlands län"
+   ]
   },
   {
    "id": "431735-2026",
@@ -516,7 +542,10 @@
    "decided": null,
    "signed": null,
    "procedureType": "restricted",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Uppsala län"
+   ]
   },
   {
    "id": "429057-2026",
@@ -556,7 +585,10 @@
    "decided": "2026-04-24",
    "signed": "2026-04-24",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Blekinge län"
+   ]
   },
   {
    "id": "427111-2026",
@@ -590,7 +622,10 @@
    "decided": "2026-02-02",
    "signed": "2026-02-27",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Kalmar län"
+   ]
   },
   {
    "id": "420178-2026",
@@ -625,7 +660,10 @@
    "decided": "2026-06-01",
    "signed": "2026-06-16",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Kalmar län"
+   ]
   },
   {
    "id": "401226-2026",
@@ -674,7 +712,10 @@
    "decided": "2026-05-08",
    "signed": "2026-05-08",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "383298-2026",
@@ -717,7 +758,8 @@
    "decided": "2026-05-21",
    "signed": "2026-06-02",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": []
   },
   {
    "id": "328606-2026",
@@ -781,7 +823,10 @@
    "decided": "2026-02-24",
    "signed": "2026-03-13",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "323624-2026",
@@ -826,7 +871,10 @@
    "decided": "2025-03-14",
    "signed": "2025-04-03",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Jönköpings län"
+   ]
   },
   {
    "id": "320159-2026",
@@ -879,7 +927,10 @@
    "decided": "2026-04-16",
    "signed": "2026-05-05",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "303644-2026",
@@ -941,7 +992,10 @@
    "decided": "2026-03-10",
    "signed": "2026-03-25",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "294838-2026",
@@ -980,7 +1034,8 @@
    "decided": "2026-04-07",
    "signed": "2026-04-24",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": []
   },
   {
    "id": "274329-2026",
@@ -1014,7 +1069,10 @@
    "decided": "2026-02-27",
    "signed": "2026-03-12",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Gotlands län"
+   ]
   },
   {
    "id": "250619-2026",
@@ -1050,7 +1108,10 @@
    "decided": "2026-02-12",
    "signed": "2026-02-26",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Uppsala län"
+   ]
   },
   {
    "id": "248622-2026",
@@ -1088,7 +1149,10 @@
    "decided": "2026-02-25",
    "signed": "2026-03-11",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Uppsala län"
+   ]
   },
   {
    "id": "250326-2026",
@@ -1128,7 +1192,10 @@
    "decided": "2026-02-25",
    "signed": "2026-03-13",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Södermanlands län"
+   ]
   },
   {
    "id": "249600-2026",
@@ -1180,7 +1247,10 @@
    "decided": "2026-03-25",
    "signed": "2026-04-09",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Uppsala län"
+   ]
   },
   {
    "id": "235591-2026",
@@ -1252,7 +1322,10 @@
    "decided": "2026-03-13",
    "signed": "2026-03-13",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Jönköpings län"
+   ]
   },
   {
    "id": "218415-2026",
@@ -1311,7 +1384,10 @@
    "decided": "2026-03-11",
    "signed": "2026-03-25",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Skåne län"
+   ]
   },
   {
    "id": "211885-2026",
@@ -1359,7 +1435,10 @@
    "decided": "2026-03-10",
    "signed": "2026-03-25",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "214094-2026",
@@ -1396,7 +1475,10 @@
    "decided": "2026-02-12",
    "signed": "2026-02-26",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "213027-2026",
@@ -1433,7 +1515,10 @@
    "decided": "2026-02-12",
    "signed": "2026-02-26",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "209104-2026",
@@ -1486,7 +1571,10 @@
    "decided": "2026-03-02",
    "signed": "2026-03-19",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "208511-2026",
@@ -1537,7 +1625,10 @@
    "decided": null,
    "signed": "2026-03-16",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "198613-2026",
@@ -1566,7 +1657,10 @@
    "decided": null,
    "signed": null,
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "175087-2026",
@@ -1628,7 +1722,10 @@
    "decided": "2026-01-08",
    "signed": "2026-02-27",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "168086-2026",
@@ -1679,7 +1776,10 @@
    "decided": "2026-02-23",
    "signed": "2026-03-09",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "167632-2026",
@@ -1731,7 +1831,10 @@
    "decided": "2026-02-16",
    "signed": "2026-03-02",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "162437-2026",
@@ -1774,7 +1877,10 @@
    "decided": "2026-02-09",
    "signed": "2026-02-28",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "157158-2026",
@@ -1817,7 +1923,10 @@
    "decided": "2026-02-10",
    "signed": "2026-03-02",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Gävleborgs län"
+   ]
   },
   {
    "id": "153302-2026",
@@ -1866,7 +1975,10 @@
    "decided": "2026-02-16",
    "signed": "2026-03-02",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västernorrlands län"
+   ]
   },
   {
    "id": "144758-2026",
@@ -1922,7 +2034,10 @@
    "decided": "2026-02-13",
    "signed": "2026-02-26",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "144044-2026",
@@ -1964,7 +2079,10 @@
    "decided": "2026-02-13",
    "signed": "2026-02-25",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "143972-2026",
@@ -2003,7 +2121,10 @@
    "decided": "2026-02-13",
    "signed": "2026-02-26",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "143671-2026",
@@ -2045,7 +2166,11 @@
    "decided": "2026-02-02",
    "signed": "2026-02-20",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västernorrlands län",
+    "Jämtlands län"
+   ]
   },
   {
    "id": "139829-2026",
@@ -2079,7 +2204,10 @@
    "decided": "2026-01-27",
    "signed": "2026-02-23",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Gävleborgs län"
+   ]
   },
   {
    "id": "131024-2026",
@@ -2118,7 +2246,10 @@
    "decided": "2026-02-10",
    "signed": "2026-02-23",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "133057-2026",
@@ -2155,7 +2286,10 @@
    "decided": "2026-02-04",
    "signed": "2026-02-19",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Södermanlands län"
+   ]
   },
   {
    "id": "124021-2026",
@@ -2191,7 +2325,10 @@
    "decided": "2026-01-28",
    "signed": "2026-02-17",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Gävleborgs län"
+   ]
   },
   {
    "id": "125629-2026",
@@ -2225,7 +2362,10 @@
    "decided": "2026-02-04",
    "signed": "2026-02-19",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Gävleborgs län"
+   ]
   },
   {
    "id": "126164-2026",
@@ -2266,7 +2406,10 @@
    "decided": "2026-02-04",
    "signed": "2026-02-19",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Värmlands län"
+   ]
   },
   {
    "id": "122771-2026",
@@ -2308,7 +2451,10 @@
    "decided": "2026-02-04",
    "signed": "2026-02-16",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Örebro län"
+   ]
   },
   {
    "id": "122275-2026",
@@ -2353,7 +2499,10 @@
    "decided": "2026-02-06",
    "signed": "2026-02-18",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "122337-2026",
@@ -2399,7 +2548,10 @@
    "decided": "2024-12-20",
    "signed": "2025-02-05",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västernorrlands län"
+   ]
   },
   {
    "id": "123402-2026",
@@ -2442,7 +2594,10 @@
    "decided": "2024-12-20",
    "signed": "2025-01-01",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "122184-2026",
@@ -2478,7 +2633,10 @@
    "decided": "2026-02-04",
    "signed": "2026-02-16",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "119599-2026",
@@ -2512,7 +2670,10 @@
    "decided": "2026-01-29",
    "signed": "2026-02-13",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Värmlands län"
+   ]
   },
   {
    "id": "119848-2026",
@@ -2558,7 +2719,10 @@
    "decided": "2025-06-13",
    "signed": "2025-06-13",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "114034-2026",
@@ -2595,7 +2759,10 @@
    "decided": "2026-01-28",
    "signed": "2026-02-10",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västmanlands län"
+   ]
   },
   {
    "id": "109322-2026",
@@ -2632,7 +2799,10 @@
    "decided": "2026-01-28",
    "signed": "2026-02-10",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Södermanlands län"
+   ]
   },
   {
    "id": "108830-2026",
@@ -2674,7 +2844,10 @@
    "decided": "2026-02-02",
    "signed": "2026-02-12",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "110395-2026",
@@ -2711,7 +2884,10 @@
    "decided": "2026-01-26",
    "signed": "2026-02-11",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "106111-2026",
@@ -2747,7 +2923,10 @@
    "decided": "2026-01-28",
    "signed": "2026-02-10",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Örebro län"
+   ]
   },
   {
    "id": "106472-2026",
@@ -2798,7 +2977,10 @@
    "decided": "2026-01-30",
    "signed": "2026-02-11",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västernorrlands län"
+   ]
   },
   {
    "id": "104939-2026",
@@ -2845,7 +3027,10 @@
    "decided": "2026-01-16",
    "signed": "2026-02-05",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Östergötlands län"
+   ]
   },
   {
    "id": "102711-2026",
@@ -2919,7 +3104,10 @@
    "decided": "2025-09-18",
    "signed": "2026-02-10",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "72173-2026",
@@ -2970,7 +3158,10 @@
    "decided": "2026-01-16",
    "signed": "2026-01-29",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "66271-2026",
@@ -3012,7 +3203,10 @@
    "decided": "2025-12-18",
    "signed": "2025-12-18",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "44342-2026",
@@ -3052,7 +3246,10 @@
    "decided": "2025-12-16",
    "signed": "2026-01-16",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "27174-2026",
@@ -3117,7 +3314,10 @@
    "decided": "2025-12-04",
    "signed": "2026-01-09",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "27529-2026",
@@ -3157,7 +3357,10 @@
    "decided": "2025-12-16",
    "signed": "2026-01-09",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Värmlands län"
+   ]
   },
   {
    "id": "18486-2026",
@@ -3200,7 +3403,10 @@
    "decided": "2025-12-04",
    "signed": "2025-12-16",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Södermanlands län"
+   ]
   },
   {
    "id": "17696-2026",
@@ -3240,7 +3446,10 @@
    "decided": "2025-12-17",
    "signed": "2026-01-09",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Södermanlands län"
+   ]
   },
   {
    "id": "9895-2026",
@@ -3278,7 +3487,10 @@
    "decided": "2025-11-21",
    "signed": "2025-12-08",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Jämtlands län"
+   ]
   },
   {
    "id": "6710-2026",
@@ -3323,7 +3535,8 @@
    "decided": "2025-12-02",
    "signed": "2026-01-05",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": []
   },
   {
    "id": "854681-2025",
@@ -3368,7 +3581,8 @@
    "decided": "2024-08-26",
    "signed": "2024-09-15",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": []
   },
   {
    "id": "846793-2025",
@@ -3414,7 +3628,10 @@
    "decided": "2025-11-21",
    "signed": "2025-12-15",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Örebro län"
+   ]
   },
   {
    "id": "849986-2025",
@@ -3460,7 +3677,10 @@
    "decided": "2025-11-17",
    "signed": "2025-12-15",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västmanlands län"
+   ]
   },
   {
    "id": "840370-2025",
@@ -3506,7 +3726,10 @@
    "decided": "2025-06-13",
    "signed": "2025-06-13",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "804376-2025",
@@ -3534,7 +3757,10 @@
    "decided": null,
    "signed": null,
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "797057-2025",
@@ -3580,7 +3806,10 @@
    "decided": "2025-10-21",
    "signed": "2025-11-05",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Skåne län"
+   ]
   },
   {
    "id": "746144-2025",
@@ -3626,7 +3855,10 @@
    "decided": "2025-10-21",
    "signed": "2025-11-07",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Uppsala län"
+   ]
   },
   {
    "id": "724359-2025",
@@ -3672,7 +3904,10 @@
    "decided": "2025-09-12",
    "signed": "2025-10-16",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "686412-2025",
@@ -3710,7 +3945,10 @@
    "decided": "2025-09-25",
    "signed": "2025-09-26",
    "procedureType": "neg-wo-call",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "647696-2025",
@@ -3750,7 +3988,10 @@
    "decided": "2025-09-17",
    "signed": "2025-10-01",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Gotlands län"
+   ]
   },
   {
    "id": "544031-2025",
@@ -3812,7 +4053,10 @@
    "decided": "2024-12-03",
    "signed": "2025-03-15",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "516178-2025",
@@ -3856,7 +4100,10 @@
    "decided": "2025-02-20",
    "signed": "2025-02-20",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "505544-2025",
@@ -3902,7 +4149,8 @@
    "decided": "2023-01-12",
    "signed": "2023-02-02",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": []
   },
   {
    "id": "475764-2025",
@@ -3948,7 +4196,10 @@
    "decided": "2025-06-26",
    "signed": "2025-07-10",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Jämtlands län"
+   ]
   },
   {
    "id": "464107-2025",
@@ -3983,7 +4234,10 @@
    "decided": null,
    "signed": "2025-07-10",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Skåne län"
+   ]
   },
   {
    "id": "428521-2025",
@@ -4037,7 +4291,10 @@
    "decided": "2025-04-09",
    "signed": "2025-06-11",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "429214-2025",
@@ -4091,7 +4348,10 @@
    "decided": "2025-04-09",
    "signed": "2025-06-11",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "425840-2025",
@@ -4145,7 +4405,10 @@
    "decided": "2025-04-09",
    "signed": "2025-06-11",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "427026-2025",
@@ -4199,7 +4462,10 @@
    "decided": "2025-04-09",
    "signed": "2025-06-11",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "426735-2025",
@@ -4253,7 +4519,10 @@
    "decided": "2025-04-09",
    "signed": "2025-06-11",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "429571-2025",
@@ -4307,7 +4576,10 @@
    "decided": "2025-04-09",
    "signed": "2025-06-11",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "427396-2025",
@@ -4361,7 +4633,10 @@
    "decided": "2025-04-09",
    "signed": "2025-06-11",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "425564-2025",
@@ -4400,7 +4675,10 @@
    "decided": "2025-05-06",
    "signed": "2025-05-07",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Östergötlands län"
+   ]
   },
   {
    "id": "423475-2025",
@@ -4439,7 +4717,10 @@
    "decided": "2025-05-06",
    "signed": "2025-05-07",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Östergötlands län"
+   ]
   },
   {
    "id": "412008-2025",
@@ -4487,7 +4768,10 @@
    "decided": "2025-05-19",
    "signed": "2025-06-02",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "414316-2025",
@@ -4532,7 +4816,10 @@
    "decided": "2025-05-06",
    "signed": "2025-05-23",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "407512-2025",
@@ -4568,7 +4855,10 @@
    "decided": "2025-05-30",
    "signed": "2025-06-13",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "378812-2025",
@@ -4614,7 +4904,10 @@
    "decided": "2025-05-02",
    "signed": "2025-05-03",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "377054-2025",
@@ -4648,7 +4941,10 @@
    "decided": "2025-04-09",
    "signed": "2025-05-12",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Örebro län"
+   ]
   },
   {
    "id": "338523-2025",
@@ -4687,7 +4983,10 @@
    "decided": "2025-05-08",
    "signed": "2025-05-23",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Jönköpings län"
+   ]
   },
   {
    "id": "335484-2025",
@@ -4759,7 +5058,10 @@
    "decided": "2025-03-31",
    "signed": "2025-05-09",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västmanlands län"
+   ]
   },
   {
    "id": "302783-2025",
@@ -4811,7 +5113,10 @@
    "decided": "2025-04-11",
    "signed": "2025-05-01",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "269164-2025",
@@ -4843,7 +5148,10 @@
    "decided": "2025-03-11",
    "signed": "2025-03-24",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "265172-2025",
@@ -4893,7 +5201,10 @@
    "decided": "2024-12-05",
    "signed": "2024-12-06",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Södermanlands län"
+   ]
   },
   {
    "id": "265483-2025",
@@ -4938,7 +5249,10 @@
    "decided": "2025-02-28",
    "signed": "2025-03-01",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Södermanlands län"
+   ]
   },
   {
    "id": "264330-2025",
@@ -4983,7 +5297,10 @@
    "decided": "2025-02-28",
    "signed": "2025-03-01",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Södermanlands län"
+   ]
   },
   {
    "id": "265031-2025",
@@ -5026,7 +5343,10 @@
    "decided": "2025-02-07",
    "signed": "2025-03-01",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Skåne län"
+   ]
   },
   {
    "id": "256265-2025",
@@ -5063,7 +5383,10 @@
    "decided": "2025-03-28",
    "signed": "2025-04-15",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "232320-2025",
@@ -5100,7 +5423,10 @@
    "decided": "2025-03-19",
    "signed": "2025-04-01",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "232250-2025",
@@ -5143,7 +5469,10 @@
    "decided": "2025-03-20",
    "signed": "2025-04-01",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "234843-2025",
@@ -5184,7 +5513,10 @@
    "decided": "2025-03-17",
    "signed": "2025-03-31",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "226040-2025",
@@ -5221,7 +5553,10 @@
    "decided": null,
    "signed": null,
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "222489-2025",
@@ -5257,7 +5592,10 @@
    "decided": "2025-03-19",
    "signed": "2025-04-02",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Uppsala län"
+   ]
   },
   {
    "id": "222471-2025",
@@ -5291,7 +5629,10 @@
    "decided": "2025-03-12",
    "signed": "2025-04-02",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Gävleborgs län"
+   ]
   },
   {
    "id": "205975-2025",
@@ -5328,7 +5669,10 @@
    "decided": "2025-03-05",
    "signed": "2025-03-27",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "206107-2025",
@@ -5369,7 +5713,10 @@
    "decided": "2025-03-14",
    "signed": "2025-03-26",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "200297-2025",
@@ -5408,7 +5755,11 @@
    "decided": "2025-02-28",
    "signed": "2025-03-24",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västernorrlands län",
+    "Jämtlands län"
+   ]
   },
   {
    "id": "201211-2025",
@@ -5447,7 +5798,11 @@
    "decided": "2025-02-28",
    "signed": "2025-03-24",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Jämtlands län",
+    "Västernorrlands län"
+   ]
   },
   {
    "id": "200351-2025",
@@ -5484,7 +5839,10 @@
    "decided": "2025-03-03",
    "signed": "2025-03-21",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "201542-2025",
@@ -5528,7 +5886,11 @@
    "decided": "2025-02-06",
    "signed": "2025-03-24",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västernorrlands län",
+    "Jämtlands län"
+   ]
   },
   {
    "id": "200289-2025",
@@ -5569,7 +5931,10 @@
    "decided": "2025-02-21",
    "signed": "2025-03-24",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "200969-2025",
@@ -5611,7 +5976,11 @@
    "decided": "2025-02-10",
    "signed": "2025-03-24",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västernorrlands län",
+    "Jämtlands län"
+   ]
   },
   {
    "id": "193429-2025",
@@ -5650,7 +6019,10 @@
    "decided": "2025-03-05",
    "signed": "2025-03-21",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "189660-2025",
@@ -5701,7 +6073,10 @@
    "decided": "2025-02-21",
    "signed": "2025-03-11",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Uppsala län"
+   ]
   },
   {
    "id": "184959-2025",
@@ -5738,7 +6113,10 @@
    "decided": "2025-02-24",
    "signed": "2025-03-12",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "185204-2025",
@@ -5775,7 +6153,10 @@
    "decided": "2025-02-12",
    "signed": "2025-03-18",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "183153-2025",
@@ -5812,7 +6193,10 @@
    "decided": "2025-02-21",
    "signed": "2025-03-14",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "184915-2025",
@@ -5853,7 +6237,10 @@
    "decided": "2025-02-06",
    "signed": "2025-03-17",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "183050-2025",
@@ -5893,7 +6280,10 @@
    "decided": "2025-02-17",
    "signed": "2025-03-14",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "184182-2025",
@@ -5934,7 +6324,10 @@
    "decided": "2025-02-17",
    "signed": "2025-03-12",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "185029-2025",
@@ -5971,7 +6364,10 @@
    "decided": "2025-02-17",
    "signed": "2025-03-12",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "184003-2025",
@@ -6010,7 +6406,10 @@
    "decided": "2025-02-26",
    "signed": "2025-03-18",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Södermanlands län"
+   ]
   },
   {
    "id": "178030-2025",
@@ -6050,7 +6449,10 @@
    "decided": null,
    "signed": null,
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "162116-2025",
@@ -6086,7 +6488,10 @@
    "decided": "2025-01-28",
    "signed": "2025-03-04",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Hallands län"
+   ]
   },
   {
    "id": "152846-2025",
@@ -6123,7 +6528,10 @@
    "decided": "2025-01-16",
    "signed": "2025-02-11",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Örebro län"
+   ]
   },
   {
    "id": "151202-2025",
@@ -6157,7 +6565,10 @@
    "decided": "2025-02-12",
    "signed": "2025-03-04",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Gävleborgs län"
+   ]
   },
   {
    "id": "149544-2025",
@@ -6198,7 +6609,10 @@
    "decided": "2025-02-11",
    "signed": "2025-02-12",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Östergötlands län"
+   ]
   },
   {
    "id": "137556-2025",
@@ -6232,7 +6646,10 @@
    "decided": "2025-01-30",
    "signed": "2025-02-20",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "137027-2025",
@@ -6270,7 +6687,10 @@
    "decided": "2025-02-10",
    "signed": "2025-02-25",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Kronobergs län"
+   ]
   },
   {
    "id": "137434-2025",
@@ -6309,7 +6729,10 @@
    "decided": "2025-02-13",
    "signed": "2025-02-27",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Örebro län"
+   ]
   },
   {
    "id": "139764-2025",
@@ -6350,7 +6773,10 @@
    "decided": "2025-02-13",
    "signed": "2025-02-27",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Uppsala län"
+   ]
   },
   {
    "id": "121149-2025",
@@ -6384,7 +6810,10 @@
    "decided": "2025-01-29",
    "signed": "2025-02-18",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Gävleborgs län"
+   ]
   },
   {
    "id": "123045-2025",
@@ -6418,7 +6847,10 @@
    "decided": "2025-01-30",
    "signed": "2025-02-17",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Värmlands län"
+   ]
   },
   {
    "id": "113224-2025",
@@ -6458,7 +6890,12 @@
    "decided": "2024-12-20",
    "signed": "2025-02-05",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Värmlands län",
+    "Dalarnas län",
+    "Gävleborgs län"
+   ]
   },
   {
    "id": "113291-2025",
@@ -6494,7 +6931,11 @@
    "decided": "2025-01-28",
    "signed": "2025-02-13",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län",
+    "Gotlands län"
+   ]
   },
   {
    "id": "105161-2025",
@@ -6523,7 +6964,10 @@
    "decided": null,
    "signed": null,
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "100089-2025",
@@ -6560,7 +7004,10 @@
    "decided": "2025-01-16",
    "signed": "2025-02-11",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västmanlands län"
+   ]
   },
   {
    "id": "84102-2025",
@@ -6607,7 +7054,10 @@
    "decided": "2024-11-08",
    "signed": "2024-11-25",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Skåne län"
+   ]
   },
   {
    "id": "81924-2025",
@@ -6645,7 +7095,10 @@
    "decided": "2025-01-16",
    "signed": "2025-01-30",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Södermanlands län"
+   ]
   },
   {
    "id": "72239-2025",
@@ -6699,7 +7152,10 @@
    "decided": "2024-02-06",
    "signed": "2024-02-29",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "69292-2025",
@@ -6751,7 +7207,10 @@
    "decided": "2024-11-27",
    "signed": "2024-11-28",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "48036-2025",
@@ -6784,7 +7243,10 @@
    "decided": "2024-12-03",
    "signed": "2024-12-16",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Jämtlands län"
+   ]
   },
   {
    "id": "35217-2025",
@@ -6833,7 +7295,10 @@
    "decided": "2024-06-24",
    "signed": "2025-01-14",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "792686-2024",
@@ -6875,7 +7340,10 @@
    "decided": "2024-12-09",
    "signed": "2024-12-10",
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": [
+    "Jönköpings län"
+   ]
   },
   {
    "id": "779705-2024",
@@ -6914,7 +7382,8 @@
    "decided": "2024-09-24",
    "signed": null,
    "procedureType": "open",
-   "firstSeen": "2026-12-17T18:32:47.244Z"
+   "firstSeen": "2026-12-17T18:32:47.244Z",
+   "regions": []
   }
  ]
 }

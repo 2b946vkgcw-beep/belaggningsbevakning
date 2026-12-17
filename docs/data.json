@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:34:42.490Z",
+ "updated": "2026-12-17T18:42:11.479Z",
  "count": 52,
  "items": [
   {
@@ -22,7 +22,11 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "0a0966d2-9b50-4dd7-9963-e3253914543e",
    "estimated": 145000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Västerbottens län",
+    "Norrbottens län"
+   ]
   },
   {
    "id": "878805-2026",
@@ -39,7 +43,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "d930b9c6-0109-46cb-a901-e73d84f8f1a4",
    "estimated": 40000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Skåne län"
+   ]
   },
   {
    "id": "878931-2026",
@@ -56,7 +63,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "be52c17a-b173-4969-ad21-9ffaa8fd03aa",
    "estimated": 85000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Södermanlands län"
+   ]
   },
   {
    "id": "874571-2026",
@@ -78,7 +88,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "0e8c18e9-d2c7-467a-9b42-0b9bcb463d98",
    "estimated": 68000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Norrbottens län"
+   ]
   },
   {
    "id": "870441-2026",
@@ -95,7 +108,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "68c5498e-4b03-462e-83a0-05e77fb66983",
    "estimated": 90000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Värmlands län"
+   ]
   },
   {
    "id": "868635-2026",
@@ -115,7 +131,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "bb153099-006c-4fc8-9723-531dafd0171a",
    "estimated": 130000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Västernorrlands län"
+   ]
   },
   {
    "id": "866614-2026",
@@ -135,7 +154,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "178ea19c-f935-4b5c-a0f7-1fb11650e7a4",
    "estimated": 20000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Värmlands län"
+   ]
   },
   {
    "id": "864917-2026",
@@ -152,7 +174,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "18cc0a06-6dc8-4ce7-a6b0-68a91f6702fe",
    "estimated": 81000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Gävleborgs län"
+   ]
   },
   {
    "id": "866078-2026",
@@ -174,7 +199,11 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "6982cba2-650f-4305-acf3-86f72c5257cc",
    "estimated": 80000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Västernorrlands län",
+    "Jämtlands län"
+   ]
   },
   {
    "id": "867847-2026",
@@ -196,7 +225,11 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "165878a0-e874-49de-9853-cfd66efbf833",
    "estimated": 140000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Västernorrlands län",
+    "Jämtlands län"
+   ]
   },
   {
    "id": "860605-2026",
@@ -213,7 +246,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "60049b2f-a0cc-41fd-a193-4433d5361a9a",
    "estimated": 100000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Örebro län"
+   ]
   },
   {
    "id": "860651-2026",
@@ -230,7 +266,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "68c5498e-4b03-462e-83a0-05e77fb66983",
    "estimated": 90000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Värmlands län"
+   ]
   },
   {
    "id": "846146-2026",
@@ -247,7 +286,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "db57c4ce-1413-445e-b907-48d58fcaf9aa",
    "estimated": 70000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Gävleborgs län"
+   ]
   },
   {
    "id": "846717-2026",
@@ -271,7 +313,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "592ff095-b7b5-4bfe-99f4-225c4455a3ae",
    "estimated": 20000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "844125-2026",
@@ -288,7 +333,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "0ef84bf1-fa82-41c7-9040-daa8c029c1e4",
    "estimated": 130600000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Gävleborgs län"
+   ]
   },
   {
    "id": "839441-2026",
@@ -305,7 +353,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "d041b875-af2a-4c89-802a-179e45e99d27",
    "estimated": 101000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "837551-2026",
@@ -322,7 +373,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "5ba4a1d9-0ff4-40b9-ba38-aaa30fe69923",
    "estimated": 46000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Värmlands län"
+   ]
   },
   {
    "id": "832691-2026",
@@ -344,7 +398,30 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "23cf1576-f289-46e9-abf2-98032ff1793b",
    "estimated": 5000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Stockholms län",
+    "Uppsala län",
+    "Södermanlands län",
+    "Östergötlands län",
+    "Örebro län",
+    "Västmanlands län",
+    "Jönköpings län",
+    "Kronobergs län",
+    "Kalmar län",
+    "Gotlands län",
+    "Blekinge län",
+    "Skåne län",
+    "Hallands län",
+    "Västra Götalands län",
+    "Värmlands län",
+    "Dalarnas län",
+    "Gävleborgs län",
+    "Västernorrlands län",
+    "Jämtlands län",
+    "Västerbottens län",
+    "Norrbottens län"
+   ]
   },
   {
    "id": "829056-2026",
@@ -361,7 +438,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "44bc776b-70cb-44ad-8d36-d0c09b68cdf8",
    "estimated": 89027000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Uppsala län"
+   ]
   },
   {
    "id": "829065-2026",
@@ -378,7 +458,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "15f6b76c-3ccd-4bb4-9ff7-670d08ec36ed",
    "estimated": 67100000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Uppsala län"
+   ]
   },
   {
    "id": "830659-2026",
@@ -395,7 +478,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "43cdce3e-dbd0-4f38-a931-7939e0839738",
    "estimated": 90000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Örebro län"
+   ]
   },
   {
    "id": "831611-2026",
@@ -412,7 +498,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "35663a12-d711-4607-9397-95d8e6eef07a",
    "estimated": 144000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Dalarnas län"
+   ]
   },
   {
    "id": "830663-2026",
@@ -429,7 +518,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "8285ed05-0a38-4521-85e5-37d6c7a4aec3",
    "estimated": 88600000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Uppsala län"
+   ]
   },
   {
    "id": "830882-2026",
@@ -446,7 +538,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "4a564f80-f38c-4fbc-a529-8d6a4a8d25c3",
    "estimated": 122000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Värmlands län"
+   ]
   },
   {
    "id": "830937-2026",
@@ -469,7 +564,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "cee90994-90af-4111-8f85-acb1f55959a6",
    "estimated": 160000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Hallands län"
+   ]
   },
   {
    "id": "830437-2026",
@@ -486,7 +584,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "dceedbc2-affa-4f69-b8d1-9b2c404a710c",
    "estimated": 117000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Västmanlands län"
+   ]
   },
   {
    "id": "828123-2026",
@@ -505,7 +606,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "9235d29b-9937-41ae-801d-84f317fc51c8",
    "estimated": 85000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "824955-2026",
@@ -529,7 +633,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "7914044c-0dd3-4472-90f7-bcb9ab2d870a",
    "estimated": 1,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Södermanlands län"
+   ]
   },
   {
    "id": "801427-2026",
@@ -548,7 +655,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "9235d29b-9937-41ae-801d-84f317fc51c8",
    "estimated": 85000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "799685-2026",
@@ -596,7 +706,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "18759979-1261-42c2-8c38-09e49b6d6522",
    "estimated": 100000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "775961-2026",
@@ -616,7 +729,11 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "20968d01-93fb-4267-827a-83a0f810a9e9",
    "estimated": 50000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Örebro län",
+    "Värmlands län"
+   ]
   },
   {
    "id": "775688-2026",
@@ -635,7 +752,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "a51612ec-738d-4424-be9b-d801a8424343",
    "estimated": 200000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "771395-2026",
@@ -654,7 +774,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "a6490d78-c707-4821-becf-81e613831a05",
    "estimated": 120000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "769907-2026",
@@ -672,7 +795,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "b05bb18f-3f57-4ac0-bf20-c638fcf7b6f1",
    "estimated": 76000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Västernorrlands län"
+   ]
   },
   {
    "id": "753707-2026",
@@ -692,7 +818,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "cbb94f22-6be0-4c5b-b93f-30350ec3c151",
    "estimated": 80000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "755869-2026",
@@ -711,7 +840,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "9235d29b-9937-41ae-801d-84f317fc51c8",
    "estimated": 85000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "752317-2026",
@@ -736,7 +868,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "2084f208-5109-4571-ba51-616cf7b25ed4",
    "estimated": 72000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "744658-2026",
@@ -757,7 +892,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "30a45ac4-954e-4764-bd01-3f27d85081ee",
    "estimated": 186000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Blekinge län"
+   ]
   },
   {
    "id": "740897-2026",
@@ -779,7 +917,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "e48d144c-3939-43b1-b7cb-e94fd8449dd8",
    "estimated": 210000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Västernorrlands län"
+   ]
   },
   {
    "id": "740434-2026",
@@ -798,7 +939,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "ea200745-a238-4797-aa84-09e16eb55798",
    "estimated": 200000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Hallands län"
+   ]
   },
   {
    "id": "730246-2026",
@@ -816,7 +960,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "81141ae5-8c55-449e-a042-8db4d694d367",
    "estimated": 92000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Jämtlands län"
+   ]
   },
   {
    "id": "712484-2026",
@@ -835,7 +982,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "32cb91de-6e9c-4990-a5fa-51bfcaae1fe5",
    "estimated": 80000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "700540-2026",
@@ -854,7 +1004,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "5c9cc1df-9049-4ac1-869b-bafe173ab380",
    "estimated": 119000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "689051-2026",
@@ -877,7 +1030,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "50a04f88-6145-43af-8a5a-9151924c0a0a",
    "estimated": 129800000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "676423-2026",
@@ -895,7 +1051,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "39dad934-79f3-45e8-bebb-f435197322c4",
    "estimated": 140000000,
-   "awardId": "865259-2026"
+   "awardId": "865259-2026",
+   "regions": [
+    "Västerbottens län"
+   ]
   },
   {
    "id": "663908-2026",
@@ -919,7 +1078,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "1805592d-eccb-41d0-9a9a-38bcb1428ee1",
    "estimated": 300000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "650131-2026",
@@ -942,7 +1104,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "400cfca8-49d3-4e75-8500-03e1a2c930a9",
    "estimated": 52000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Skåne län"
+   ]
   },
   {
    "id": "648846-2026",
@@ -966,7 +1131,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "1805592d-eccb-41d0-9a9a-38bcb1428ee1",
    "estimated": 300000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "645081-2026",
@@ -984,7 +1152,8 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "641a0447-4973-4f7d-86e4-e16a9e40aeb0",
    "estimated": 6500000,
-   "awardId": "848414-2026"
+   "awardId": "848414-2026",
+   "regions": []
   },
   {
    "id": "630383-2026",
@@ -1001,7 +1170,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "6b096d03-3dbd-46df-b9a6-af797b1ca46e",
    "estimated": 67000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Västra Götalands län"
+   ]
   },
   {
    "id": "590458-2026",
@@ -1025,7 +1197,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "1805592d-eccb-41d0-9a9a-38bcb1428ee1",
    "estimated": 300000000,
-   "awardId": null
+   "awardId": null,
+   "regions": [
+    "Stockholms län"
+   ]
   },
   {
    "id": "579470-2026",
@@ -1053,7 +1228,10 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "3dce23c8-83c9-4744-8f7c-aa519b281cbd",
    "estimated": 40000000,
-   "awardId": "798129-2026"
+   "awardId": "798129-2026",
+   "regions": [
+    "Jönköpings län"
+   ]
   }
  ]
 }
