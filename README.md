@@ -19,6 +19,7 @@ Redigera `config.json` (pennan i GitHub-appen eller på webben):
 - `daysBack`: hur långt bakåt sökningen går
 - `country`: land (`SWE`)
 - `notifyRegions`: Trafikverket-regioner som ger notis (standard `["Mellersta", "Norra", "Östra", "Sydöstra"]`; tom lista = hela Sverige). Poster utan känt län ger alltid notis.
+- `notifyTank`: `false` = ingen notis om rena tankbeläggningar
 - `awardsDaysBack`: hur långt bakåt tilldelningar hämtas (standard 730 dagar)
 
 ## Tilldelningar
@@ -35,6 +36,7 @@ Väljaren *📍* filtrerar på Trafikverkets regioner (Norra, Mellersta, Östra,
 Standard är **⭐ Mina regioner** (Mellersta, Norra, Östra, Sydöstra). Länet hämtas från TED:s utförandeort, med titel och beställarnamn som reserv.
 
 ## I appen
+- *Dölj tank* (på från början) döljer rena tankbeläggningar. Blandade jobb, t.ex. "tankbeläggning och massabeläggning", visas.
 - Tryck på ☆ för att bevaka en upphandling. Fliken *Bevakade* sorteras på sista anbudsdag.
 - I detaljvyn lägger 📅 sista anbudsdag i iPhones Kalender med en påminnelse 3 dagar innan.
 - Anteckningar och bevakningar sparas på telefonen.

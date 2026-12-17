@@ -7,7 +7,10 @@ import { trvRegionsFor } from "./regions.mjs";
 const config = JSON.parse(readFileSync("config.json", "utf8"));
 const wanted = config.notifyRegions ?? [];
 // Notis bara för valda Trafikverket-regioner. Poster utan känt län tas med så att inget missas.
-const relevant = (x) => !wanted.length || !(x.regions ?? []).length || trvRegionsFor(x.regions).some((r) => wanted.includes(r));
+// Ren tankbeläggning (samma regel som i appen)
+const isTank = (x) => /tank/i.test(x.title) && !/massa|varm|asfalt|\babt?\b|\babs\b/i.test(x.title);
+const inRegion = (x) => !wanted.length || !(x.regions ?? []).length || trvRegionsFor(x.regions).some((r) => wanted.includes(r));
+const relevant = (x) => inRegion(x) && (config.notifyTank !== false || !isTank(x));
 const tag = (x) => { const r = trvRegionsFor(x.regions); return r.length ? `[${r.join("/")}] ` : ""; };
 
 const all = JSON.parse(readFileSync("new.json", "utf8"));

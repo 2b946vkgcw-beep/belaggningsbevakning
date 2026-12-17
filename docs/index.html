@@ -140,14 +140,14 @@ const prevVisit = store.get("lastVisit", null);
 const DEFAULT_AREA = "R:Mellersta+Norra+Östra+Sydöstra"; // "Mina regioner"
 // Den som sparat förra standardvalet flyttas till det nya
 if (store.get("lan", null) === "R:Mellersta+Norra") store.set("lan", DEFAULT_AREA);
-let state = { tab: "all", q: "", open: true, onlyNew: false, kw: false, trv: true, year: null, winner: null, lan: store.get("lan", DEFAULT_AREA) };
+let state = { tab: "all", q: "", open: true, onlyNew: false, kw: false, trv: true, year: null, winner: null, lan: store.get("lan", DEFAULT_AREA), noTank: store.get("noTank", true) };
 let data = { items: [], updated: null };
 let awards = { items: [], updated: null };
 
 const CHIPS = {
-  all: [["open", "Öppna"], ["onlyNew", "Nya"], ["kw", "Nyckelord"]],
-  starred: [["open", "Öppna"]],
-  awards: [["trv", "Trafikverket"], ["onlyNew", "Nya"]],
+  all: [["open", "Öppna"], ["noTank", "Dölj tank"], ["onlyNew", "Nya"], ["kw", "Nyckelord"]],
+  starred: [["open", "Öppna"], ["noTank", "Dölj tank"]],
+  awards: [["trv", "Trafikverket"], ["noTank", "Dölj tank"], ["onlyNew", "Nya"]],
 };
 
 const $ = (s) => document.querySelector(s);
@@ -170,6 +170,8 @@ function badge(t) {
   return `<span class="badge ${cls}">${txt}</span>`;
 }
 
+// Ren tankbeläggning (ytbehandling). Blandade jobb med massa/varm/asfalt räknas inte som tank.
+const isTank = (x) => /tank/i.test(x.title) && !/massa|varm|asfalt|\babt?\b|\babs\b/i.test(x.title);
 const NO_LAN = "__none";
 // Trafikverkets regionindelning (från 2023)
 const TRV_REGIONS = {
@@ -196,7 +198,7 @@ const matchQ = (x, extra = "") => { const q = state.q.trim().toLowerCase(); retu
 function visibleTenders() {
   const list = data.items.filter((t) =>
     (state.tab !== "starred" || starred.has(t.id)) &&
-    (!state.open || isOpen(t)) && matchLan(t) &&
+    (!state.open || isOpen(t)) && matchLan(t) && (!state.noTank || !isTank(t)) &&
     (state.tab !== "all" || !state.onlyNew || isNew(t)) &&
     (state.tab !== "all" || !state.kw || KEYWORDS.some((k) => t.title.toLowerCase().includes(k))) &&
     matchQ(t));
@@ -209,7 +211,7 @@ const awardYear = (a) => (a.decided ?? a.published ?? "").slice(0, 4);
 
 function visibleAwards() {
   return awards.items.filter((a) =>
-    (!state.trv || isTrv(a)) && (!state.onlyNew || isNew(a)) && matchLan(a) &&
+    (!state.trv || isTrv(a)) && (!state.onlyNew || isNew(a)) && matchLan(a) && (!state.noTank || !isTank(a)) &&
     (!state.year || awardYear(a) === state.year) &&
     (!state.winner || a.winners.includes(state.winner)) &&
     matchQ(a, `${a.winners.join(" ")} ${a.tenderers.join(" ")}`));
@@ -491,6 +493,7 @@ $("#chips").addEventListener("click", (e) => {
   if (b.dataset.year) state.year = state.year === b.dataset.year ? null : b.dataset.year;
   else if ("clearwinner" in b.dataset) state.winner = null;
   else state[b.dataset.k] = !state[b.dataset.k];
+  if (b.dataset.k === "noTank") store.set("noTank", state.noTank);
   render();
 });
 document.querySelector("nav").addEventListener("click", (e) => {
