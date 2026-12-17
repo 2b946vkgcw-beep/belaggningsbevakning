@@ -331,13 +331,15 @@ function openAward(id) {
   markRead(id);
   const t = data.items.find((x) => x.awardId === id);
   const max = Math.max(...a.bids, 1);
-  const winBid = a.bids.includes(a.value) ? a.value : null;
-  const second = a.bids.length > 1 ? a.bids.find((b) => b !== winBid) ?? a.bids[1] : null;
+  // Flera delområden: summorna gäller olika delar och kan inte jämföras rakt av
+  const multiLot = a.winners.length > 1 || (a.offers && a.bids.length > a.offers);
+  const winBid = !multiLot && a.bids.includes(a.value) ? a.value : null;
+  const second = winBid && a.bids.length > 1 ? a.bids.find((b) => b > winBid) ?? null : null;
   const diff = winBid && second && second > winBid ? Math.round((second - winBid) / second * 100) : null;
   let winMarked = false;
   const bidRows = a.bids.map((b, i) => {
     const win = !winMarked && b === winBid; if (win) winMarked = true;
-    return `<div class="${win ? "win" : ""}" style="display:block"><div class="lbl"><span>${win ? "🏆 " : ""}Anbud ${i + 1}</span><span>${msek(b)}</span></div>
+    return `<div class="${win ? "win" : ""}" style="display:block"><div class="lbl"><span>${win ? "🏆 " : ""}${multiLot ? "Summa" : "Anbud"} ${i + 1}</span><span>${msek(b)}</span></div>
       <div class="bar"><i style="width:${(b / max * 100).toFixed(1)}%"></i></div></div>`;
   }).join("");
   showSheet(`
@@ -354,6 +356,7 @@ function openAward(id) {
       <div><span class="k">Avtal tecknat</span><span class="v">${fmt(a.signed, { dateStyle: "long" })}</span></div>
       <div><span class="k">Publicerad</span><span class="v">${fmt(a.published, { dateStyle: "long" })}</span></div>
     </div>
+    ${multiLot ? `<p class="meta">⚠️ Upphandlingen har flera delområden eller vinnare. Summorna nedan gäller olika delar och kontraktsvärdet är totalen.</p>` : ""}
     ${a.bids.length ? `<p class="meta">Anbudssummor (lägst först)</p><div class="group bids">${bidRows}</div>` : ""}
     ${a.tenderers.length ? `<p class="meta">Anbudsgivare</p><div class="group">${a.tenderers.map((n) => `<div><span>${a.winners.includes(n) ? "🏆 " : ""}${esc(n)}</span></div>`).join("")}</div>
       <p class="meta" style="margin-top:-6px">TED anger inte vilken summa som hör till vilken anbudsgivare. Det framgår av tilldelningsbeslutet.</p>` : ""}

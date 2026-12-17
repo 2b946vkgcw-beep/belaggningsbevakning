@@ -101,7 +101,7 @@ function normalizeAward(n) {
     value: num(n["result-value-notice"]) ?? num(n["total-value"]) ?? num(n["framework-value-notice"]),
     offers: num(n["received-submissions-type-val"]),
     decided: day(strings(n["winner-decision-date"]).sort()[0]),
-    signed: day(strings(n["contract-conclusion-date"]).sort()[0]),
+    signed: day(strings(n["contract-conclusion-date"]).sort().at(-1)),
     procedureType: strings(n["procedure-type"])[0] ?? null,
   };
 }
