@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:32:47.244Z",
+ "updated": "2026-12-17T18:34:43.092Z",
  "count": 159,
  "items": [
   {
@@ -779,7 +779,7 @@
    "value": 165038258,
    "offers": 4,
    "decided": "2026-02-24",
-   "signed": "2021-03-13",
+   "signed": "2026-03-13",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z"
   },
@@ -1864,7 +1864,7 @@
    "value": 69975543,
    "offers": 3,
    "decided": "2026-02-16",
-   "signed": "2026-02-27",
+   "signed": "2026-03-02",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z"
   },
@@ -2264,7 +2264,7 @@
    "value": 138144091,
    "offers": 3,
    "decided": "2026-02-04",
-   "signed": "2026-02-18",
+   "signed": "2026-02-19",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z"
   },
@@ -3366,7 +3366,7 @@
    "value": 100000000,
    "offers": 5,
    "decided": "2024-08-26",
-   "signed": "2024-09-01",
+   "signed": "2024-09-15",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z"
   },
@@ -5648,7 +5648,7 @@
    "value": 101695024,
    "offers": 4,
    "decided": "2025-03-05",
-   "signed": "2025-03-18",
+   "signed": "2025-03-21",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z"
   },
@@ -6121,7 +6121,7 @@
    "value": 85582830,
    "offers": 1,
    "decided": "2025-01-16",
-   "signed": "2025-01-29",
+   "signed": "2025-02-11",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z"
   },
@@ -6307,7 +6307,7 @@
    "value": 212461316,
    "offers": 3,
    "decided": "2025-02-13",
-   "signed": "2025-02-25",
+   "signed": "2025-02-27",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z"
   },
@@ -6348,7 +6348,7 @@
    "value": 201352698,
    "offers": 2,
    "decided": "2025-02-13",
-   "signed": "2025-02-25",
+   "signed": "2025-02-27",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z"
   },
@@ -6558,7 +6558,7 @@
    "value": 88627033,
    "offers": 3,
    "decided": "2025-01-16",
-   "signed": "2025-01-30",
+   "signed": "2025-02-11",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z"
   },
@@ -6697,7 +6697,7 @@
    "value": 100000000,
    "offers": 9,
    "decided": "2024-02-06",
-   "signed": "2024-02-08",
+   "signed": "2024-02-29",
    "procedureType": "open",
    "firstSeen": "2026-12-17T18:32:47.244Z"
   },
