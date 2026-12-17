@@ -18,6 +18,16 @@ Redigera `config.json` (pennan i GitHub-appen eller på webben):
 - `keywords` och `requireKeyword`: kräv att något av orden finns i titeln
 - `daysBack`: hur långt bakåt sökningen går
 - `country`: land (`SWE`)
+- `awardsDaysBack`: hur långt bakåt tilldelningar hämtas (standard 730 dagar)
+
+## Tilldelningar
+Fliken 🏆 *Tilldelningar* visar meddelanden om tilldelning från TED: vinnare, kontraktsvärde, alla anbudssummor,
+anbudsgivare, antal anbud, datum för tilldelningsbeslut och avtal. Filtret *Trafikverket* är på från början.
+Statistiken överst visar vem som vunnit flest kontrakt i urvalet.
+
+Tilldelningsmeddelandet publiceras först när avtalet är tecknat. Själva **tilldelningsbeslutet** är en allmän
+handling. Knappen *Begär ut tilldelningsbeslut* öppnar ett färdigt mejl, till Trafikverkets registratur när
+beställaren är Trafikverket. Knappen visas också på stängda upphandlingar som ännu inte har någon tilldelning.
 
 ## I appen
 - Tryck på ☆ för att bevaka en upphandling. Fliken *Bevakade* sorteras på sista anbudsdag.

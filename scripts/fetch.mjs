@@ -1,61 +1,53 @@
-// Hämtar beläggningsupphandlingar från TED (EU:s öppna annons-API) och sparar i docs/data.json.
-// Körs av GitHub Actions. Skriver nya annonser till new.json så att arbetsflödet kan skapa notiser.
+// Hämtar från TED (EU:s öppna annons-API):
+//  1. pågående upphandlingar  → docs/data.json
+//  2. tilldelningar (vinnare, anbudsgivare, anbudssummor) → docs/awards.json
+// Körs av GitHub Actions. Nya poster skrivs till new.json så att arbetsflödet kan skapa notiser.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 
 const config = JSON.parse(readFileSync("config.json", "utf8"));
-const DATA = "docs/data.json";
 const ENDPOINT = "https://api.ted.europa.eu/v3/notices/search";
 
-const FULL_FIELDS = [
+const TENDER_FIELDS = [
   "publication-number", "notice-title", "buyer-name", "buyer-city", "publication-date",
   "deadline-receipt-tender-date-lot", "classification-cpv", "notice-type", "links",
+  "procedure-identifier", "estimated-value-proc",
 ];
-const CORE_FIELDS = ["publication-number", "notice-title", "buyer-name", "publication-date", "classification-cpv", "links"];
+const AWARD_FIELDS = [
+  "publication-number", "notice-title", "buyer-name", "buyer-city", "publication-date",
+  "classification-cpv", "notice-type", "links", "procedure-identifier", "procedure-type",
+  "winner-name", "winner-identifier", "winner-size", "organisation-name-tenderer",
+  "tender-value", "tender-value-cur", "result-value-notice", "total-value", "framework-value-notice",
+  "estimated-value-proc", "received-submissions-type-val", "winner-decision-date", "contract-conclusion-date",
+];
+const AWARD_TYPES = /^(can-|veat)/;
+const NON_TENDER_TYPES = /^(can-|veat|pin-only|pin-buyer|pin-rtl|pin-tran|compl|corr)/;
 
-function ymd(d) { return d.toISOString().slice(0, 10).replaceAll("-", ""); }
+const ymd = (d) => d.toISOString().slice(0, 10).replaceAll("-", "");
+const since = (days) => ymd(new Date(Date.now() - days * 864e5));
+const base = (days) =>
+  `classification-cpv IN (${config.cpvCodes.join(" ")}) AND buyer-country = ${config.country} ` +
+  `AND publication-date >= ${since(days)}`;
 
-function buildQuery() {
-  const since = new Date(Date.now() - config.daysBack * 864e5);
-  return `classification-cpv IN (${config.cpvCodes.join(" ")}) AND buyer-country = ${config.country} ` +
-         `AND publication-date >= ${ymd(since)} SORT BY publication-date DESC`;
-}
-
-async function post(body) {
-  const res = await fetch(ENDPOINT, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify(body),
-  });
-  const text = await res.text();
-  if (!res.ok) throw Object.assign(new Error(`TED ${res.status}: ${text.slice(0, 500)}`), { status: res.status });
-  return JSON.parse(text);
-}
-
-async function search() {
-  const query = buildQuery();
+async function search(query, fields) {
   console.log("Fråga:", query);
-  let fields = FULL_FIELDS;
   const all = [];
   for (let page = 1; page <= 10; page++) {
-    const body = { query, fields, page, limit: 100, scope: "ALL", paginationMode: "PAGE_NUMBER" };
-    let json;
-    try {
-      json = await post(body);
-    } catch (e) {
-      if (e.status === 400 && fields === FULL_FIELDS) {
-        console.warn("Fältlistan avvisades, försöker med grundfält:", e.message);
-        fields = CORE_FIELDS; page--; continue;
-      }
-      throw e;
-    }
+    const res = await fetch(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({ query, fields, page, limit: 100, scope: "ALL", paginationMode: "PAGE_NUMBER" }),
+    });
+    const text = await res.text();
+    if (!res.ok) throw new Error(`TED ${res.status}: ${text.slice(0, 500)}`);
+    const json = JSON.parse(text);
     const notices = json.notices ?? [];
     all.push(...notices);
     if (notices.length < 100 || all.length >= (json.totalNoticeCount ?? 0)) break;
   }
-  return all;
+  return all.filter((n) => n["publication-number"]);
 }
 
-// TED-fält kan vara sträng, lista eller {"swe": [...], "eng": [...]}
+// TED-fält kan vara sträng, tal, lista eller {"swe": [...], "eng": [...]}
 function strings(v) {
   if (v == null) return [];
   if (typeof v === "string") return [v];
@@ -63,56 +55,95 @@ function strings(v) {
   if (typeof v === "object") return Object.values(v).flatMap(strings);
   return [String(v)];
 }
-function localized(v) {
+function localizedList(v) {
   if (v && typeof v === "object" && !Array.isArray(v)) {
-    for (const l of ["swe", "SWE", "eng", "ENG"]) { const s = strings(v[l])[0]; if (s) return s; }
+    for (const l of ["swe", "SWE", "eng", "ENG"]) { const s = strings(v[l]); if (s.length) return s; }
   }
-  return strings(v)[0] ?? "";
+  return strings(v);
 }
+const localized = (v) => localizedList(v)[0] ?? "";
 const day = (s) => (s && /^\d{4}-\d{2}-\d{2}/.test(s) ? s.slice(0, 10) : null);
+const num = (v) => { const n = Number(strings(v)[0]); return Number.isFinite(n) && n > 0 ? n : null; };
+const cleanTitle = (t) => t.replace(/^Sverige\s+[–-]\s+[^–]+?\s+[–-]\s+/, "") || "Utan titel";
 
-function normalize(n) {
+function common(n) {
   const id = n["publication-number"];
   const html = n.links?.html ?? {};
-  const deadlines = strings(n["deadline-receipt-tender-date-lot"]).map(day).filter(Boolean).sort();
   return {
     id,
-    // TED-titlar ser ut som "Sverige – Vägarbeten – Egentlig titel"
-    title: localized(n["notice-title"]).replace(/^Sverige\s+[–-]\s+[^–]+?\s+[–-]\s+/, "") || "Utan titel",
+    title: cleanTitle(localized(n["notice-title"])),
     buyer: localized(n["buyer-name"]) || "Okänd beställare",
     city: localized(n["buyer-city"]),
     published: day(strings(n["publication-date"])[0]),
-    deadline: deadlines[0] ?? null,
     cpv: [...new Set(strings(n["classification-cpv"]))].sort(),
     type: strings(n["notice-type"])[0] ?? "",
+    procedure: strings(n["procedure-identifier"])[0] ?? null,
+    estimated: num(n["estimated-value-proc"]),
     url: html.SWE ?? html.swe ?? html.ENG ?? `https://ted.europa.eu/sv/notice/-/detail/${id}`,
   };
 }
 
-const old = existsSync(DATA) ? JSON.parse(readFileSync(DATA, "utf8")) : { tenders: [] };
-const known = new Map(old.tenders.map((t) => [t.id, t]));
-const firstRun = old.tenders.length === 0;
+function normalizeTender(n) {
+  const deadlines = strings(n["deadline-receipt-tender-date-lot"]).map(day).filter(Boolean).sort();
+  return { ...common(n), deadline: deadlines[0] ?? null };
+}
 
+function normalizeAward(n) {
+  const bids = strings(n["tender-value"]).map(Number).filter((x) => Number.isFinite(x) && x > 0).sort((a, b) => a - b);
+  return {
+    ...common(n),
+    winners: [...new Set(localizedList(n["winner-name"]))],
+    winnerIds: [...new Set(strings(n["winner-identifier"]))],
+    winnerSize: strings(n["winner-size"])[0] ?? null,
+    tenderers: [...new Set(localizedList(n["organisation-name-tenderer"]))],
+    bids,                                   // alla anbudssummor, stigande
+    currency: strings(n["tender-value-cur"])[0] ?? "SEK",
+    value: num(n["result-value-notice"]) ?? num(n["total-value"]) ?? num(n["framework-value-notice"]),
+    offers: num(n["received-submissions-type-val"]),
+    decided: day(strings(n["winner-decision-date"]).sort()[0]),
+    signed: day(strings(n["contract-conclusion-date"]).sort()[0]),
+    procedureType: strings(n["procedure-type"])[0] ?? null,
+  };
+}
+
+/** Slår ihop nyhämtat med sparat, returnerar nya poster. */
+function merge(file, fetched, keepDays, keep = () => true) {
+  const old = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : { items: [] };
+  const oldItems = old.items ?? old.tenders ?? [];
+  const firstRun = oldItems.length === 0;
+  const known = new Map(oldItems.filter(keep).map((t) => [t.id, t]));
+  const now = new Date().toISOString();
+  const fresh = [];
+  for (const t of fetched) {
+    const prev = known.get(t.id);
+    if (prev) known.set(t.id, { ...prev, ...t, firstSeen: prev.firstSeen });
+    else { const item = { ...t, firstSeen: now }; known.set(t.id, item); fresh.push(item); }
+  }
+  const cutoff = new Date(Date.now() - keepDays * 864e5).toISOString().slice(0, 10);
+  const items = [...known.values()]
+    .filter((t) => (t.published ?? "9999") >= cutoff)
+    .sort((a, b) => (b.published ?? "").localeCompare(a.published ?? ""));
+  return { items, fresh: firstRun ? [] : fresh, now };
+}
+
+// 1. Pågående upphandlingar
 const kw = (config.keywords ?? []).map((k) => k.toLowerCase());
-let fetched = (await search()).filter((n) => n["publication-number"]).map(normalize);
-if (config.requireKeyword && kw.length) {
-  fetched = fetched.filter((t) => kw.some((k) => t.title.toLowerCase().includes(k)));
-}
+let tenders = (await search(`${base(config.daysBack)} SORT BY publication-date DESC`, TENDER_FIELDS))
+  .map(normalizeTender).filter((t) => !NON_TENDER_TYPES.test(t.type));
+if (config.requireKeyword && kw.length) tenders = tenders.filter((t) => kw.some((k) => t.title.toLowerCase().includes(k)));
+const T = merge("docs/data.json", tenders, 365, (t) => !NON_TENDER_TYPES.test(t.type ?? ""));
 
-const now = new Date().toISOString();
-const fresh = [];
-for (const t of fetched) {
-  const prev = known.get(t.id);
-  if (prev) known.set(t.id, { ...prev, ...t, firstSeen: prev.firstSeen });
-  else { const item = { ...t, firstSeen: now }; known.set(t.id, item); fresh.push(item); }
-}
+// 2. Tilldelningar
+const A = merge("docs/awards.json",
+  (await search(`${base(config.awardsDaysBack ?? 730)} AND notice-type IN (can-standard can-social can-desg can-tran veat) SORT BY publication-date DESC`, AWARD_FIELDS))
+    .map(normalizeAward).filter((a) => AWARD_TYPES.test(a.type)),
+  config.awardsDaysBack ?? 730);
 
-// Behåll ett år bakåt
-const cutoff = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
-const tenders = [...known.values()]
-  .filter((t) => (t.published ?? "9999") >= cutoff)
-  .sort((a, b) => (b.published ?? "").localeCompare(a.published ?? ""));
+// Koppla ihop: upphandling → tilldelning via procedure-identifier
+const awardByProc = new Map(A.items.filter((a) => a.procedure).map((a) => [a.procedure, a.id]));
+for (const t of T.items) t.awardId = (t.procedure && awardByProc.get(t.procedure)) || null;
 
-writeFileSync(DATA, JSON.stringify({ updated: now, count: tenders.length, tenders }, null, 1));
-writeFileSync("new.json", JSON.stringify(firstRun ? [] : fresh));
-console.log(`Totalt ${tenders.length}, nya ${fresh.length}${firstRun ? " (första körningen – inga notiser)" : ""}`);
+writeFileSync("docs/data.json", JSON.stringify({ updated: T.now, count: T.items.length, items: T.items }, null, 1));
+writeFileSync("docs/awards.json", JSON.stringify({ updated: A.now, count: A.items.length, items: A.items }, null, 1));
+writeFileSync("new.json", JSON.stringify({ tenders: T.fresh, awards: A.fresh }));
+console.log(`Upphandlingar: ${T.items.length} (nya ${T.fresh.length}). Tilldelningar: ${A.items.length} (nya ${A.fresh.length}).`);

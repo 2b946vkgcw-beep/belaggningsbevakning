@@ -79,23 +79,33 @@
   .info p { margin: 0 0 12px; }
   .info .group > div { display: block; }
   code { font-size: 13px; }
+  .winner { font-weight: 600; color: var(--green); }
+  .money { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .bids > div { font-variant-numeric: tabular-nums; }
+  .bids .win { color: var(--green); font-weight: 700; }
+  .bar { height: 6px; border-radius: 3px; background: var(--line); margin-top: 5px; overflow: hidden; }
+  .bar > i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+  .bids .win .bar > i { background: var(--green); }
+  .stats { background: var(--card); border-radius: 14px; padding: 12px 14px; margin-bottom: 12px; }
+  .stats h3 { margin: 0 0 8px; font-size: 15px; }
+  .stats .line { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; padding: 3px 0; }
+  .stats .line span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .awardlink { color: var(--green); font-weight: 600; text-decoration: none; }
+  .bids .lbl { display: flex; justify-content: space-between; gap: 10px; }
 </style>
 </head>
 <body>
 <header>
   <h1 id="heading">Upphandlingar</h1>
   <input id="q" class="search" type="search" placeholder="Sök beställare, ort, titel" autocomplete="off">
-  <div class="chips" id="chips">
-    <button class="chip" data-f="open" aria-pressed="true">Öppna</button>
-    <button class="chip" data-f="new" aria-pressed="false">Nya</button>
-    <button class="chip" data-f="kw" aria-pressed="false">Nyckelord</button>
-  </div>
+  <div class="chips" id="chips"></div>
 </header>
 <main id="main"><p class="empty">Laddar…</p></main>
 
 <nav>
   <button data-tab="all" aria-current="page"><span class="ic">🛣️</span>Upphandlingar</button>
   <button data-tab="starred"><span class="ic">⭐</span>Bevakade</button>
+  <button data-tab="awards"><span class="ic">🏆</span>Tilldelningar</button>
   <button data-tab="info"><span class="ic">ℹ️</span>Om</button>
 </nav>
 
@@ -109,6 +119,7 @@ const CPV = {
   "45233252": "Ytbeläggning av gator", "45233141": "Vägunderhållsarbeten",
   "45233142": "Vägreparationsarbeten", "45233200": "Diverse ytbeläggningsarbeten",
 };
+const TRV_REGISTRATOR = "trafikverket@trafikverket.se";
 
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
@@ -118,8 +129,15 @@ let starred = new Set(store.get("starred", []));
 let readIds = new Set(store.get("read", []));
 let notes = store.get("notes", {});
 const prevVisit = store.get("lastVisit", null);
-let state = { tab: "all", q: "", open: true, onlyNew: false, kw: false };
-let data = { tenders: [], updated: null };
+let state = { tab: "all", q: "", open: true, onlyNew: false, kw: false, trv: true };
+let data = { items: [], updated: null };
+let awards = { items: [], updated: null };
+
+const CHIPS = {
+  all: [["open", "Öppna"], ["onlyNew", "Nya"], ["kw", "Nyckelord"]],
+  starred: [["open", "Öppna"]],
+  awards: [["trv", "Trafikverket"], ["onlyNew", "Nya"]],
+};
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -127,7 +145,11 @@ const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
 const daysLeft = (t) => t.deadline ? Math.round((new Date(t.deadline + "T00:00:00") - today()) / 864e5) : null;
 const isOpen = (t) => { const d = daysLeft(t); return d === null || d >= 0; };
 const isNew = (t) => !readIds.has(t.id) && prevVisit && t.firstSeen > prevVisit;
+const isTrv = (x) => /trafikverket/i.test(x.buyer);
 const fmt = (s, opts = { day: "numeric", month: "short" }) => s ? new Date(s + "T00:00:00").toLocaleDateString("sv-SE", opts) : "–";
+const msek = (v) => v ? `${(v / 1e6).toLocaleString("sv-SE", { maximumFractionDigits: v < 1e7 ? 2 : 1 })} MSEK` : "–";
+const findAward = (id) => awards.items.find((a) => a.id === id);
+const findTender = (id) => data.items.find((t) => t.id === id);
 
 function badge(t) {
   const d = daysLeft(t);
@@ -137,41 +159,88 @@ function badge(t) {
   return `<span class="badge ${cls}">${txt}</span>`;
 }
 
-function visible() {
-  const q = state.q.trim().toLowerCase();
-  let list = data.tenders.filter((t) =>
+const matchQ = (x, extra = "") => { const q = state.q.trim().toLowerCase(); return !q || `${x.title} ${x.buyer} ${x.city} ${extra}`.toLowerCase().includes(q); };
+
+function visibleTenders() {
+  const list = data.items.filter((t) =>
     (state.tab !== "starred" || starred.has(t.id)) &&
     (!state.open || isOpen(t)) &&
-    (!state.onlyNew || isNew(t)) &&
-    (!state.kw || KEYWORDS.some((k) => t.title.toLowerCase().includes(k))) &&
-    (!q || `${t.title} ${t.buyer} ${t.city}`.toLowerCase().includes(q)));
+    (state.tab !== "all" || !state.onlyNew || isNew(t)) &&
+    (state.tab !== "all" || !state.kw || KEYWORDS.some((k) => t.title.toLowerCase().includes(k))) &&
+    matchQ(t));
   if (state.tab === "starred") list.sort((a, b) => (a.deadline ?? "9999").localeCompare(b.deadline ?? "9999"));
   return list;
+}
+
+function visibleAwards() {
+  return awards.items.filter((a) =>
+    (!state.trv || isTrv(a)) && (!state.onlyNew || isNew(a)) &&
+    matchQ(a, `${a.winners.join(" ")} ${a.tenderers.join(" ")}`));
+}
+
+function renderChips() {
+  $("#chips").innerHTML = (CHIPS[state.tab] ?? []).map(([k, label]) =>
+    `<button class="chip" data-k="${k}" aria-pressed="${!!state[k]}">${label}</button>`).join("");
 }
 
 function render() {
   document.querySelectorAll("nav button").forEach((b) => b.setAttribute("aria-current", b.dataset.tab === state.tab ? "page" : "false"));
   const infoTab = state.tab === "info";
   $("#q").hidden = $("#chips").hidden = infoTab;
-  $("#heading").textContent = { all: "Upphandlingar", starred: "Bevakade", info: "Om appen" }[state.tab];
+  $("#q").placeholder = state.tab === "awards" ? "Sök beställare, vinnare, anbudsgivare" : "Sök beställare, ort, titel";
+  $("#heading").textContent = { all: "Upphandlingar", starred: "Bevakade", awards: "Tilldelningar", info: "Om appen" }[state.tab];
+  renderChips();
   if (infoTab) return renderInfo();
+  if (state.tab === "awards") return renderAwards();
 
-  const list = visible();
-  const updated = data.updated ? new Date(data.updated).toLocaleString("sv-SE", { dateStyle: "medium", timeStyle: "short" }) : "aldrig";
-  let html = `<div class="meta">${list.length} av ${data.tenders.length} · uppdaterad ${esc(updated)}</div>`;
+  const list = visibleTenders();
+  let html = `<div class="meta">${list.length} av ${data.items.length} · uppdaterad ${esc(updatedText(data))}</div>`;
   if (!list.length) {
     html += `<p class="empty">${state.tab === "starred"
       ? "Inga bevakade upphandlingar.<br>Tryck på ☆ för att bevaka en."
-      : data.tenders.length ? "Inga träffar med valda filter." : "Ingen data ännu. Den hämtas automatiskt varje morgon."}</p>`;
+      : data.items.length ? "Inga träffar med valda filter." : "Ingen data ännu. Den hämtas automatiskt varje morgon."}</p>`;
   }
   for (const t of list) {
+    const aw = t.awardId && findAward(t.awardId);
     html += `<div class="card" data-id="${esc(t.id)}">
       <div class="row">${isNew(t) ? '<span class="dot"></span>' : ""}
         <span class="buyer">${esc(t.buyer)}</span>
         <button class="starbtn ${starred.has(t.id) ? "on" : ""}" data-star="${esc(t.id)}" aria-label="Bevaka">${starred.has(t.id) ? "★" : "☆"}</button>
       </div>
       <div class="title">${esc(t.title)}</div>
-      <div class="sub">${t.city ? `<span>📍 ${esc(t.city)}</span>` : ""}<span>${fmt(t.published)}</span><span class="grow"></span>${badge(t)}</div>
+      <div class="sub">${t.city ? `<span>📍 ${esc(t.city)}</span>` : ""}<span>${fmt(t.published)}</span><span class="grow"></span>${aw ? `<span class="badge b-green">🏆 ${esc(aw.winners[0] ?? "Tilldelad")}</span>` : badge(t)}</div>
+    </div>`;
+  }
+  $("#main").innerHTML = html;
+}
+
+const updatedText = (d) => d.updated ? new Date(d.updated).toLocaleString("sv-SE", { dateStyle: "medium", timeStyle: "short" }) : "aldrig";
+
+function renderAwards() {
+  const list = visibleAwards();
+  let html = `<div class="meta">${list.length} av ${awards.items.length} · uppdaterad ${esc(updatedText(awards))}</div>`;
+  if (list.length) {
+    // Statistik: flest vunna kontrakt
+    const by = new Map();
+    for (const a of list) for (const w of a.winners) {
+      const s = by.get(w) ?? { n: 0, sum: 0 }; s.n++; s.sum += (a.value ?? 0) / Math.max(1, a.winners.length); by.set(w, s);
+    }
+    const top = [...by.entries()].sort((a, b) => b[1].n - a[1].n || b[1].sum - a[1].sum).slice(0, 6);
+    const total = list.reduce((s, a) => s + (a.value ?? 0), 0);
+    const avgOffers = list.filter((a) => a.offers).reduce((s, a, _, arr) => s + a.offers / arr.length, 0);
+    html += `<div class="stats"><h3>Vinnare i urvalet</h3>
+      ${top.map(([w, s]) => `<div class="line"><span>${esc(w)}</span><span><b>${s.n}</b> st · ${msek(s.sum)}</span></div>`).join("")}
+      <div class="line" style="color:var(--muted);margin-top:6px"><span>Totalt ${msek(total)}</span><span>Snitt ${avgOffers ? avgOffers.toFixed(1) : "–"} anbud</span></div>
+    </div>`;
+  } else {
+    html += `<p class="empty">${awards.items.length ? "Inga träffar med valda filter." : "Inga tilldelningar hämtade ännu."}</p>`;
+  }
+  for (const a of list) {
+    html += `<div class="card" data-award="${esc(a.id)}">
+      <div class="row">${isNew(a) ? '<span class="dot"></span>' : ""}<span class="buyer">${esc(a.buyer)}</span></div>
+      <div class="title">${esc(a.title)}</div>
+      <div class="sub"><span class="winner">🏆 ${esc(a.winners.join(", ") || "–")}</span></div>
+      <div class="sub" style="margin-top:4px"><span class="money">${msek(a.value)}</span>${a.offers ? `<span>${a.offers} anbud</span>` : ""}<span class="grow"></span><span>${fmt(a.decided ?? a.published)}</span></div>
     </div>`;
   }
   $("#main").innerHTML = html;
@@ -183,43 +252,120 @@ function renderInfo() {
   $("#main").innerHTML = `<div class="info">
     <div class="group"><div><p><b>Datakälla:</b> TED (ted.europa.eu), EU:s officiella annonsdatabas. Hämtas automatiskt varje morgon och vardagar vid lunch.</p>
     <p style="margin:0">Upphandlingar under EU:s tröskelvärden annonseras ofta bara i svenska databaser (e-Avrop, Mercell, Kommers m.fl.) och syns inte alltid här.</p></div></div>
+    <div class="group"><div><p><b>Tilldelningar:</b> Hämtas från de meddelanden om tilldelning som beställaren publicerar i TED efter att avtalet tecknats (oftast 1–3 månader efter tilldelningsbeslutet).</p>
+    <p style="margin:0">Själva <b>tilldelningsbeslutet</b> är en allmän handling. Knappen "Begär ut tilldelningsbeslut" skapar ett färdigt mejl till beställarens registratur.</p></div></div>
     <div class="group"><div><p><b>Bevakade koder (CPV):</b></p><p style="margin:0">${Object.entries(CPV).map(([c, n]) => `${c} – ${esc(n)}`).join("<br>")}</p></div></div>
-    <div class="group"><div><p><b>Notiser:</b> Varje ny upphandling skapas som ett ärende i GitHub. Installera GitHub-appen och slå på notiser för att få en push på telefonen.</p>
+    <div class="group"><div><p><b>Notiser:</b> Varje ny upphandling och tilldelning skapas som ett ärende i GitHub. Installera GitHub-appen och slå på notiser för att få en push på telefonen.</p>
     <p style="margin:0"><b>Ändra sökningen:</b> Redigera <code>config.json</code> i GitHub-repot.</p></div></div>
     ${repo ? `<a class="btn sec" href="${repo}/issues">Visa notiser (ärenden)</a><a class="btn sec" href="${repo}/actions">Hämta nu (kör manuellt)</a>` : ""}
     <p class="meta">Bevakningar och anteckningar sparas bara på den här telefonen.</p>
   </div>`;
 }
 
+// Färdigt mejl för att begära ut tilldelningsbeslut (allmän handling enligt offentlighetsprincipen)
+function requestMail(x) {
+  const to = isTrv(x) ? TRV_REGISTRATOR : "";
+  const subject = `Begäran om allmän handling – tilldelningsbeslut ${x.title}`.slice(0, 180);
+  const body = [
+    "Hej,",
+    "",
+    "Jag begär med stöd av offentlighetsprincipen att få ta del av tilldelningsbeslutet, inklusive utvärderingsprotokoll/anbudsöppningsprotokoll, i följande upphandling:",
+    "",
+    `Upphandling: ${x.title}`,
+    `Beställare: ${x.buyer}`,
+    `TED-annons: ${x.id}`,
+    `Länk: ${x.url}`,
+    "",
+    "Handlingarna önskas i elektronisk form via e-post.",
+    "",
+    "Med vänliga hälsningar",
+  ].join("\n");
+  return `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+function showSheet(html) {
+  $("#sheet").innerHTML = `<div class="grab"></div>${html}<button class="btn sec" id="dclose" style="margin-top:12px">Stäng</button>`;
+  $("#dclose").onclick = () => $("#detail").close();
+  if (!$("#detail").open) $("#detail").showModal();
+  $("#sheet").scrollTop = 0;
+  $("#detail").scrollTop = 0;
+}
+
+function markRead(id) { readIds.add(id); store.set("read", [...readIds]); }
+
 function openDetail(id) {
-  const t = data.tenders.find((x) => x.id === id);
+  const t = findTender(id);
   if (!t) return;
-  readIds.add(id); store.set("read", [...readIds]);
+  markRead(id);
   const on = starred.has(id);
-  $("#sheet").innerHTML = `<div class="grab"></div>
+  const aw = t.awardId && findAward(t.awardId);
+  const closed = !isOpen(t);
+  showSheet(`
     <h2>${esc(t.title)}</h2>
+    ${aw ? `<div class="group"><div><span class="k">🏆 Tilldelad</span><a class="v awardlink" href="#" data-goaward="${esc(aw.id)}">${esc(aw.winners.join(", "))}<br>${msek(aw.value)} ›</a></div></div>` : ""}
     <div class="group">
       <div><span class="k">Beställare</span><span class="v">${esc(t.buyer)}</span></div>
       ${t.city ? `<div><span class="k">Ort</span><span class="v">${esc(t.city)}</span></div>` : ""}
       <div><span class="k">Publicerad</span><span class="v">${fmt(t.published, { dateStyle: "long" })}</span></div>
       <div><span class="k">Sista anbudsdag</span><span class="v">${t.deadline ? fmt(t.deadline, { dateStyle: "long" }) + "<br>" + badge(t) : "Se annonsen"}</span></div>
+      ${t.estimated ? `<div><span class="k">Uppskattat värde</span><span class="v">${msek(t.estimated)}</span></div>` : ""}
       <div><span class="k">Annons-ID</span><span class="v">${esc(t.id)}</span></div>
     </div>
     <div class="group">${t.cpv.map((c) => `<div><span class="k">${esc(c)}</span><span class="v">${esc(CPV[c] ?? "")}</span></div>`).join("")}</div>
     <a class="btn" href="${esc(t.url)}" target="_blank" rel="noopener">Öppna annonsen</a>
     <button class="btn sec" id="dstar">${on ? "★ Sluta bevaka" : "☆ Bevaka"}</button>
-    ${t.deadline ? `<button class="btn sec" id="dcal">📅 Lägg sista anbudsdag i kalendern</button>` : ""}
+    ${closed && !aw ? `<a class="btn sec" href="${esc(requestMail(t))}">✉️ Begär ut tilldelningsbeslut</a>` : ""}
+    ${t.deadline && !closed ? `<button class="btn sec" id="dcal">📅 Lägg sista anbudsdag i kalendern</button>` : ""}
     <button class="btn sec" id="dshare">Dela</button>
     <p class="meta">Anteckningar</p>
-    <textarea id="dnote" placeholder="T.ex. mängder, platsbesök, kalkylansvarig…">${esc(notes[id] ?? "")}</textarea>
-    <button class="btn sec" id="dclose" style="margin-top:12px">Stäng</button>`;
+    <textarea id="dnote" placeholder="T.ex. mängder, platsbesök, kalkylansvarig…">${esc(notes[id] ?? "")}</textarea>`);
   $("#dstar").onclick = () => { toggleStar(id); openDetail(id); };
-  $("#dclose").onclick = () => $("#detail").close();
   $("#dnote").oninput = (e) => { notes[id] = e.target.value; store.set("notes", notes); };
-  $("#dshare").onclick = () => navigator.share ? navigator.share({ title: t.title, text: `${t.buyer}: ${t.title}`, url: t.url }).catch(() => {}) : window.open(t.url);
+  $("#dshare").onclick = () => share(t);
   if ($("#dcal")) $("#dcal").onclick = () => downloadIcs(t);
-  $("#detail").showModal();
-  $("#sheet").scrollTop = 0;
+}
+
+function openAward(id) {
+  const a = findAward(id);
+  if (!a) return;
+  markRead(id);
+  const t = data.items.find((x) => x.awardId === id);
+  const max = Math.max(...a.bids, 1);
+  const winBid = a.bids.includes(a.value) ? a.value : null;
+  const second = a.bids.length > 1 ? a.bids.find((b) => b !== winBid) ?? a.bids[1] : null;
+  const diff = winBid && second && second > winBid ? Math.round((second - winBid) / second * 100) : null;
+  let winMarked = false;
+  const bidRows = a.bids.map((b, i) => {
+    const win = !winMarked && b === winBid; if (win) winMarked = true;
+    return `<div class="${win ? "win" : ""}" style="display:block"><div class="lbl"><span>${win ? "🏆 " : ""}Anbud ${i + 1}</span><span>${msek(b)}</span></div>
+      <div class="bar"><i style="width:${(b / max * 100).toFixed(1)}%"></i></div></div>`;
+  }).join("");
+  showSheet(`
+    <h2>${esc(a.title)}</h2>
+    <div class="group">
+      <div><span class="k">Vinnare</span><span class="v winner">${esc(a.winners.join(", ") || "–")}</span></div>
+      ${a.winnerIds.length ? `<div><span class="k">Org.nr</span><span class="v">${esc(a.winnerIds.slice(0, a.winners.length || 1).join(", "))}</span></div>` : ""}
+      <div><span class="k">Kontraktsvärde</span><span class="v money">${msek(a.value)}</span></div>
+      ${a.estimated ? `<div><span class="k">Uppskattat värde</span><span class="v">${msek(a.estimated)}${a.value ? `<br><small>${Math.round(a.value / a.estimated * 100)} % av uppskattat</small>` : ""}</span></div>` : ""}
+      <div><span class="k">Antal anbud</span><span class="v">${a.offers ?? "–"}</span></div>
+      ${diff !== null ? `<div><span class="k">Marginal till tvåan</span><span class="v">${diff} % (${msek(second - winBid)})</span></div>` : ""}
+      <div><span class="k">Beställare</span><span class="v">${esc(a.buyer)}</span></div>
+      <div><span class="k">Tilldelningsbeslut</span><span class="v">${fmt(a.decided, { dateStyle: "long" })}</span></div>
+      <div><span class="k">Avtal tecknat</span><span class="v">${fmt(a.signed, { dateStyle: "long" })}</span></div>
+      <div><span class="k">Publicerad</span><span class="v">${fmt(a.published, { dateStyle: "long" })}</span></div>
+    </div>
+    ${a.bids.length ? `<p class="meta">Anbudssummor (lägst först)</p><div class="group bids">${bidRows}</div>` : ""}
+    ${a.tenderers.length ? `<p class="meta">Anbudsgivare</p><div class="group">${a.tenderers.map((n) => `<div><span>${a.winners.includes(n) ? "🏆 " : ""}${esc(n)}</span></div>`).join("")}</div>
+      <p class="meta" style="margin-top:-6px">TED anger inte vilken summa som hör till vilken anbudsgivare. Det framgår av tilldelningsbeslutet.</p>` : ""}
+    ${t ? `<a class="btn sec" href="#" data-gotender="${esc(t.id)}">Visa ursprunglig annons ›</a>` : ""}
+    <a class="btn" href="${esc(a.url)}" target="_blank" rel="noopener">Öppna i TED</a>
+    <a class="btn sec" href="${esc(requestMail(a))}">✉️ Begär ut tilldelningsbeslut</a>
+    <button class="btn sec" id="dshare">Dela</button>`);
+  $("#dshare").onclick = () => share(a);
+}
+
+function share(x) {
+  navigator.share ? navigator.share({ title: x.title, text: `${x.buyer}: ${x.title}`, url: x.url }).catch(() => {}) : window.open(x.url);
 }
 
 // Kalenderfil med påminnelse 3 dagar före – öppnas direkt i iPhones Kalender.
@@ -247,25 +393,34 @@ $("#main").addEventListener("click", (e) => {
   const s = e.target.closest("[data-star]");
   if (s) { e.stopPropagation(); return toggleStar(s.dataset.star); }
   const c = e.target.closest(".card");
-  if (c) { openDetail(c.dataset.id); render(); }
+  if (!c) return;
+  c.dataset.award ? openAward(c.dataset.award) : openDetail(c.dataset.id);
+  render();
 });
-$("#detail").addEventListener("click", (e) => { if (e.target.id === "detail") $("#detail").close(); });
+$("#detail").addEventListener("click", (e) => {
+  if (e.target.id === "detail") return $("#detail").close();
+  const ga = e.target.closest("[data-goaward]"), gt = e.target.closest("[data-gotender]");
+  if (ga) { e.preventDefault(); openAward(ga.dataset.goaward); }
+  if (gt) { e.preventDefault(); openDetail(gt.dataset.gotender); }
+});
 $("#q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
 $("#chips").addEventListener("click", (e) => {
   const b = e.target.closest(".chip"); if (!b) return;
-  const key = { open: "open", new: "onlyNew", kw: "kw" }[b.dataset.f];
-  state[key] = !state[key]; b.setAttribute("aria-pressed", state[key]); render();
+  state[b.dataset.k] = !state[b.dataset.k]; render();
 });
 document.querySelector("nav").addEventListener("click", (e) => {
   const b = e.target.closest("button"); if (!b) return;
   state.tab = b.dataset.tab; window.scrollTo(0, 0); render();
 });
 
-async function load() {
+async function getJson(url) {
   try {
-    const res = await fetch(`data.json?t=${Date.now()}`, { cache: "no-store" });
-    data = await res.json();
-  } catch { /* ingen data ännu */ }
+    const d = await (await fetch(`${url}?t=${Date.now()}`, { cache: "no-store" })).json();
+    return { updated: d.updated, items: d.items ?? d.tenders ?? [] };
+  } catch { return { items: [], updated: null }; }
+}
+async function load() {
+  [data, awards] = await Promise.all([getJson("data.json"), getJson("awards.json")]);
   render();
 }
 window.addEventListener("pagehide", () => store.set("lastVisit", new Date().toISOString()));

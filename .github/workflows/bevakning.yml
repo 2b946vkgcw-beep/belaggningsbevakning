@@ -28,25 +28,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data.json
+          git add docs/data.json docs/awards.json
           git diff --cached --quiet || git commit -m "Uppdatera upphandlingar"
           git push
 
-      - name: Skapa notiser (ett ärende per ny upphandling)
+      - name: Skapa notiser (ett ärende per nyhet)
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          gh label create ny-upphandling --color FBCA04 --force >/dev/null 2>&1 || true
-          node -e '
-            const n = require("./new.json").slice(0, 25);
-            for (const t of n) console.log(JSON.stringify(t));
-          ' | while IFS= read -r line; do
-            title=$(echo "$line" | node -pe 'const t=JSON.parse(require("fs").readFileSync(0)); `${t.buyer}: ${t.title}`.slice(0,240)')
-            body=$(echo "$line" | node -pe 'const t=JSON.parse(require("fs").readFileSync(0)); [
-              `**Beställare:** ${t.buyer}${t.city ? " ("+t.city+")" : ""}`,
-              `**Publicerad:** ${t.published ?? "–"}`,
-              `**Sista anbudsdag:** ${t.deadline ?? "se annonsen"}`,
-              `**CPV:** ${t.cpv.join(", ")}`,
-              "", `[Öppna annonsen i TED](${t.url})`].join("\n")')
-            gh issue create --title "$title" --body "$body" --label ny-upphandling || true
-          done
+        run: node scripts/notify.mjs
