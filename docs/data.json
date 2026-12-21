@@ -1,7 +1,91 @@
 {
- "updated": "2026-12-20T05:43:21.957Z",
- "count": 29,
+ "updated": "2026-12-21T06:05:13.568Z",
+ "count": 33,
  "items": [
+  {
+   "id": "887666-2026",
+   "title": "Underhållsbeläggning varmmassa Örebro län (T3) 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-21",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "procedure": "60049b2f-a0cc-41fd-a193-4433d5361a9a",
+   "estimated": 100000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/887666-2026",
+   "regions": [
+    "Örebro län"
+   ],
+   "deadline": "2027-02-08",
+   "firstSeen": "2026-12-21T06:05:13.568Z",
+   "awardId": null
+  },
+  {
+   "id": "885105-2026",
+   "title": "Underhållsbeläggning varmmassa Örebro län (T2) 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-21",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "procedure": "43cdce3e-dbd0-4f38-a931-7939e0839738",
+   "estimated": 90000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/885105-2026",
+   "regions": [
+    "Örebro län"
+   ],
+   "deadline": "2027-01-25",
+   "firstSeen": "2026-12-21T06:05:13.568Z",
+   "awardId": null
+  },
+  {
+   "id": "886897-2026",
+   "title": "För utförande av varmmassabeläggning i Västra regionen DV07. 08, 09 2027-2029",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-21",
+   "cpv": [
+    "45233139",
+    "45233220",
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "procedure": "5b5f30c8-2653-43b6-9a85-de643dd6ff28",
+   "estimated": 208000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/886897-2026",
+   "regions": [
+    "Västra Götalands län"
+   ],
+   "deadline": "2027-02-15",
+   "firstSeen": "2026-12-21T06:05:13.568Z",
+   "awardId": null
+  },
+  {
+   "id": "886968-2026",
+   "title": "Kopia av För utförande av varmmassabeläggning i Västra regionen DM01,03 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-21",
+   "cpv": [
+    "45233139",
+    "45233220",
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "procedure": "7ef1a10e-1687-4d02-b00f-393db7c082a9",
+   "estimated": 182000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/886968-2026",
+   "regions": [
+    "Västra Götalands län"
+   ],
+   "deadline": "2027-02-15",
+   "firstSeen": "2026-12-21T06:05:13.568Z",
+   "awardId": null
+  },
   {
    "id": "876581-2026",
    "title": "Beläggning Halvvarm Väg 827 BD-län",
