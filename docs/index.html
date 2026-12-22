@@ -257,7 +257,7 @@
 <dialog id="detail"><div class="sheet" id="sheet"></div></dialog>
 
 <script>
-const APP_VERSION = "2026-12-22.3"; // höj vid varje ändring av appen
+const APP_VERSION = "2026-12-23.1"; // höj vid varje ändring av appen
 const KEYWORDS = ["underhållsbeläggning", "beläggning", "asfalt", "slitlager", "vägunderhåll", "ytbehandling", "lagning"];
 const CPV = {
   "45233220": "Ytbeläggningsarbeten för vägar", "45233222": "Beläggnings- och asfalteringsarbeten",
@@ -294,6 +294,7 @@ const store = {
 let starred = new Set(store.get("starred", []));
 let readIds = new Set(store.get("read", []));
 let notes = store.get("notes", {});
+let manualBids = store.get("manualBids", {}); // anbud inklistrade från tilldelningsbeslut, per tilldelning
 const prevVisit = store.get("lastVisit", null);
 const DEFAULT_AREA = "R:Mellersta+Norra+Östra+Sydöstra"; // "Mina regioner"
 if (store.get("lan", null) === "R:Mellersta+Norra") store.set("lan", DEFAULT_AREA);
@@ -359,6 +360,42 @@ function visibleTenders(over = {}) {
 const matchLanWith = (x, lan) => { const saved = state.lan; state.lan = lan; const r = matchLan(x); state.lan = saved; return r; };
 
 const awardYear = (a) => (a.decided ?? a.published ?? "").slice(0, 4);
+// Anbud i rangordning: inklistrade (med namn) eller TED:s summor. Tom om summorna gäller flera delar.
+const isMultiLot = (a) => a.winners.length > 1 || (a.offers && a.bids.length > a.offers);
+function ranking(a) {
+  const m = manualBids[a.id];
+  let rows;
+  if (m?.length) rows = [...m].sort((x, y) => x.amount - y.amount);
+  else if (a.bidRange || isMultiLot(a)) return { rows: [], manual: false, win: -1 };
+  else rows = [...a.bids].sort((x, y) => x - y).map((amount) => ({ amount }));
+  const norm = (s) => (s ?? "").toLowerCase().replace(/\b(ab|aktiebolag|\(publ\))\b/g, "").replace(/[^a-zåäö0-9]/g, "");
+  let win = rows.findIndex((r) => r.name && a.winners.some((w) => norm(w) && norm(w) === norm(r.name)));
+  if (win < 0) win = rows.findIndex((r) => r.amount === a.value);
+  if (win < 0 && (m?.length || a.valueFromLowest)) win = 0;
+  return { rows, manual: !!m?.length, win };
+}
+// Procent mellan vinnaren (1:an) och nästa anbud (2:an)
+function margin(a) {
+  const { rows, win } = ranking(a);
+  if (win < 0 || rows.length < 2) return null;
+  const w = rows[win].amount, next = rows.find((r, i) => i !== win && r.amount >= w);
+  return next ? { pct: (next.amount - w) / w * 100, diff: next.amount - w, second: next } : null;
+}
+const pct = (v) => `${v.toLocaleString("sv-SE", { maximumFractionDigits: v < 10 ? 1 : 0 })} %`;
+// Läser inklistrade rader som "Företag AB 173 392 336 kr" eller "Peab 181,5 MSEK"
+function parseBids(txt) {
+  return txt.split(/\n/).map((l) => l.trim()).filter(Boolean).map((l) => {
+    const m = l.match(/(\d[\d\s.,]*)\s*(kr|kronor|sek|msek|mkr|mnkr|miljoner)?\.?\s*$/i);
+    if (!m) return null;
+    let raw = m[1].trim().replace(/\s/g, "");
+    const mill = /^(msek|mkr|mnkr|miljoner)$/i.test(m[2] ?? "");
+    raw = raw.replace(/[.,](\d{1,2})$/, "#$1").replace(/[.,]/g, "").replace("#", ".");
+    const amount = +raw * (mill ? 1e6 : 1);
+    if (!(amount > 0)) return null;
+    const name = l.slice(0, m.index).replace(/[\s:;–\-|\t]+$/, "").replace(/^\d+[.)]\s*/, "").trim();
+    return { name: name || null, amount };
+  }).filter(Boolean);
+}
 const UPCOMING = "kommande";
 const YEAR_MODES = { decided: "Beslutsår", start: "Kontraktsstart", active: "Pågår" };
 const todayIso = () => new Date().toISOString().slice(0, 10);
@@ -506,7 +543,7 @@ function renderTenders() {
 function awardCard(a) {
   return `<div class="card acard" data-award="${esc(a.id)}">
     <div class="ctitle" style="padding-right:0">${esc(a.title)}</div>
-    <div class="meta">${place(a) ? `<span>${icon("pin")}${esc(place(a))}</span>` : ""}${!isTrv(a) ? `<span>${esc(a.buyer)}</span>` : ""}<span>${state.yearMode === "decided" ? fmt(a.decided ?? a.published) : `${icon("cal")}${period(a) || "Period saknas"}`}</span>${a.offers ? `<span>${icon("users")}${a.offers} anbud</span>` : ""}${isNew(a) ? `<span class="tag new">Ny</span>` : ""}</div>
+    <div class="meta">${place(a) ? `<span>${icon("pin")}${esc(place(a))}</span>` : ""}${!isTrv(a) ? `<span>${esc(a.buyer)}</span>` : ""}<span>${state.yearMode === "decided" ? fmt(a.decided ?? a.published) : `${icon("cal")}${period(a) || "Period saknas"}`}</span>${a.offers ? `<span>${icon("users")}${a.offers} anbud</span>` : ""}${isNew(a) ? `<span class="tag new">Ny</span>` : ""}${(() => { const mg = margin(a); return mg ? `<span class="tag green">2:an +${pct(mg.pct)}</span>` : ""; })()}</div>
     <div class="arow">
       <div class="winner"><span class="trophy">${icon("trophy")}</span><span>${esc(a.winners.join(", ") || "–")}</span></div>
       <div class="value">${msek(a.value)}</div>
@@ -637,18 +674,18 @@ function openAward(id) {
   if (!a) return;
   markRead(id);
   const t = data.items.find((x) => x.awardId === id);
-  const max = Math.max(...a.bids, 1);
-  const multiLot = a.winners.length > 1 || (a.offers && a.bids.length > a.offers);
-  const winBid = !multiLot && !a.bidRange && a.bids.includes(a.value) ? a.value : null;
-  const second = winBid && a.bids.length > 1 ? a.bids.find((b) => b > winBid) ?? null : null;
-  const diff = winBid && second && second > winBid ? Math.round((second - winBid) / second * 100) : null;
-  let winMarked = false;
-  const bidRows = a.bidRange ? a.bids.map((b, i) => `<div class="bidrow ${i === 0 && a.valueFromLowest ? "w" : ""}"><div class="top2"><span>${i === 0 ? (a.valueFromLowest ? "🏆 Lägsta anbud (vann)" : "Lägsta anbud") : "Högsta anbud"}</span><span>${msek(b)}</span></div>
-      <div class="bar"><i style="width:${(b / max * 100).toFixed(1)}%"></i></div></div>`).join("") : a.bids.map((b, i) => {
-    const win = !winMarked && b === winBid; if (win) winMarked = true;
-    return `<div class="bidrow ${win ? "w" : ""}"><div class="top2"><span>${win ? "🏆 Vinnande anbud" : `${multiLot ? "Summa" : "Anbud"} ${i + 1}`}</span><span>${msek(b)}</span></div>
-      <div class="bar"><i style="width:${(b / max * 100).toFixed(1)}%"></i></div></div>`;
-  }).join("");
+  const rk = ranking(a), mg = margin(a);
+  const multiLot = isMultiLot(a) && !rk.manual;
+  const max = Math.max(...a.bids, ...rk.rows.map((r) => r.amount), 1);
+  const base = rk.win >= 0 ? rk.rows[rk.win].amount : rk.rows[0]?.amount;
+  const bidRows = rk.rows.length ? rk.rows.map((r, i) => {
+    const win = i === rk.win, rel = base && !win ? (r.amount - base) / base * 100 : null;
+    return `<div class="bidrow ${win ? "w" : ""}"><div class="top2"><span>${win ? "🏆 " : r.name ? `${i + 1}. ` : ""}${esc(r.name ?? (win ? "Vinnande anbud" : `Anbud ${i + 1}`))}</span><span>${msek(r.amount)}${rel !== null ? ` <small style="color:var(--muted);font-weight:500">${rel >= 0 ? "+" : ""}${pct(rel)}</small>` : ""}</span></div>
+      <div class="bar"><i style="width:${(r.amount / max * 100).toFixed(1)}%"></i></div></div>`;
+  }).join("") : a.bidRange ? a.bids.map((b, i) => `<div class="bidrow ${i === 0 && a.valueFromLowest ? "w" : ""}"><div class="top2"><span>${i === 0 ? (a.valueFromLowest ? "🏆 Lägsta anbud (vann)" : "Lägsta anbud") : "Högsta anbud"}</span><span>${msek(b)}</span></div>
+      <div class="bar"><i style="width:${(b / max * 100).toFixed(1)}%"></i></div></div>`).join("") : a.bids.map((b, i) =>
+    `<div class="bidrow"><div class="top2"><span>Summa ${i + 1}</span><span>${msek(b)}</span></div>
+      <div class="bar"><i style="width:${(b / max * 100).toFixed(1)}%"></i></div></div>`).join("");
   showSheet("Tilldelning", `
     <h2>${esc(a.title)}</h2>
     <div class="tiles">
@@ -658,8 +695,9 @@ function openAward(id) {
       <div class="tile"><span>${a.valueFromLowest ? "Vinnande anbud" : "Kontraktsvärde"}</span><b>${msek(a.value)}</b>${a.valueFromLowest ? `<small style="color:var(--muted)">= lägsta anbud, pris avgjorde</small>` : ""}</div>
       <div class="tile"><span>Antal anbud</span><b>${a.offers ?? "–"}</b></div>
       <div class="tile"><span>Av uppskattat värde</span><b>${a.estimated && a.value ? `${Math.round(a.value / a.estimated * 100)} %` : "–"}</b>${a.estimated ? `<small style="color:var(--muted)">${msek(a.estimated)}</small>` : ""}</div>
-      ${a.bidRange ? `<div class="tile"><span>Spann lägsta–högsta</span><b>${a.bids.length > 1 ? `${Math.round((a.bids[1] - a.bids[0]) / a.bids[0] * 100)} %` : "–"}</b>${a.bids.length > 1 ? `<small style="color:var(--muted)">${msek(a.bids[1] - a.bids[0])}</small>` : ""}</div>`
-        : `<div class="tile"><span>Marginal till tvåan</span><b>${diff !== null ? `${diff} %` : "–"}</b>${diff !== null ? `<small style="color:var(--muted)">${msek(second - winBid)}</small>` : ""}</div>`}
+      ${mg ? `<div class="tile"><span>2:an låg över 1:an</span><b style="color:var(--green)">+${pct(mg.pct)}</b><small style="color:var(--muted)">${msek(mg.diff)}${mg.second.name ? ` · ${esc(mg.second.name)}` : ""}</small></div>`
+        : a.bidRange ? `<div class="tile"><span>Spann lägsta–högsta</span><b>${a.bids.length > 1 ? `${Math.round((a.bids[1] - a.bids[0]) / a.bids[0] * 100)} %` : "–"}</b>${a.bids.length > 1 ? `<small style="color:var(--muted)">${msek(a.bids[1] - a.bids[0])}</small>` : ""}</div>`
+        : `<div class="tile"><span>2:an låg över 1:an</span><b>–</b><small style="color:var(--muted)">Lägg in anbuden nedan</small></div>`}
     </div>
     <div class="actions" style="grid-template-columns: repeat(${t ? 4 : 3}, 1fr)">
       <a class="act primary" href="${esc(a.url)}" target="_blank" rel="noopener">${icon("ext")}${a.source === "kommers" ? "Kommers" : "TED"}</a>
@@ -668,7 +706,14 @@ function openAward(id) {
       <button class="act" data-act="share-award" data-id="${esc(id)}">${icon("share")}Dela</button>
     </div>
     ${multiLot ? `<div class="warn">⚠️ Flera delområden eller vinnare. Summorna gäller olika delar och kontraktsvärdet är totalen.</div>` : ""}
-    ${a.bids.length ? `<div class="h3">Anbudssummor</div><div class="list">${bidRows}</div>${a.bidRange ? `<p class="note">Kommers anger bara lägsta och högsta anbud. Övriga summor och anbudsgivare framgår av tilldelningsbeslutet.</p>` : ""}` : ""}
+    ${bidRows ? `<div class="h3">${rk.manual ? "Alla anbud (inlagda)" : "Anbudssummor"}</div><div class="list">${bidRows}</div>` : ""}
+    ${!rk.manual && a.bidRange ? `<p class="note">Kommers anger bara lägsta och högsta anbud. Begär ut tilldelningsbeslutet och klistra in alla anbud nedan.</p>` : ""}
+    <details class="list lanlist" ${rk.manual ? "" : (a.bidRange || multiLot || !a.bids.length) ? "open" : ""}><summary><span>${rk.manual ? "Ändra inlagda anbud" : "Lägg in anbud från tilldelningsbeslutet"}</span><span>›</span></summary>
+      <div style="display:block;padding:12px 14px">
+        <textarea id="bidsin" placeholder="Ett anbud per rad, t.ex.&#10;Asfaltsgruppen Sverige AB 173 392 336&#10;Peab Asfalt AB 181,2 MSEK">${esc((manualBids[id] ?? []).map((r) => `${r.name ?? ""} ${Math.round(r.amount).toLocaleString("sv-SE")}`.trim()).join("\n"))}</textarea>
+        <div style="display:flex;gap:8px;margin-top:8px"><button class="btn primary" data-act="savebids" data-id="${esc(id)}" style="flex:2;margin:0">Spara anbud</button>${rk.manual ? `<button class="btn" data-act="clearbids" data-id="${esc(id)}" style="flex:1;margin:0">Rensa</button>` : ""}</div>
+        <p class="note" style="margin:8px 0 0">Sparas bara på den här telefonen. Vinnaren känns igen på namnet, annars räknas lägsta anbud som 1:an.</p>
+      </div></details>
     ${a.tenderers.length ? `<div class="h3">Anbudsgivare</div><div class="list">${a.tenderers.map((n) => `<div><span>${esc(n)}</span>${a.winners.includes(n) ? `<span class="tag amber">Vinnare</span>` : ""}</div>`).join("")}</div>
       <p class="note">TED anger inte vilken summa som hör till vilken anbudsgivare. Det framgår av tilldelningsbeslutet.</p>` : ""}
     <div class="h3">Detaljer</div>
@@ -778,6 +823,12 @@ document.addEventListener("click", (e) => {
     if (act === "ics") return downloadIcs(findTender(id));
     if (act === "share") return share(findTender(id));
     if (act === "share-award") return share(findAward(id));
+    if (act === "savebids") {
+      const rows = parseBids($("#bidsin").value);
+      if (!rows.length) { alert("Hittade inga belopp. Skriv ett anbud per rad med beloppet sist."); return; }
+      manualBids[id] = rows; store.set("manualBids", manualBids); return openAward(id);
+    }
+    if (act === "clearbids") { delete manualBids[id]; store.set("manualBids", manualBids); return openAward(id); }
   }
   if ((x = el(".card"))) { x.dataset.award ? openAward(x.dataset.award) : openDetail(x.dataset.id); return render(); }
 });
