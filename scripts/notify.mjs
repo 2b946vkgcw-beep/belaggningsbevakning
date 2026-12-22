@@ -33,7 +33,7 @@ for (const t of tenders.slice(0, 25)) {
       `**Publicerad:** ${t.published ?? "–"}`,
       `**Sista anbudsdag:** ${t.deadline ?? "se annonsen"}`,
       t.estimated ? `**Uppskattat värde:** ${msek(t.estimated)}` : "",
-      `**CPV:** ${t.cpv.join(", ")}`, "", `[Öppna annonsen i TED](${t.url})`,
+      `**CPV:** ${t.cpv.join(", ")}`, "", `[Öppna annonsen${t.source === "kommers" ? " i Kommers" : " i TED"}](${t.url})`,
     ].filter(Boolean).join("\n"));
 }
 
@@ -46,9 +46,9 @@ for (const a of awards.slice(0, 25)) {
       `**Vinnare:** ${a.winners.join(", ") || "–"}`,
       `**Kontraktsvärde:** ${msek(a.value)}`,
       `**Antal anbud:** ${a.offers ?? "–"}`,
-      a.bids.length ? `**Anbudssummor:** ${a.bids.map(msek).join(" · ")}` : "",
+      a.bids.length ? (a.bidRange ? `**Lägsta / högsta anbud:** ${a.bids.map(msek).join(" – ")}` : `**Anbudssummor:** ${a.bids.map(msek).join(" · ")}`) : "",
       a.tenderers.length ? `**Anbudsgivare:** ${a.tenderers.join(", ")}` : "",
       `**Tilldelningsbeslut:** ${a.decided ?? "–"} · **Avtal tecknat:** ${a.signed ?? "–"}`,
-      "", `[Öppna i TED](${a.url})`,
+      "", `[Öppna i ${a.source === "kommers" ? "Kommers" : "TED"}](${a.url})`,
     ].filter(Boolean).join("\n"));
 }

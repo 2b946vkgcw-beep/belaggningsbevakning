@@ -1,9 +1,10 @@
-// Hämtar från TED (EU:s öppna annons-API):
+// Hämtar från TED (EU:s öppna annons-API) och Kommers Annons (Trafikverkets upphandlingsportal):
 //  1. pågående upphandlingar  → docs/data.json
 //  2. tilldelningar (vinnare, anbudsgivare, anbudssummor) → docs/awards.json
 // Körs av GitHub Actions. Nya poster skrivs till new.json så att arbetsflödet kan skapa notiser.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { regionsFor } from "./regions.mjs";
+import { fetchKommers } from "./kommers.mjs";
 
 const config = JSON.parse(readFileSync("config.json", "utf8"));
 const ENDPOINT = "https://api.ted.europa.eu/v3/notices/search";
@@ -150,17 +151,47 @@ const kw = (config.keywords ?? []).map((k) => k.toLowerCase());
 let tenders = (await search(`${base(config.daysBack)} SORT BY publication-date DESC`, TENDER_FIELDS))
   .map(normalizeTender).filter((t) => !NON_TENDER_TYPES.test(t.type) && buyerOk(t));
 if (config.requireKeyword && kw.length) tenders = tenders.filter((t) => kw.some((k) => t.title.toLowerCase().includes(k)));
+// Kommers: annonser och efterannonser som ofta saknas i TED
+const oldAwards = existsSync("docs/awards.json") ? JSON.parse(readFileSync("docs/awards.json", "utf8")).items ?? [] : [];
+let kommers = { tenders: [], awards: [] };
+try {
+  kommers = await fetchKommers({ knownAwardIds: new Set(oldAwards.filter((a) => a.source === "kommers").map((a) => a.id)) });
+  console.log(`Kommers: ${kommers.tenders.length} upphandlingar, ${kommers.awards.length} nya tilldelningar.`);
+} catch (e) { console.warn("Kommers kunde inte hämtas:", e.message); }
+tenders.push(...kommers.tenders);
 const T = merge("docs/data.json", tenders, 365, (t) => !NON_TENDER_TYPES.test(t.type ?? "") && buyerOk(t));
 
 // 2. Tilldelningar
 const A = merge("docs/awards.json",
   (await search(`${base(config.awardsDaysBack ?? 730)} AND notice-type IN (can-standard can-social can-desg can-tran veat) SORT BY publication-date DESC`, AWARD_FIELDS))
-    .map(normalizeAward).filter((a) => AWARD_TYPES.test(a.type) && buyerOk(a)),
+    .map(normalizeAward).filter((a) => AWARD_TYPES.test(a.type) && buyerOk(a)).concat(kommers.awards),
   config.awardsDaysBack ?? 730, buyerOk);
 
-// Koppla ihop: upphandling → tilldelning via procedure-identifier
+// Samma upphandling från båda källorna: behåll TED-posten (mer detaljer) men det tidigaste
+// firstSeen, så att den inte räknas som ny en gång till.
+const normTitle = (s) => (s ?? "").toLowerCase().replace(/^kopia av /, "").replace(/[^a-zåäö0-9]/g, "");
+function dedupe(R, keyOf) {
+  const groups = new Map();
+  for (const x of R.items) { const k = keyOf(x); if (!k) continue; groups.set(k, [...(groups.get(k) ?? []), x]); }
+  const drop = new Set();
+  for (const g of groups.values()) {
+    if (g.length < 2) continue;
+    const keep = g.find((x) => x.source !== "kommers") ?? g.sort((a, b) => (b.published ?? "").localeCompare(a.published ?? ""))[0];
+    keep.firstSeen = g.map((x) => x.firstSeen).sort()[0];
+    if (!keep.kommersRef) keep.kommersRef = g.find((x) => x.kommersRef)?.kommersRef;
+    for (const x of g) if (x !== keep) drop.add(x);
+  }
+  R.items = R.items.filter((x) => !drop.has(x));
+  R.fresh = R.fresh.filter((x) => !drop.has(x) && x.firstSeen === R.now);
+}
+dedupe(T, (t) => t.procedure ?? `t:${normTitle(t.title)}`);
+dedupe(A, (a) => `t:${normTitle(a.title)}`);
+
+// Koppla ihop: upphandling → tilldelning via procedure-identifier, Kommers-nummer eller titel
 const awardByProc = new Map(A.items.filter((a) => a.procedure).map((a) => [a.procedure, a.id]));
-for (const t of T.items) t.awardId = (t.procedure && awardByProc.get(t.procedure)) || null;
+const awardByRef = new Map(A.items.filter((a) => a.kommersRef).map((a) => [a.kommersRef, a.id]));
+const awardByTitle = new Map(A.items.map((a) => [normTitle(a.title), a.id]));
+for (const t of T.items) t.awardId = (t.procedure && awardByProc.get(t.procedure)) || (t.kommersRef && awardByRef.get(t.kommersRef)) || awardByTitle.get(normTitle(t.title)) || null;
 
 writeFileSync("docs/data.json", JSON.stringify({ updated: T.now, count: T.items.length, items: T.items }, null, 1));
 writeFileSync("docs/awards.json", JSON.stringify({ updated: A.now, count: A.items.length, items: A.items }, null, 1));
