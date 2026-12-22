@@ -12,6 +12,7 @@ const TENDER_FIELDS = [
   "publication-number", "notice-title", "buyer-name", "buyer-city", "publication-date",
   "deadline-receipt-tender-date-lot", "classification-cpv", "notice-type", "links",
   "procedure-identifier", "estimated-value-proc", "place-of-performance",
+  "contract-duration-start-date-lot", "contract-duration-end-date-lot",
 ];
 const AWARD_FIELDS = [
   "publication-number", "notice-title", "buyer-name", "buyer-city", "publication-date",
@@ -19,10 +20,10 @@ const AWARD_FIELDS = [
   "winner-name", "winner-identifier", "winner-size", "organisation-name-tenderer",
   "tender-value", "tender-value-cur", "result-value-notice", "total-value", "framework-value-notice",
   "estimated-value-proc", "received-submissions-type-val", "winner-decision-date", "contract-conclusion-date",
-  "place-of-performance",
+  "place-of-performance", "contract-duration-start-date-lot", "contract-duration-end-date-lot",
 ];
 // Fält som får tas bort om TED inte stöder dem
-const OPTIONAL = new Set(["place-of-performance", "buyer-city"]);
+const OPTIONAL = new Set(["place-of-performance", "buyer-city", "contract-duration-start-date-lot", "contract-duration-end-date-lot"]);
 const AWARD_TYPES = /^(can-|veat)/;
 const NON_TENDER_TYPES = /^(can-|veat|pin-only|pin-buyer|pin-rtl|pin-tran|compl|corr)/;
 
@@ -92,6 +93,8 @@ function common(n) {
     estimated: num(n["estimated-value-proc"]),
     url: html.SWE ?? html.swe ?? html.ENG ?? `https://ted.europa.eu/sv/notice/-/detail/${id}`,
     regions: regionsFor(strings(n["place-of-performance"]), localized(n["notice-title"]), localized(n["buyer-name"])),
+    start: day(strings(n["contract-duration-start-date-lot"]).sort()[0]),
+    end: day(strings(n["contract-duration-end-date-lot"]).sort().at(-1)),
   };
 }
 
