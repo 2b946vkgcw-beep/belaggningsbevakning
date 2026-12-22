@@ -6,6 +6,11 @@ Bevakar offentliga upphandlingar inom underhållsbeläggning och asfalt. Allt sk
 - **Appen:** en webbapp på GitHub Pages som läggs på hemskärmen.
 - **Notiser:** varje ny upphandling blir ett ärende (issue). GitHub-appen ger pushnotis.
 
+## Datakällor
+
+- **TED** (EU:s annonsdatabas): annonser och tilldelningar över EU:s tröskelvärden.
+- **Kommers Annons** (kommersannons.se, Trafikverkets upphandlingsportal): Trafikverkets annonser och efterannonser, även sådant som saknas i TED (t.ex. Region Sydöstra och Södra). Efterannonser syns bara ca 30 dagar och sparas när de hämtas. Kommers anger bara lägsta och högsta anbud.
+
 ## Kom igång (på iPhone)
 1. **Slå på GitHub Pages:** repot → *Settings* → *Pages* → *Source: Deploy from a branch* → `main` och mappen `/docs` → *Save*.
 2. **Kör första hämtningen:** *Actions* → *Hämta upphandlingar* → *Run workflow*. Den första körningen fyller listan och skickar inga notiser.

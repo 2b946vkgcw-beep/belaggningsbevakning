@@ -257,7 +257,7 @@
 <dialog id="detail"><div class="sheet" id="sheet"></div></dialog>
 
 <script>
-const APP_VERSION = "2026-12-22.2"; // höj vid varje ändring av appen
+const APP_VERSION = "2026-12-22.3"; // höj vid varje ändring av appen
 const KEYWORDS = ["underhållsbeläggning", "beläggning", "asfalt", "slitlager", "vägunderhåll", "ytbehandling", "lagning"];
 const CPV = {
   "45233220": "Ytbeläggningsarbeten för vägar", "45233222": "Beläggnings- och asfalteringsarbeten",
@@ -568,7 +568,8 @@ function renderInfo() {
     ? `https://github.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}` : null;
   $("#main").innerHTML = `<div class="info">
     <div class="h3" style="margin-top:2px">Datakälla</div>
-    <div class="list"><div><p>Upphandlingar och tilldelningar hämtas från <b>TED</b>, EU:s officiella annonsdatabas, varje morgon och vardagar vid lunch. Endast Trafikverket.</p>
+    <div class="list"><div><p>Upphandlingar och tilldelningar hämtas från <b>TED</b> (EU:s annonsdatabas) och <b>Kommers Annons</b> (Trafikverkets upphandlingsportal) varje morgon och vardagar vid lunch. Endast Trafikverket.</p>
+      <p>Kommers har även tilldelningar som inte publiceras i TED, till exempel från Region Sydöstra och Södra. Efterannonser där syns bara cirka 30 dagar, så appen sparar dem när de dyker upp. Äldre Kommers-tilldelningar finns därför inte med.</p>
       <p style="margin:0">Tilldelningar publiceras när avtalet tecknats, oftast 1–3 månader efter tilldelningsbeslutet. Själva beslutet är en allmän handling och kan begäras ut via knappen i detaljvyn.</p></div></div>
     <div class="h3">Notiser</div>
     <div class="list"><div><p>Nya upphandlingar och tilldelningar i Mina regioner (utan tank och vägmarkering) skapas som ärenden i GitHub. Slå på notiser i GitHub-appen för att få en push.</p>
@@ -624,6 +625,7 @@ function openDetail(id) {
       ${t.start ? `<div><span class="k">Kontraktsperiod</span><span class="v">${fmt(t.start, { dateStyle: "long" })} –<br>${t.end ? fmt(t.end, { dateStyle: "long" }) : "?"}</span></div>` : ""}
       <div><span class="k">Publicerad</span><span class="v">${fmt(t.published, { dateStyle: "long" })}</span></div>
       <div><span class="k">Annons-ID</span><span class="v">${esc(t.id)}</span></div>
+      <div><span class="k">Källa</span><span class="v">${t.source === "kommers" ? "Kommers Annons" : "TED"}</span></div>
     </div>
     <div class="h3">CPV-koder</div>
     <div class="list">${t.cpv.map((c) => `<div><span class="k">${esc(c)}</span><span class="v">${esc(CPV[c] ?? "")}</span></div>`).join("")}</div>`);
@@ -637,11 +639,12 @@ function openAward(id) {
   const t = data.items.find((x) => x.awardId === id);
   const max = Math.max(...a.bids, 1);
   const multiLot = a.winners.length > 1 || (a.offers && a.bids.length > a.offers);
-  const winBid = !multiLot && a.bids.includes(a.value) ? a.value : null;
+  const winBid = !multiLot && !a.bidRange && a.bids.includes(a.value) ? a.value : null;
   const second = winBid && a.bids.length > 1 ? a.bids.find((b) => b > winBid) ?? null : null;
   const diff = winBid && second && second > winBid ? Math.round((second - winBid) / second * 100) : null;
   let winMarked = false;
-  const bidRows = a.bids.map((b, i) => {
+  const bidRows = a.bidRange ? a.bids.map((b, i) => `<div class="bidrow ${i === 0 && a.valueFromLowest ? "w" : ""}"><div class="top2"><span>${i === 0 ? (a.valueFromLowest ? "🏆 Lägsta anbud (vann)" : "Lägsta anbud") : "Högsta anbud"}</span><span>${msek(b)}</span></div>
+      <div class="bar"><i style="width:${(b / max * 100).toFixed(1)}%"></i></div></div>`).join("") : a.bids.map((b, i) => {
     const win = !winMarked && b === winBid; if (win) winMarked = true;
     return `<div class="bidrow ${win ? "w" : ""}"><div class="top2"><span>${win ? "🏆 Vinnande anbud" : `${multiLot ? "Summa" : "Anbud"} ${i + 1}`}</span><span>${msek(b)}</span></div>
       <div class="bar"><i style="width:${(b / max * 100).toFixed(1)}%"></i></div></div>`;
@@ -652,19 +655,20 @@ function openAward(id) {
       <div class="tile win wide"><span>🏆 Vinnare</span><b class="big">${esc(a.winners.join(", ") || "–")}</b>
         ${a.winnerIds.length ? `<small style="color:var(--head-muted)">Org.nr ${esc(a.winnerIds.slice(0, a.winners.length || 1).join(", "))}</small>` : ""}</div>
       ${a.start ? `<div class="tile wide"><span>Kontraktsperiod</span><b>${fmt(a.start, { day: "numeric", month: "short", year: "numeric" })} – ${a.end ? fmt(a.end, { day: "numeric", month: "short", year: "numeric" }) : "?"}</b>${a.end ? `<small style="color:var(--muted)">${durationText(a)}</small>` : ""}</div>` : ""}
-      <div class="tile"><span>Kontraktsvärde</span><b>${msek(a.value)}</b></div>
+      <div class="tile"><span>${a.valueFromLowest ? "Vinnande anbud" : "Kontraktsvärde"}</span><b>${msek(a.value)}</b>${a.valueFromLowest ? `<small style="color:var(--muted)">= lägsta anbud, pris avgjorde</small>` : ""}</div>
       <div class="tile"><span>Antal anbud</span><b>${a.offers ?? "–"}</b></div>
       <div class="tile"><span>Av uppskattat värde</span><b>${a.estimated && a.value ? `${Math.round(a.value / a.estimated * 100)} %` : "–"}</b>${a.estimated ? `<small style="color:var(--muted)">${msek(a.estimated)}</small>` : ""}</div>
-      <div class="tile"><span>Marginal till tvåan</span><b>${diff !== null ? `${diff} %` : "–"}</b>${diff !== null ? `<small style="color:var(--muted)">${msek(second - winBid)}</small>` : ""}</div>
+      ${a.bidRange ? `<div class="tile"><span>Spann lägsta–högsta</span><b>${a.bids.length > 1 ? `${Math.round((a.bids[1] - a.bids[0]) / a.bids[0] * 100)} %` : "–"}</b>${a.bids.length > 1 ? `<small style="color:var(--muted)">${msek(a.bids[1] - a.bids[0])}</small>` : ""}</div>`
+        : `<div class="tile"><span>Marginal till tvåan</span><b>${diff !== null ? `${diff} %` : "–"}</b>${diff !== null ? `<small style="color:var(--muted)">${msek(second - winBid)}</small>` : ""}</div>`}
     </div>
     <div class="actions" style="grid-template-columns: repeat(${t ? 4 : 3}, 1fr)">
-      <a class="act primary" href="${esc(a.url)}" target="_blank" rel="noopener">${icon("ext")}TED</a>
+      <a class="act primary" href="${esc(a.url)}" target="_blank" rel="noopener">${icon("ext")}${a.source === "kommers" ? "Kommers" : "TED"}</a>
       <a class="act" href="${esc(requestMail(a))}">${icon("mail")}Begär beslut</a>
       ${t ? `<a class="act" href="#" data-gotender="${esc(t.id)}">${icon("inbox")}Annonsen</a>` : ""}
       <button class="act" data-act="share-award" data-id="${esc(id)}">${icon("share")}Dela</button>
     </div>
     ${multiLot ? `<div class="warn">⚠️ Flera delområden eller vinnare. Summorna gäller olika delar och kontraktsvärdet är totalen.</div>` : ""}
-    ${a.bids.length ? `<div class="h3">Anbudssummor</div><div class="list">${bidRows}</div>` : ""}
+    ${a.bids.length ? `<div class="h3">Anbudssummor</div><div class="list">${bidRows}</div>${a.bidRange ? `<p class="note">Kommers anger bara lägsta och högsta anbud. Övriga summor och anbudsgivare framgår av tilldelningsbeslutet.</p>` : ""}` : ""}
     ${a.tenderers.length ? `<div class="h3">Anbudsgivare</div><div class="list">${a.tenderers.map((n) => `<div><span>${esc(n)}</span>${a.winners.includes(n) ? `<span class="tag amber">Vinnare</span>` : ""}</div>`).join("")}</div>
       <p class="note">TED anger inte vilken summa som hör till vilken anbudsgivare. Det framgår av tilldelningsbeslutet.</p>` : ""}
     <div class="h3">Detaljer</div>
@@ -675,6 +679,7 @@ function openAward(id) {
       <div><span class="k">Avtal tecknat</span><span class="v">${fmt(a.signed, { dateStyle: "long" })}</span></div>
       <div><span class="k">Publicerad</span><span class="v">${fmt(a.published, { dateStyle: "long" })}</span></div>
       <div><span class="k">Beställare</span><span class="v">${esc(a.buyer)}</span></div>
+      <div><span class="k">Källa</span><span class="v">${a.source === "kommers" ? `Kommers Annons (${esc(a.id)})` : "TED"}</span></div>
     </div>`);
 }
 
@@ -719,7 +724,7 @@ function requestMail(x) {
   const body = [
     "Hej,", "",
     "Jag begär med stöd av offentlighetsprincipen att få ta del av tilldelningsbeslutet, inklusive utvärderingsprotokoll/anbudsöppningsprotokoll, i följande upphandling:", "",
-    `Upphandling: ${x.title}`, `Beställare: ${x.buyer}`, `TED-annons: ${x.id}`, `Länk: ${x.url}`, "",
+    `Upphandling: ${x.title}`, `Beställare: ${x.buyer}`, `Annons: ${x.id}`, `Länk: ${x.url}`, "",
     "Handlingarna önskas i elektronisk form via e-post.", "", "Med vänliga hälsningar",
   ].join("\n");
   return `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;

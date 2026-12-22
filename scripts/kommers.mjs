@@ -53,9 +53,26 @@ async function page(kind, nid) {
   return text(await r.text());
 }
 
-function parseAward(t, row) {
+// Det äldre, svenska formatet (efterannonser och vissa annonser): "Etikett Värde"
+function oldFormat(t, row) {
   const title = after(t, "2\\. Föremål Titel", /(.*?)\s+Referensnummer/) ?? row.title;
-  const nuts = [...t.matchAll(/\b(SE\d{1,3})\b/g)].map((m) => m[1]);
+  const place = t.match(/Plats för utförande \(NUTS-kod\)(.*?)(?:Avtalsperiodens|Optioner|$)/)?.[1] ?? "";
+  const nuts = [...place.matchAll(/\b(SE\d{1,3})\b/g)].map((m) => m[1]);
+  const cpvMain = t.match(/Huvudsaklig CPV-kod\s+(\d{8})/)?.[1];
+  return {
+    id: row.ref, title, buyer: "Trafikverket", city: null,
+    published: iso(after(t, "Datum då annonsen skickades för publicering", /(\d{4}-\d{2}-\d{2})/)) ?? row.published,
+    cpv: [...new Set([cpvMain, ...[...t.matchAll(/(\d{8})-\d\s+-/g)].map((m) => m[1])].filter(Boolean))],
+    procedure: null,
+    estimated: num(after(t, "Uppskattat värde", /([\d\s.,]+?)\s+Information/)),
+    regions: regionsFor(nuts, title, "Trafikverket"),
+    start: iso(after(t, "Avtalsperiodens start", /(\d{4}-\d{2}-\d{2})/)),
+    end: iso(after(t, "Avtalsperiodens slut", /(\d{4}-\d{2}-\d{2})/)),
+    source: "kommers", kommersRef: row.ref,
+  };
+}
+
+function parseAward(t, row) {
   const winners = [...t.matchAll(/Officiellt namn anbudsgivare\s+(.*?)\s+Nationellt organisationsnummer\s+([\d-]+)/g)];
   const low = [...t.matchAll(/Lägsta anbud\s+([\d\s.,]+?)\s+Högsta/g)].map((m) => num(m[1]));
   const high = [...t.matchAll(/Högsta anbud\s+([\d\s.,]+?)\s+Kommer/g)].map((m) => num(m[1]));
@@ -63,17 +80,9 @@ function parseAward(t, row) {
   const priceOnly = /Tilldelningsgrund\s+Pris\b/.test(t) && !/Tilldelningsgrund\s+Pris\s*(och|-|–)?\s*kvalitet/i.test(t);
   const bids = [...new Set([...low, ...high].filter(Boolean))].sort((a, b) => a - b);
   const oneWinner = winners.length === 1 && low.length === 1;
-  const cpvMain = t.match(/Huvudsaklig CPV-kod\s+(\d{8})/)?.[1];
   return {
-    id: row.ref, title, buyer: "Trafikverket", city: null,
-    published: iso(after(t, "Datum då annonsen skickades för publicering", /(\d{4}-\d{2}-\d{2})/)) ?? row.published,
-    cpv: [...new Set([cpvMain, ...[...t.matchAll(/(\d{8})-\d\s+-/g)].map((m) => m[1])].filter(Boolean))],
-    type: "kommers-award", procedure: null,
-    estimated: num(after(t, "Uppskattat värde", /([\d\s.,]+?)\s+Information/)),
+    ...oldFormat(t, row), type: "kommers-award",
     url: `${BASE}/Notices/AwardNotice/${row.nid}`,
-    regions: regionsFor(nuts, title, "Trafikverket"),
-    start: iso(after(t, "Avtalsperiodens start", /(\d{4}-\d{2}-\d{2})/)),
-    end: iso(after(t, "Avtalsperiodens slut", /(\d{4}-\d{2}-\d{2})/)),
     winners: winners.map((m) => m[1].trim()), winnerIds: winners.map((m) => m[2]), winnerSize: [],
     tenderers: [], bids, bidRange: true, currency: "SEK",
     // Vid ren priskonkurrens med en vinnare är vinnande anbud = lägsta anbud
@@ -81,14 +90,19 @@ function parseAward(t, row) {
     offers: offers.length ? offers.reduce((a, b) => a + b, 0) : null,
     decided: [...t.matchAll(/Beslutsdatum\s+(\d{4}-\d{2}-\d{2})/g)].map((m) => m[1]).sort()[0] ?? null,
     signed: [...t.matchAll(/Kontraktsdatum\s+(\d{4}-\d{2}-\d{2})/g)].map((m) => m[1]).sort().at(-1) ?? null,
-    procedureType: null, source: "kommers", kommersRef: row.ref,
+    procedureType: null,
   };
 }
 
 function parseTender(t, row) {
+  if (/2\. Föremål Titel/.test(t)) return {
+    ...oldFormat(t, row), type: "kommers-tender", url: `${BASE}/Notices/TenderNotice/${row.nid}`,
+    deadline: iso(after(t, "Sista dag då anbud eller anbudsansökan ska ha inkommit", /(\d{4}-\d{2}-\d{2})/)),
+  };
   const pick = (label, re = /([^:]+?)(?=\s+[A-ZÅÄÖ][a-zåäö ]+\s*(?:\(|:))/) => t.match(new RegExp(`${label}\\s*:\\s*${re.source}`))?.[1]?.trim() ?? null;
   const title = pick("Titel", /(.*?)\s+Beskrivning/) ?? row.title;
-  const nuts = [...t.matchAll(/\(\s*(SE\d{1,3})\s*\)/g)].map((m) => m[1]);
+  // Bara utförandeplatsen (Leveransplats), inte Trafikverkets adress i Borlänge
+  const nuts = [...t.matchAll(/Leveransplats Del av land \(NUTS\)\s*:[^()]*\(\s*(SE\d{1,3})\s*\)/g)].map((m) => m[1]);
   const cpv = [...new Set([...t.matchAll(/klassificering\s*\(\s*cpv\s*\)\s*:\s*(\d{8})/gi)].map((m) => m[1]))];
   const deadlines = [...t.matchAll(/Tidsfrist för mottagande av (?:anbud|anbudsansökningar)\s*:\s*(\d{2}\/\d{2}\/\d{4})/g)].map((m) => dmy(m[1])).sort();
   const starts = [...t.matchAll(/Startdatum\s*:\s*(\d{2}\/\d{2}\/\d{4})/g)].map((m) => dmy(m[1])).sort();
