@@ -4,11 +4,10 @@ const run=async(q)=>{let all=[];for(let page=1;page<=5;page++){const r=await fet
 const sw=(v)=>typeof v==="object"&&v?(v.swe??v.SWE??Object.values(v)[0]):v;
 const show=(n)=>{const t=String(sw(n["notice-title"])??"").replace(/^Sverige – [^–]+ – /,"");console.log([n["publication-number"],n["notice-type"],n["publication-date"]?.slice(0,10),"beslut:"+(n["winner-decision-date"]??[]).join(","),"period:"+(n["contract-duration-start-date-lot"]??[])[0]+"–"+(n["contract-duration-end-date-lot"]??[]).slice(-1)[0],"vinn:"+JSON.stringify(n["winner-name"]??"").slice(0,60),"cpv:"+(n["classification-cpv"]??[]).slice(0,4).join(" "),"proc:"+n["procedure-identifier"]].join(" | ")+"\n   "+t);};
 const qs={
- "titel beläggning": 'buyer-name ~ Trafikverket AND notice-title ~ "beläggning" AND publication-date >= 20240101',
- "titel E-län": 'buyer-name ~ Trafikverket AND notice-title ~ "E-län" AND publication-date >= 20240101',
- "titel Östergötland": 'buyer-name ~ Trafikverket AND notice-title ~ "Östergötlands" AND publication-date >= 20240101',
- "fritext E2 beläggning": 'buyer-name ~ Trafikverket AND FT ~ ("E2" AND "beläggning") AND publication-date >= 20240101',
- "nuts SE123": 'buyer-name ~ Trafikverket AND place-of-performance IN (SE123) AND publication-date >= 20250601',
+ "titel E2": 'buyer-name ~ Trafikverket AND notice-title ~ "E2" AND publication-date >= 20240101',
+ "titel underhållsbeläggning*": 'buyer-name ~ Trafikverket AND notice-title ~ "underhållsbeläggning*" AND publication-date >= 20250101',
+ "nuts SE123": 'buyer-name ~ Trafikverket AND place-of-performance IN (SE123) AND publication-date >= 20250101',
+ "fritext E2": 'buyer-name ~ Trafikverket AND FT ~ "E2" AND publication-date >= 20250601',
 };
 const seen=new Set();
 for(const [k,q] of Object.entries(qs)){const res=await run(q+" SORT BY publication-date DESC");console.log("\n== "+k+": "+res.length);
