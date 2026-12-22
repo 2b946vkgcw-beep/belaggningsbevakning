@@ -129,6 +129,9 @@
   .lb .bar { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: var(--track); overflow: hidden; }
   .lb .bar i { display: block; height: 100%; border-radius: 3px; background: var(--accent); }
   .lb.sel .n { color: var(--accent); }
+  .modes { display: flex; background: var(--line); border-radius: 10px; padding: 2px; margin-bottom: 10px; }
+  .modes button { flex: 1; padding: 7px 4px; border-radius: 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .modes button.on { background: var(--card); color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
   .years { display: flex; gap: 6px; overflow-x: auto; margin: 0 0 14px; scrollbar-width: none; }
   .years::-webkit-scrollbar { display: none; }
   .seg { flex: none; padding: 7px 14px; border-radius: 999px; background: var(--card); box-shadow: var(--shadow); font-size: 14px; font-weight: 600; color: var(--muted); }
@@ -254,7 +257,7 @@
 <dialog id="detail"><div class="sheet" id="sheet"></div></dialog>
 
 <script>
-const APP_VERSION = "2026-12-22.1"; // höj vid varje ändring av appen
+const APP_VERSION = "2026-12-22.2"; // höj vid varje ändring av appen
 const KEYWORDS = ["underhållsbeläggning", "beläggning", "asfalt", "slitlager", "vägunderhåll", "ytbehandling", "lagning"];
 const CPV = {
   "45233220": "Ytbeläggningsarbeten för vägar", "45233222": "Beläggnings- och asfalteringsarbeten",
@@ -294,7 +297,7 @@ let notes = store.get("notes", {});
 const prevVisit = store.get("lastVisit", null);
 const DEFAULT_AREA = "R:Mellersta+Norra+Östra+Sydöstra"; // "Mina regioner"
 if (store.get("lan", null) === "R:Mellersta+Norra") store.set("lan", DEFAULT_AREA);
-let state = { tab: "all", q: "", open: true, onlyNew: false, kw: false, year: null, winner: null,
+let state = { tab: "all", q: "", open: true, onlyNew: false, kw: false, year: null, winner: null, yearMode: store.get("yearMode", "decided"),
   lan: store.get("lan", DEFAULT_AREA), noTank: store.get("noTank", true), noMarking: store.get("noMarking", true) };
 let data = { items: [], updated: null };
 let awards = { items: [], updated: null };
@@ -356,15 +359,43 @@ function visibleTenders(over = {}) {
 const matchLanWith = (x, lan) => { const saved = state.lan; state.lan = lan; const r = matchLan(x); state.lan = saved; return r; };
 
 const awardYear = (a) => (a.decided ?? a.published ?? "").slice(0, 4);
+const UPCOMING = "kommande";
+const YEAR_MODES = { decided: "Beslutsår", start: "Kontraktsstart", active: "Pågår" };
+const todayIso = () => new Date().toISOString().slice(0, 10);
+// Matchar år (eller "kommande") enligt valt läge
+function matchYear(a, y, mode) {
+  if (!y) return true;
+  if (mode === "start") return y === UPCOMING ? (a.start ?? "") > todayIso() : (a.start ?? "").slice(0, 4) === y;
+  if (mode === "active") {
+    if (!a.start) return false;
+    const end = a.end ?? a.start;
+    return y === UPCOMING ? end >= todayIso() : a.start.slice(0, 4) <= y && end.slice(0, 4) >= y;
+  }
+  return awardYear(a) === y;
+}
+function yearsFor(mode) {
+  const ys = new Set();
+  for (const a of awards.items) {
+    if (mode === "decided") { const y = awardYear(a); if (y) ys.add(y); continue; }
+    if (!a.start) continue;
+    if (mode === "start") { ys.add(a.start.slice(0, 4)); continue; }
+    for (let y = +a.start.slice(0, 4); y <= +(a.end ?? a.start).slice(0, 4); y++) ys.add(String(y));
+  }
+  return [...ys].sort().reverse();
+}
+const sortDate = (a) => state.yearMode === "decided" ? (a.decided ?? a.published ?? "") : (a.start ?? "");
+const ym = (d) => d ? new Date(d + "T00:00:00").toLocaleDateString("sv-SE", { month: "short", year: "numeric" }).replace(".", "") : "?";
+const durationText = (x) => { const m = Math.round((new Date(x.end) - new Date(x.start)) / (30.44 * 864e5)); return m >= 12 ? `ca ${(m / 12).toLocaleString("sv-SE", { maximumFractionDigits: 1 })} år` : `ca ${m} mån`; };
+const period = (x) => x.start ? `${ym(x.start)} – ${x.end ? ym(x.end) : "?"}` : "";
 function visibleAwards(over = {}) {
   const s = { ...state, ...over };
   return awards.items.filter((a) =>
     (!s.onlyNew || isNew(a)) && (!s.lan || matchLanWith(a, s.lan)) &&
     (!s.noTank || !isTank(a)) && (!s.noMarking || !isMarking(a)) &&
-    (!s.year || awardYear(a) === s.year) &&
+    matchYear(a, s.year, s.yearMode) &&
     (!s.winner || a.winners.includes(s.winner)) &&
     matchQ(a, `${a.winners.join(" ")} ${a.tenderers.join(" ")}`))
-    .sort((a, b) => (b.decided ?? b.published ?? "").localeCompare(a.decided ?? a.published ?? ""));
+    .sort((a, b) => sortDate(b).localeCompare(sortDate(a)));
 }
 
 // Antal filter som avviker från standard (visas på Filter-knappen)
@@ -430,7 +461,7 @@ function tenderCard(t) {
     <div class="date ${aw ? "" : u}">${dt ? `<b>${dt.getDate()}</b><small>${dt.toLocaleDateString("sv-SE", { month: "short" }).replace(".", "")}</small>` : "<b>–</b><small>Datum</small>"}</div>
     <div class="body">
       <div class="ctitle">${esc(t.title)}</div>
-      <div class="meta">${place(t) ? `<span>${icon("pin")}${esc(place(t))}</span>` : ""}${!isTrv(t) ? `<span>${esc(t.buyer)}</span>` : ""}<span>Publ. ${fmt(t.published)}</span></div>
+      <div class="meta">${place(t) ? `<span>${icon("pin")}${esc(place(t))}</span>` : ""}${!isTrv(t) ? `<span>${esc(t.buyer)}</span>` : ""}${t.start ? `<span>${icon("cal")}Avtal ${period(t)}</span>` : `<span>Publ. ${fmt(t.published)}</span>`}</div>
       <div class="tags">${tags.join("")}</div>
     </div>
     <button class="star ${on ? "on" : ""}" data-star="${esc(t.id)}" aria-label="${on ? "Sluta bevaka" : "Bevaka"}">${icon("star")}</button>
@@ -475,7 +506,7 @@ function renderTenders() {
 function awardCard(a) {
   return `<div class="card acard" data-award="${esc(a.id)}">
     <div class="ctitle" style="padding-right:0">${esc(a.title)}</div>
-    <div class="meta">${place(a) ? `<span>${icon("pin")}${esc(place(a))}</span>` : ""}${!isTrv(a) ? `<span>${esc(a.buyer)}</span>` : ""}<span>${fmt(a.decided ?? a.published)}</span>${a.offers ? `<span>${icon("users")}${a.offers} anbud</span>` : ""}${isNew(a) ? `<span class="tag new">Ny</span>` : ""}</div>
+    <div class="meta">${place(a) ? `<span>${icon("pin")}${esc(place(a))}</span>` : ""}${!isTrv(a) ? `<span>${esc(a.buyer)}</span>` : ""}<span>${state.yearMode === "decided" ? fmt(a.decided ?? a.published) : `${icon("cal")}${period(a) || "Period saknas"}`}</span>${a.offers ? `<span>${icon("users")}${a.offers} anbud</span>` : ""}${isNew(a) ? `<span class="tag new">Ny</span>` : ""}</div>
     <div class="arow">
       <div class="winner"><span class="trophy">${icon("trophy")}</span><span>${esc(a.winners.join(", ") || "–")}</span></div>
       <div class="value">${msek(a.value)}</div>
@@ -485,11 +516,18 @@ function awardCard(a) {
 
 function renderAwards() {
   const list = visibleAwards();
-  const years = [...new Set(awards.items.map(awardYear).filter(Boolean))].sort().reverse();
-  let html = `<div class="years"><button class="seg ${!state.year ? "on" : ""}" data-year="">Alla år</button>${years.map((y) =>
+  const years = yearsFor(state.yearMode);
+  let html = `<div class="modes">${Object.entries(YEAR_MODES).map(([k, v]) =>
+    `<button class="${state.yearMode === k ? "on" : ""}" data-yearmode="${k}">${v}</button>`).join("")}</div>
+    <div class="years"><button class="seg ${!state.year ? "on" : ""}" data-year="">Alla år</button>${state.yearMode !== "decided"
+      ? `<button class="seg ${state.year === UPCOMING ? "on" : ""}" data-year="${UPCOMING}">${state.yearMode === "start" ? "Startar framåt" : "Pågår nu och framåt"}</button>` : ""}${years.map((y) =>
     `<button class="seg ${state.year === y ? "on" : ""}" data-year="${y}">${y}</button>`).join("")}</div>`;
   if (!list.length) {
-    html += `<div class="empty">${icon("trophy")}<div>${awards.items.length ? "Inga tilldelningar med valda filter." : "Inga tilldelningar hämtade ännu."}</div></div>`;
+    const later = state.yearMode !== "decided" && state.year && (state.year === UPCOMING || state.year > todayIso().slice(0, 4));
+    const coming = later ? visibleTenders({ tab: "all", open: true, onlyNew: false, kw: false, q: "" }).filter((t) => matchYear(t, state.year, state.yearMode)).length : 0;
+    html += `<div class="empty">${icon("trophy")}<div>${!awards.items.length ? "Inga tilldelningar hämtade ännu."
+      : later ? `Inga tilldelade kontrakt här ännu.<br>De flesta kontrakt för kommande år är fortfarande ute på anbud${coming ? ` – <a href="#" data-tab-go="all" style="color:var(--link);font-weight:600">${coming} öppna upphandlingar</a> har avtalsstart då` : ""}.`
+      : "Inga tilldelningar med valda filter."}</div></div>`;
     $("#main").innerHTML = html;
     return;
   }
@@ -509,7 +547,7 @@ function renderAwards() {
       <div><b>${mkr(total).replace(" MSEK", "")}</b><span>${total >= 1e9 ? "SEK totalt" : "MSEK totalt"}</span></div>
       <div><b>${avgOffers ? avgOffers.toLocaleString("sv-SE", { maximumFractionDigits: 1 }) : "–"}</b><span>Anbud i snitt</span></div>
     </div>
-    <h3>${state.winner ? "Vald vinnare" : "Flest vunna"}${state.year ? ` ${state.year}` : ""}</h3>
+    <h3>${state.winner ? "Vald vinnare" : "Flest vunna"}${state.year ? ` · ${state.year === UPCOMING ? (state.yearMode === "start" ? "startar framåt" : "pågår nu och framåt") : `${state.yearMode === "start" ? "start " : state.yearMode === "active" ? "pågår " : ""}${state.year}`}` : ""}</h3>
     ${top.map(([w, s]) => `<button class="lb ${state.winner === w ? "sel" : ""}" data-winner="${esc(w)}">
       <span class="n">${esc(w)}</span><span class="s"><b>${s.n}</b> st · ${msek(s.sum)}</span>
       <span class="bar"><i style="width:${(s.n / maxN * 100).toFixed(0)}%"></i></span></button>`).join("")}
@@ -517,8 +555,8 @@ function renderAwards() {
   // Lista per månad
   let month = "";
   for (const a of list) {
-    const d = a.decided ?? a.published;
-    const m = d ? new Date(d + "T00:00:00").toLocaleDateString("sv-SE", { month: "long", year: "numeric" }) : "Okänt datum";
+    const d = state.yearMode === "decided" ? (a.decided ?? a.published) : a.start;
+    const m = d ? (state.yearMode === "decided" ? "" : "Start ") + new Date(d + "T00:00:00").toLocaleDateString("sv-SE", { month: "long", year: "numeric" }) : "Okänt datum";
     if (m !== month) { month = m; html += `<div class="section"><h2>${esc(m)}</h2></div>`; }
     html += awardCard(a);
   }
@@ -583,6 +621,7 @@ function openDetail(id) {
     <div class="list">
       <div><span class="k">Beställare</span><span class="v">${esc(t.buyer)}</span></div>
       ${trvRegionOf(t) ? `<div><span class="k">Trafikverket-region</span><span class="v">${esc(trvRegionOf(t))}</span></div>` : ""}
+      ${t.start ? `<div><span class="k">Kontraktsperiod</span><span class="v">${fmt(t.start, { dateStyle: "long" })} –<br>${t.end ? fmt(t.end, { dateStyle: "long" }) : "?"}</span></div>` : ""}
       <div><span class="k">Publicerad</span><span class="v">${fmt(t.published, { dateStyle: "long" })}</span></div>
       <div><span class="k">Annons-ID</span><span class="v">${esc(t.id)}</span></div>
     </div>
@@ -612,6 +651,7 @@ function openAward(id) {
     <div class="tiles">
       <div class="tile win wide"><span>🏆 Vinnare</span><b class="big">${esc(a.winners.join(", ") || "–")}</b>
         ${a.winnerIds.length ? `<small style="color:var(--head-muted)">Org.nr ${esc(a.winnerIds.slice(0, a.winners.length || 1).join(", "))}</small>` : ""}</div>
+      ${a.start ? `<div class="tile wide"><span>Kontraktsperiod</span><b>${fmt(a.start, { day: "numeric", month: "short", year: "numeric" })} – ${a.end ? fmt(a.end, { day: "numeric", month: "short", year: "numeric" }) : "?"}</b>${a.end ? `<small style="color:var(--muted)">${durationText(a)}</small>` : ""}</div>` : ""}
       <div class="tile"><span>Kontraktsvärde</span><b>${msek(a.value)}</b></div>
       <div class="tile"><span>Antal anbud</span><b>${a.offers ?? "–"}</b></div>
       <div class="tile"><span>Av uppskattat värde</span><b>${a.estimated && a.value ? `${Math.round(a.value / a.estimated * 100)} %` : "–"}</b>${a.estimated ? `<small style="color:var(--muted)">${msek(a.estimated)}</small>` : ""}</div>
@@ -712,9 +752,11 @@ function setState(k, v) { state[k] = v; if (PERSIST.includes(k)) store.set(k, v)
 document.addEventListener("click", (e) => {
   const el = (sel) => e.target.closest(sel);
   let x;
+  if ((x = el("[data-tab-go]"))) { e.preventDefault(); state.tab = x.dataset.tabGo; window.scrollTo(0, 0); return render(); }
   if ((x = el("#tabs button"))) { state.tab = x.dataset.tab; window.scrollTo(0, 0); return render(); }
   if ((x = el("[data-star]"))) { e.stopPropagation(); toggleStar(x.dataset.star); return render(); }
   if ((x = el("[data-winner]"))) { setState("winner", state.winner === x.dataset.winner ? null : x.dataset.winner); window.scrollTo(0, 0); return render(); }
+  if ((x = el("[data-yearmode]"))) { state.yearMode = x.dataset.yearmode; store.set("yearMode", state.yearMode); state.year = null; return render(); }
   if ((x = el("[data-year]"))) { setState("year", x.dataset.year || null); return render(); }
   if ((x = el("[data-toggle]"))) { setState(x.dataset.toggle, !state[x.dataset.toggle]); return render(); }
   if ((x = el("[data-clear]"))) { setState(x.dataset.clear, x.dataset.clear === "winner" ? null : false); return render(); }
