@@ -8,10 +8,3 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/explore.mjs
-      - name: Torrkörning av hela hämtningen (sparas inte)
-        run: |
-          node scripts/fetch.mjs
-          node -e 'const a=require("./docs/awards.json").items,t=require("./docs/data.json").items,n=require("./new.json");
-          console.log("awards",a.length,"varav kommers",a.filter(x=>x.source==="kommers").length,"| tenders",t.length,"varav kommers",t.filter(x=>x.source==="kommers").length);
-          console.log("NYA tenders:",n.tenders.map(x=>x.id+" "+x.title.slice(0,50)));console.log("NYA awards:",n.awards.map(x=>x.id+" "+x.title.slice(0,50)));
-          console.log("E2-länk:",t.filter(x=>/E2,/.test(x.title)).map(x=>x.id+" -> "+x.awardId));'
