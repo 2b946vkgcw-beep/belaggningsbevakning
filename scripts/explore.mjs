@@ -1,0 +1,12 @@
+const E="https://api.ted.europa.eu/v3/notices/search";
+const F=["publication-number","notice-title","notice-type","publication-date","classification-cpv","winner-name","winner-decision-date","contract-duration-start-date-lot","contract-duration-end-date-lot","procedure-identifier","deadline-receipt-tender-date-lot"];
+const run=async(q)=>{let all=[];for(let page=1;page<=5;page++){const r=await fetch(E,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:q,fields:F,limit:100,page,scope:"ALL",paginationMode:"PAGE_NUMBER"})});const t=await r.text();if(r.status!==200){console.log("ERR",r.status,t.slice(0,300));break;}const j=JSON.parse(t);all.push(...j.notices);if(j.notices.length<100)break;}return all;};
+const sw=(v)=>typeof v==="object"&&v?(v.swe??v.SWE??Object.values(v)[0]):v;
+const show=(n)=>{const t=String(sw(n["notice-title"])??"").replace(/^Sverige – [^–]+ – /,"");console.log([n["publication-number"],n["notice-type"],n["publication-date"]?.slice(0,10),"beslut:"+(n["winner-decision-date"]??[]).join(","),"period:"+(n["contract-duration-start-date-lot"]??[])[0]+"–"+(n["contract-duration-end-date-lot"]??[]).slice(-1)[0],"vinn:"+JSON.stringify(n["winner-name"]??"").slice(0,60),"cpv:"+(n["classification-cpv"]??[]).slice(0,4).join(" "),"proc:"+n["procedure-identifier"]].join(" | ")+"\n   "+t);};
+const base="buyer-name ~ Trafikverket AND buyer-country = SWE AND publication-date >= 20240601";
+const res=await run(`${base} SORT BY publication-date DESC`);
+console.log("TOTALT Trafikverket", res.length);
+const hit=res.filter(n=>/E\s?-?\s?2\b|E-län|E län|Östergötland|Linköping|Norrköping/i.test(String(sw(n["notice-title"]))));
+console.log("TRÄFFAR E/Östergötland", hit.length); hit.forEach(show);
+const bel=res.filter(n=>/beläggning|asfalt/i.test(String(sw(n["notice-title"])))&&/^(can|veat)/.test(n["notice-type"])&&n["publication-date"]>="2026-10");
+console.log("\nALLA BELÄGGNINGSTILLDELNINGAR SEDAN OKT 2026", bel.length); bel.forEach(show);
