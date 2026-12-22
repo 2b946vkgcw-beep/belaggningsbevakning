@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:43:50.593Z",
+ "updated": "2026-12-22T20:58:35.871Z",
  "count": 34,
  "items": [
   {
@@ -20,7 +20,9 @@
    ],
    "deadline": "2027-01-25",
    "firstSeen": "2026-12-22T05:56:17.409Z",
-   "awardId": null
+   "awardId": null,
+   "start": "2027-03-15",
+   "end": "2028-11-30"
   },
   {
    "id": "887666-2026",
@@ -40,7 +42,9 @@
    ],
    "deadline": "2027-02-08",
    "firstSeen": "2026-12-21T06:05:13.568Z",
-   "awardId": null
+   "awardId": null,
+   "start": "2027-03-03",
+   "end": "2028-11-30"
   },
   {
    "id": "885105-2026",
@@ -60,7 +64,9 @@
    ],
    "deadline": "2027-01-25",
    "firstSeen": "2026-12-21T06:05:13.568Z",
-   "awardId": null
+   "awardId": null,
+   "start": "2027-03-03",
+   "end": "2028-11-30"
   },
   {
    "id": "886897-2026",
@@ -82,7 +88,9 @@
    ],
    "deadline": "2027-02-15",
    "firstSeen": "2026-12-21T06:05:13.568Z",
-   "awardId": null
+   "awardId": null,
+   "start": "2027-02-27",
+   "end": "2027-10-29"
   },
   {
    "id": "886968-2026",
@@ -104,7 +112,9 @@
    ],
    "deadline": "2027-02-15",
    "firstSeen": "2026-12-21T06:05:13.568Z",
-   "awardId": null
+   "awardId": null,
+   "start": "2027-02-27",
+   "end": "2028-01-14"
   },
   {
    "id": "876581-2026",
@@ -130,7 +140,9 @@
    "regions": [
     "Västerbottens län",
     "Norrbottens län"
-   ]
+   ],
+   "start": "2027-06-07",
+   "end": "2029-09-07"
   },
   {
    "id": "878931-2026",
@@ -150,7 +162,9 @@
    "awardId": null,
    "regions": [
     "Södermanlands län"
-   ]
+   ],
+   "start": "2027-02-20",
+   "end": "2028-11-30"
   },
   {
    "id": "874571-2026",
@@ -175,7 +189,9 @@
    "awardId": null,
    "regions": [
     "Norrbottens län"
-   ]
+   ],
+   "start": "2027-02-27",
+   "end": "2027-10-05"
   },
   {
    "id": "870441-2026",
@@ -195,7 +211,9 @@
    "awardId": null,
    "regions": [
     "Värmlands län"
-   ]
+   ],
+   "start": "2027-03-03",
+   "end": "2028-11-30"
   },
   {
    "id": "864917-2026",
@@ -215,7 +233,9 @@
    "awardId": null,
    "regions": [
     "Gävleborgs län"
-   ]
+   ],
+   "start": "2027-03-03",
+   "end": "2028-11-30"
   },
   {
    "id": "866078-2026",
@@ -241,7 +261,9 @@
    "regions": [
     "Västernorrlands län",
     "Jämtlands län"
-   ]
+   ],
+   "start": "2027-02-27",
+   "end": "2028-10-31"
   },
   {
    "id": "867847-2026",
@@ -267,7 +289,9 @@
    "regions": [
     "Västernorrlands län",
     "Jämtlands län"
-   ]
+   ],
+   "start": "2027-02-21",
+   "end": "2028-10-31"
   },
   {
    "id": "860605-2026",
@@ -287,7 +311,9 @@
    "awardId": null,
    "regions": [
     "Örebro län"
-   ]
+   ],
+   "start": "2027-03-03",
+   "end": "2028-11-30"
   },
   {
    "id": "860651-2026",
@@ -307,7 +333,9 @@
    "awardId": null,
    "regions": [
     "Värmlands län"
-   ]
+   ],
+   "start": "2027-03-03",
+   "end": "2028-11-30"
   },
   {
    "id": "846146-2026",
@@ -327,7 +355,9 @@
    "awardId": null,
    "regions": [
     "Gävleborgs län"
-   ]
+   ],
+   "start": "2027-03-03",
+   "end": "2028-11-30"
   },
   {
    "id": "844125-2026",
@@ -347,7 +377,9 @@
    "awardId": null,
    "regions": [
     "Gävleborgs län"
-   ]
+   ],
+   "start": "2027-03-03",
+   "end": "2028-11-30"
   },
   {
    "id": "839441-2026",
@@ -367,7 +399,9 @@
    "awardId": null,
    "regions": [
     "Dalarnas län"
-   ]
+   ],
+   "start": "2027-03-03",
+   "end": "2028-11-30"
   },
   {
    "id": "837551-2026",
@@ -387,7 +421,9 @@
    "awardId": null,
    "regions": [
     "Värmlands län"
-   ]
+   ],
+   "start": "2027-03-03",
+   "end": "2028-11-30"
   },
   {
    "id": "832691-2026",
@@ -432,7 +468,9 @@
     "Jämtlands län",
     "Västerbottens län",
     "Norrbottens län"
-   ]
+   ],
+   "start": "2027-06-01",
+   "end": "2028-05-31"
   },
   {
    "id": "829056-2026",
@@ -452,7 +490,9 @@
    "awardId": null,
    "regions": [
     "Uppsala län"
-   ]
+   ],
+   "start": "2027-02-14",
+   "end": "2029-11-30"
   },
   {
    "id": "829065-2026",
@@ -472,7 +512,9 @@
    "awardId": null,
    "regions": [
     "Uppsala län"
-   ]
+   ],
+   "start": "2027-02-06",
+   "end": "2028-11-30"
   },
   {
    "id": "830659-2026",
@@ -492,7 +534,9 @@
    "awardId": null,
    "regions": [
     "Örebro län"
-   ]
+   ],
+   "start": "2027-03-03",
+   "end": "2028-11-30"
   },
   {
    "id": "831611-2026",
@@ -512,7 +556,9 @@
    "awardId": null,
    "regions": [
     "Dalarnas län"
-   ]
+   ],
+   "start": "2027-03-15",
+   "end": "2028-11-30"
   },
   {
    "id": "830663-2026",
@@ -532,7 +578,9 @@
    "awardId": null,
    "regions": [
     "Uppsala län"
-   ]
+   ],
+   "start": "2027-02-16",
+   "end": "2029-11-30"
   },
   {
    "id": "830882-2026",
@@ -552,7 +600,9 @@
    "awardId": null,
    "regions": [
     "Värmlands län"
-   ]
+   ],
+   "start": "2027-03-03",
+   "end": "2029-11-30"
   },
   {
    "id": "830437-2026",
@@ -572,7 +622,9 @@
    "awardId": null,
    "regions": [
     "Västmanlands län"
-   ]
+   ],
+   "start": "2027-02-13",
+   "end": "2028-11-30"
   },
   {
    "id": "769907-2026",
@@ -593,7 +645,9 @@
    "awardId": null,
    "regions": [
     "Västernorrlands län"
-   ]
+   ],
+   "start": "2027-01-01",
+   "end": "2028-12-31"
   },
   {
    "id": "740897-2026",
@@ -618,7 +672,9 @@
    "awardId": null,
    "regions": [
     "Västernorrlands län"
-   ]
+   ],
+   "start": "2026-12-23",
+   "end": "2028-10-31"
   },
   {
    "id": "740434-2026",
@@ -640,7 +696,9 @@
    "awardId": null,
    "regions": [
     "Hallands län"
-   ]
+   ],
+   "start": "2026-10-22",
+   "end": "2027-09-29"
   },
   {
    "id": "730246-2026",
@@ -661,7 +719,9 @@
    "awardId": null,
    "regions": [
     "Jämtlands län"
-   ]
+   ],
+   "start": "2027-01-01",
+   "end": "2028-12-31"
   },
   {
    "id": "712484-2026",
@@ -683,7 +743,9 @@
    "awardId": null,
    "regions": [
     "Västra Götalands län"
-   ]
+   ],
+   "start": "2026-12-14",
+   "end": "2027-10-29"
   },
   {
    "id": "700540-2026",
@@ -705,7 +767,9 @@
    "awardId": null,
    "regions": [
     "Västra Götalands län"
-   ]
+   ],
+   "start": "2026-12-06",
+   "end": "2027-10-29"
   },
   {
    "id": "676423-2026",
@@ -726,7 +790,9 @@
    "awardId": "865259-2026",
    "regions": [
     "Västerbottens län"
-   ]
+   ],
+   "start": "2027-01-01",
+   "end": "2028-12-31"
   },
   {
    "id": "630383-2026",
@@ -746,7 +812,9 @@
    "awardId": null,
    "regions": [
     "Västra Götalands län"
-   ]
+   ],
+   "start": "2027-02-01",
+   "end": "2028-12-29"
   }
  ]
 }
