@@ -17,19 +17,14 @@ const post = async (fields, kind = "AwardNotice", url = B) => {
 };
 const pe = tv[0]?.[1] ?? "";
 for (const [label, f] of [
-  ["GET sök", null],
-  ["POST TV", { SelectedProcuringEntity: pe, SearchOldNotices: "true", PageIndex: "1" }],
-  ["POST TV beläggning", { SelectedProcuringEntity: pe, SearchString: "beläggning", SearchOldNotices: "true", PageIndex: "1" }],
-  ["POST TV E2", { SelectedProcuringEntity: pe, SearchString: "E2", SearchOldNotices: "true" }],
-  ["POST TV sida 2", { SelectedProcuringEntity: pe, SearchString: "beläggning", SearchOldNotices: "true", PageIndex: "2" }],
+  ["A sök", { SelectedProcuringEntity: pe, SearchString: "beläggning" }],
+  ["B sök+gamla", { SelectedProcuringEntity: pe, SearchString: "beläggning", SearchOldNotices: "true", PageIndex: "1", SortAscending: "false", NameSort: "" }],
+  ["C E2", { SelectedProcuringEntity: pe, SearchString: "E2" }],
+  ["D tank", { SelectedProcuringEntity: pe, SearchString: "tank", SearchOldNotices: "true", PageIndex: "1", SortAscending: "false" }],
+  ["E TV sida 2 nyast", { SelectedProcuringEntity: pe, SearchOldNotices: "true", PageIndex: "2", SortAscending: "false" }],
 ]) {
-  let s, r, t;
-  if (!f) { const x = await fetch(B + "?SearchString=bel%C3%A4ggning&SearchOldNotices=true", { headers: UA }); t = await x.text(); s = x.status; r = rows(t, "AwardNotice"); }
-  else [s, r, t] = await post(f);
-  console.log(`\n== ${label}: status ${s}, ${r.length} rader`); r.slice(0, 40).forEach(x => console.log(" ", x.id, "|", x.txt.slice(0, 200)));
-  const pi = [...new Set(t.match(/PageIndex[^>]{0,80}/g) || [])].slice(0, 5); if (pi.length) console.log("  PAGEINFO:", pi.join(" ## "));
+  const [s, r] = await post(f);
+  console.log(`\n== ${label}: status ${s}, ${r.length} rader`); r.filter(x=>/belägg|asfalt|tank|E2/i.test(x.txt)).slice(0, 40).forEach(x => console.log(" ", x.id, "|", x.txt.slice(0, 190)));
 }
-// tenders: E2
-const T = "https://www.kommersannons.se/Notices/TenderNotices";
-const [s2, r2] = await post({ SelectedProcuringEntity: pe, SearchString: "beläggning" }, "TenderNotice", T);
-console.log(`\n== TENDERS TV beläggning: ${s2}, ${r2.length}`); r2.forEach(x => console.log(" ", x.id, "|", x.txt.slice(0, 200)));
+const d = await (await fetch("https://www.kommersannons.se/Notices/TenderNotice/23774", { headers: UA })).text();
+console.log("\n=== E2 TENDER:", strip(d).slice(0, 3500));
