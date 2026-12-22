@@ -1,0 +1,10 @@
+const E="https://api.ted.europa.eu/v3/notices/search";
+const q="buyer-name ~ Trafikverket AND notice-type IN (can-standard) AND classification-cpv IN (45233222 45233220) AND publication-date >= 20260101";
+const post=async(fields,limit=1)=>{const r=await fetch(E,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:q,fields,limit,page:1,scope:"ALL",paginationMode:"PAGE_NUMBER"})});return [r.status,await r.text()];};
+const [s,t]=await post(["publication-number","nonexistent-field-xyz"]);
+const list=(t.match(/supported values are: ([^)]*)/)?.[1]??"").split(",").map(x=>x.trim());
+console.log("ANTAL FÄLT", list.length);
+console.log("DATUM/PERIOD:", list.filter(f=>/date|duration|start|end|period|time|renewal|option|extension/i.test(f)).join(" "));
+const cand=list.filter(f=>/duration|start-date|end-date|contract-.*date|period/i.test(f));
+const [s2,t2]=await post(["publication-number","notice-title",...cand],5);
+console.log("STATUS",s2); console.log(t2.replace(/"links":\{.*?\}\}\},?/g,"").slice(0,7000));
