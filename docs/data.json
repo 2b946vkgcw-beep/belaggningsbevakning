@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-21T13:44:32.865Z",
- "count": 33,
+ "updated": "2026-12-22T05:56:17.409Z",
+ "count": 34,
  "items": [
+  {
+   "id": "890834-2026",
+   "title": "Underhållsbeläggning halvvarmt Dalarnas län (W10), 2027-2028",
+   "buyer": "Trafikverket Myndighet",
+   "city": "BORLÄNGE",
+   "published": "2026-12-22",
+   "cpv": [
+    "45233222"
+   ],
+   "type": "cn-standard",
+   "procedure": "35663a12-d711-4607-9397-95d8e6eef07a",
+   "estimated": 144000000,
+   "url": "https://ted.europa.eu/sv/notice/-/detail/890834-2026",
+   "regions": [
+    "Dalarnas län"
+   ],
+   "deadline": "2027-01-25",
+   "firstSeen": "2026-12-22T05:56:17.409Z",
+   "awardId": null
+  },
   {
    "id": "887666-2026",
    "title": "Underhållsbeläggning varmmassa Örebro län (T3) 2027-2028",
