@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T20:58:35.871Z",
- "count": 34,
+ "updated": "2026-12-22T21:35:03.858Z",
+ "count": 36,
  "items": [
   {
    "id": "890834-2026",
@@ -19,10 +19,11 @@
     "Dalarnas län"
    ],
    "deadline": "2027-01-25",
-   "firstSeen": "2026-12-22T05:56:17.409Z",
+   "firstSeen": "2026-12-17T18:16:25.338Z",
    "awardId": null,
    "start": "2027-03-15",
-   "end": "2028-11-30"
+   "end": "2028-11-30",
+   "kommersRef": "KOM-421034"
   },
   {
    "id": "887666-2026",
@@ -41,10 +42,11 @@
     "Örebro län"
    ],
    "deadline": "2027-02-08",
-   "firstSeen": "2026-12-21T06:05:13.568Z",
+   "firstSeen": "2026-12-17T18:16:25.338Z",
    "awardId": null,
    "start": "2027-03-03",
-   "end": "2028-11-30"
+   "end": "2028-11-30",
+   "kommersRef": "KOM-421144"
   },
   {
    "id": "885105-2026",
@@ -63,10 +65,11 @@
     "Örebro län"
    ],
    "deadline": "2027-01-25",
-   "firstSeen": "2026-12-21T06:05:13.568Z",
+   "firstSeen": "2026-12-17T18:16:25.338Z",
    "awardId": null,
    "start": "2027-03-03",
-   "end": "2028-11-30"
+   "end": "2028-11-30",
+   "kommersRef": "KOM-421143"
   },
   {
    "id": "886897-2026",
@@ -90,7 +93,8 @@
    "firstSeen": "2026-12-21T06:05:13.568Z",
    "awardId": null,
    "start": "2027-02-27",
-   "end": "2027-10-29"
+   "end": "2027-10-29",
+   "kommersRef": "KOM-421489"
   },
   {
    "id": "886968-2026",
@@ -114,7 +118,32 @@
    "firstSeen": "2026-12-21T06:05:13.568Z",
    "awardId": null,
    "start": "2027-02-27",
-   "end": "2028-01-14"
+   "end": "2028-01-14",
+   "kommersRef": "KOM-422180"
+  },
+  {
+   "id": "KOM-421181",
+   "title": "För utförande av underhållsbeläggning varmmassa, DSS 2701, Södra regionen",
+   "buyer": "Trafikverket",
+   "city": null,
+   "published": "2026-12-18",
+   "cpv": [
+    "45233222"
+   ],
+   "procedure": null,
+   "estimated": null,
+   "regions": [
+    "Skåne län"
+   ],
+   "start": "2027-02-20",
+   "end": "2028-12-31",
+   "source": "kommers",
+   "kommersRef": "KOM-421181",
+   "type": "kommers-tender",
+   "url": "https://www.kommersannons.se/Notices/TenderNotice/23992",
+   "deadline": "2027-02-08",
+   "firstSeen": "2026-12-22T21:35:03.858Z",
+   "awardId": null
   },
   {
    "id": "876581-2026",
@@ -142,7 +171,8 @@
     "Norrbottens län"
    ],
    "start": "2027-06-07",
-   "end": "2029-09-07"
+   "end": "2029-09-07",
+   "kommersRef": "KOM-419991"
   },
   {
    "id": "878931-2026",
@@ -164,7 +194,8 @@
     "Södermanlands län"
    ],
    "start": "2027-02-20",
-   "end": "2028-11-30"
+   "end": "2028-11-30",
+   "kommersRef": "KOM-421157"
   },
   {
    "id": "874571-2026",
@@ -191,7 +222,8 @@
     "Norrbottens län"
    ],
    "start": "2027-02-27",
-   "end": "2027-10-05"
+   "end": "2027-10-05",
+   "kommersRef": "KOM-421273"
   },
   {
    "id": "870441-2026",
@@ -213,7 +245,8 @@
     "Värmlands län"
    ],
    "start": "2027-03-03",
-   "end": "2028-11-30"
+   "end": "2028-11-30",
+   "kommersRef": "KOM-421140"
   },
   {
    "id": "864917-2026",
@@ -235,7 +268,8 @@
     "Gävleborgs län"
    ],
    "start": "2027-03-03",
-   "end": "2028-11-30"
+   "end": "2028-11-30",
+   "kommersRef": "KOM-421037"
   },
   {
    "id": "866078-2026",
@@ -263,7 +297,8 @@
     "Jämtlands län"
    ],
    "start": "2027-02-27",
-   "end": "2028-10-31"
+   "end": "2028-10-31",
+   "kommersRef": "KOM-419941"
   },
   {
    "id": "867847-2026",
@@ -291,51 +326,61 @@
     "Jämtlands län"
    ],
    "start": "2027-02-21",
-   "end": "2028-10-31"
+   "end": "2028-10-31",
+   "kommersRef": "KOM-419939"
   },
   {
-   "id": "860605-2026",
-   "title": "Underhållsbeläggning varmmassa Örebro län (T3) 2027-2028",
-   "buyer": "Trafikverket Myndighet",
-   "city": "BORLÄNGE",
-   "published": "2026-12-10",
-   "deadline": "2027-02-08",
+   "id": "KOM-419990",
+   "title": "Beläggning Varm Väg 45 & 899 BD-län",
+   "buyer": "Trafikverket",
+   "city": null,
+   "published": "2026-12-14",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "kommers-tender",
+   "procedure": "6132018a-9ac9-4b13-b35d-41443dc90146",
+   "estimated": 46000000,
+   "url": "https://www.kommersannons.se/Notices/TenderNotice/23798",
+   "regions": [
+    "Norrbottens län"
+   ],
+   "start": "2027-02-13",
+   "end": "2027-10-29",
+   "deadline": "2027-01-18",
+   "source": "kommers",
+   "kommersRef": "KOM-419990",
+   "firstSeen": "2026-12-22T21:35:03.858Z",
+   "awardId": null
+  },
+  {
+   "id": "KOM-421218",
+   "title": "För utförande av underhållsbeläggning tank, E2, 2027-2029, Sydöstra regionen",
+   "buyer": "Trafikverket",
+   "city": null,
+   "published": "2026-12-08",
    "cpv": [
     "45233222"
    ],
-   "type": "cn-standard",
-   "url": "https://ted.europa.eu/sv/notice/-/detail/860605-2026",
-   "firstSeen": "2026-12-17T18:16:25.338Z",
-   "procedure": "60049b2f-a0cc-41fd-a193-4433d5361a9a",
-   "estimated": 100000000,
-   "awardId": null,
+   "type": "kommers-tender",
+   "procedure": "e5b53989-66d3-490a-a817-b0e30c63aa89",
+   "estimated": 97000000,
+   "url": "https://www.kommersannons.se/Notices/TenderNotice/23774",
    "regions": [
-    "Örebro län"
+    "Östergötlands län"
    ],
-   "start": "2027-03-03",
-   "end": "2028-11-30"
-  },
-  {
-   "id": "860651-2026",
-   "title": "Underhållsbeläggning varmmassa Värmlands län (S49, S50) 2027-2028",
-   "buyer": "Trafikverket Myndighet",
-   "city": "BORLÄNGE",
-   "published": "2026-12-10",
-   "deadline": "2027-02-08",
-   "cpv": [
-    "45233222"
-   ],
-   "type": "cn-standard",
-   "url": "https://ted.europa.eu/sv/notice/-/detail/860651-2026",
-   "firstSeen": "2026-12-17T18:16:25.338Z",
-   "procedure": "68c5498e-4b03-462e-83a0-05e77fb66983",
-   "estimated": 90000000,
-   "awardId": null,
-   "regions": [
-    "Värmlands län"
-   ],
-   "start": "2027-03-03",
-   "end": "2028-11-30"
+   "start": "2027-01-30",
+   "end": "2029-12-31",
+   "deadline": "2027-01-18",
+   "source": "kommers",
+   "kommersRef": "KOM-421218",
+   "firstSeen": "2026-12-22T21:35:03.858Z",
+   "awardId": null
   },
   {
    "id": "846146-2026",
@@ -357,7 +402,8 @@
     "Gävleborgs län"
    ],
    "start": "2027-03-03",
-   "end": "2028-11-30"
+   "end": "2028-11-30",
+   "kommersRef": "KOM-422117"
   },
   {
    "id": "844125-2026",
@@ -379,7 +425,8 @@
     "Gävleborgs län"
    ],
    "start": "2027-03-03",
-   "end": "2028-11-30"
+   "end": "2028-11-30",
+   "kommersRef": "KOM-421038"
   },
   {
    "id": "839441-2026",
@@ -401,7 +448,8 @@
     "Dalarnas län"
    ],
    "start": "2027-03-03",
-   "end": "2028-11-30"
+   "end": "2028-11-30",
+   "kommersRef": "KOM-421858"
   },
   {
    "id": "837551-2026",
@@ -423,7 +471,37 @@
     "Värmlands län"
    ],
    "start": "2027-03-03",
-   "end": "2028-11-30"
+   "end": "2028-11-30",
+   "kommersRef": "KOM-421139"
+  },
+  {
+   "id": "KOM-419945",
+   "title": "Beläggning Varm, Beläggningsgrupp AC1 & AC2, AC-län",
+   "buyer": "Trafikverket",
+   "city": null,
+   "published": "2026-12-02",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "kommers-tender",
+   "procedure": "52d8bd50-0a7b-4945-bea6-588b88c84c79",
+   "estimated": 52000000,
+   "url": "https://www.kommersannons.se/Notices/TenderNotice/23804",
+   "regions": [
+    "Västerbottens län"
+   ],
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "deadline": "2027-01-18",
+   "source": "kommers",
+   "kommersRef": "KOM-419945",
+   "firstSeen": "2026-12-22T21:35:03.858Z",
+   "awardId": null
   },
   {
    "id": "832691-2026",
@@ -470,7 +548,8 @@
     "Norrbottens län"
    ],
    "start": "2027-06-01",
-   "end": "2028-05-31"
+   "end": "2028-05-31",
+   "kommersRef": "KOM-421615"
   },
   {
    "id": "829056-2026",
@@ -492,7 +571,8 @@
     "Uppsala län"
    ],
    "start": "2027-02-14",
-   "end": "2029-11-30"
+   "end": "2029-11-30",
+   "kommersRef": "KOM-421152"
   },
   {
    "id": "829065-2026",
@@ -514,51 +594,8 @@
     "Uppsala län"
    ],
    "start": "2027-02-06",
-   "end": "2028-11-30"
-  },
-  {
-   "id": "830659-2026",
-   "title": "Underhållsbeläggning varmmassa Örebro län (T2) 2027-2028",
-   "buyer": "Trafikverket Myndighet",
-   "city": "BORLÄNGE",
-   "published": "2026-11-30",
-   "deadline": "2027-01-25",
-   "cpv": [
-    "45233222"
-   ],
-   "type": "cn-standard",
-   "url": "https://ted.europa.eu/sv/notice/-/detail/830659-2026",
-   "firstSeen": "2026-12-17T18:16:25.338Z",
-   "procedure": "43cdce3e-dbd0-4f38-a931-7939e0839738",
-   "estimated": 90000000,
-   "awardId": null,
-   "regions": [
-    "Örebro län"
-   ],
-   "start": "2027-03-03",
-   "end": "2028-11-30"
-  },
-  {
-   "id": "831611-2026",
-   "title": "Underhållsbeläggning halvvarmt Dalarnas län (W10), 2027-2028",
-   "buyer": "Trafikverket Myndighet",
-   "city": "BORLÄNGE",
-   "published": "2026-11-30",
-   "deadline": "2027-01-25",
-   "cpv": [
-    "45233222"
-   ],
-   "type": "cn-standard",
-   "url": "https://ted.europa.eu/sv/notice/-/detail/831611-2026",
-   "firstSeen": "2026-12-17T18:16:25.338Z",
-   "procedure": "35663a12-d711-4607-9397-95d8e6eef07a",
-   "estimated": 144000000,
-   "awardId": null,
-   "regions": [
-    "Dalarnas län"
-   ],
-   "start": "2027-03-15",
-   "end": "2028-11-30"
+   "end": "2028-11-30",
+   "kommersRef": "KOM-421154"
   },
   {
    "id": "830663-2026",
@@ -580,7 +617,8 @@
     "Uppsala län"
    ],
    "start": "2027-02-16",
-   "end": "2029-11-30"
+   "end": "2029-11-30",
+   "kommersRef": "KOM-421153"
   },
   {
    "id": "830882-2026",
@@ -602,7 +640,8 @@
     "Värmlands län"
    ],
    "start": "2027-03-03",
-   "end": "2029-11-30"
+   "end": "2029-11-30",
+   "kommersRef": "KOM-421141"
   },
   {
    "id": "830437-2026",
@@ -624,7 +663,62 @@
     "Västmanlands län"
    ],
    "start": "2027-02-13",
-   "end": "2028-11-30"
+   "end": "2028-11-30",
+   "kommersRef": "KOM-421156"
+  },
+  {
+   "id": "KOM-421213",
+   "title": "För utförande av underhållsbeläggning tank, F 2702, Sydöstra regionen",
+   "buyer": "Trafikverket",
+   "city": null,
+   "published": "2026-11-26",
+   "cpv": [
+    "45233222"
+   ],
+   "procedure": null,
+   "estimated": null,
+   "regions": [
+    "Jönköpings län"
+   ],
+   "start": "2027-01-30",
+   "end": "2028-12-31",
+   "source": "kommers",
+   "kommersRef": "KOM-421213",
+   "type": "kommers-tender",
+   "url": "https://www.kommersannons.se/Notices/TenderNotice/23776",
+   "deadline": "2027-01-18",
+   "firstSeen": "2026-12-22T21:35:03.858Z",
+   "awardId": null
+  },
+  {
+   "id": "KOM-421274",
+   "title": "Beläggning Värme E10, 830 BD-län",
+   "buyer": "Trafikverket",
+   "city": null,
+   "published": "2026-11-16",
+   "cpv": [
+    "45233140",
+    "45233221",
+    "45233222",
+    "45233223",
+    "45233228",
+    "45233251"
+   ],
+   "type": "kommers-tender",
+   "procedure": "cfb55fcd-4578-4b7d-9419-d9ee245f1be8",
+   "estimated": 45000000,
+   "url": "https://www.kommersannons.se/Notices/TenderNotice/23685",
+   "regions": [
+    "Västerbottens län",
+    "Norrbottens län"
+   ],
+   "start": "2027-06-07",
+   "end": "2027-09-03",
+   "deadline": "2027-01-18",
+   "source": "kommers",
+   "kommersRef": "KOM-421274",
+   "firstSeen": "2026-12-22T21:35:03.858Z",
+   "awardId": null
   },
   {
    "id": "769907-2026",
