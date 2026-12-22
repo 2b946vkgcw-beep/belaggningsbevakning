@@ -7,130 +7,283 @@
 <title>Beläggningsbevakning</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Beläggning">
-<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#111827">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-512.png">
 <link rel="manifest" href="manifest.webmanifest">
 <style>
   :root {
-    --bg: #f2f2f7; --card: #fff; --text: #111; --muted: #6b6b70; --line: #e3e3e8;
-    --accent: #1f6feb; --red: #d70015; --orange: #c75300; --green: #1a7f37; --star: #e0a800;
+    --bg: #f3f4f6; --card: #ffffff; --text: #0f172a; --muted: #64748b; --faint: #94a3b8; --line: #e5e7eb;
+    --head: #111827; --head-2: #1f2937; --head-text: #f8fafc; --head-muted: #9ca3af;
+    --accent: #f5b301; --accent-ink: #1c1400; --link: #2563eb;
+    --red: #dc2626; --orange: #ea580c; --green: #15803d; --gray: #6b7280;
+    --red-bg: #fef2f2; --orange-bg: #fff7ed; --green-bg: #f0fdf4; --gray-bg: #f3f4f6; --amber-bg: #fffbeb;
+    --shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 1px 1px rgba(15, 23, 42, .04);
+    --radius: 16px; --hero: #111827; --track: rgba(255,255,255,.1);
     color-scheme: light dark;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #000; --card: #1c1c1e; --text: #f2f2f7; --muted: #98989f; --line: #2c2c2e;
-            --accent: #4c9aff; --red: #ff6961; --orange: #ffb340; --green: #4cd964; --star: #ffd60a; }
+    :root {
+      --bg: #0b0f17; --card: #151b26; --text: #e5e7eb; --muted: #9ca3af; --faint: #6b7280; --line: #242c3b;
+      --head: #0b0f17; --head-2: #1a2130; --link: #60a5fa;
+      --red: #f87171; --orange: #fb923c; --green: #4ade80; --gray: #9ca3af;
+      --red-bg: #3a1618; --orange-bg: #3a2210; --green-bg: #10291a; --gray-bg: #1f2633; --amber-bg: #2f2608;
+      --shadow: none; --hero: #1a2230;
+    }
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  [hidden] { display: none !important; }
   html, body { margin: 0; background: var(--bg); color: var(--text);
-    font: 16px/1.35 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; }
-  header { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent);
-    backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
-    padding: calc(env(safe-area-inset-top) + 10px) 16px 8px; }
-  h1 { font-size: 30px; margin: 4px 0 8px; letter-spacing: -0.02em; }
-  .search { width: 100%; border: 0; border-radius: 10px; padding: 9px 12px; font-size: 16px;
-    background: var(--line); color: var(--text); }
-  .chips { display: flex; gap: 8px; margin-top: 8px; overflow-x: auto; }
-  .chip { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px;
-    padding: 5px 12px; font-size: 14px; white-space: nowrap; }
-  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
-  main { padding: 4px 16px calc(env(safe-area-inset-bottom) + 90px); }
-  .meta { color: var(--muted); font-size: 13px; margin: 6px 2px 10px; }
-  .card { background: var(--card); border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; cursor: pointer; }
-  .row { display: flex; align-items: center; gap: 8px; }
-  .buyer { font-weight: 600; font-size: 15px; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .title { margin: 3px 0 6px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .sub { color: var(--muted); font-size: 13px; display: flex; gap: 10px; align-items: center; }
-  .sub .grow { flex: 1; }
-  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; }
-  .badge { font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
-  .b-red { color: var(--red); background: color-mix(in srgb, var(--red) 14%, transparent); }
-  .b-orange { color: var(--orange); background: color-mix(in srgb, var(--orange) 14%, transparent); }
-  .b-green { color: var(--green); background: color-mix(in srgb, var(--green) 14%, transparent); }
-  .b-gray { color: var(--muted); background: var(--line); }
-  .starbtn { border: 0; background: none; font-size: 22px; line-height: 1; padding: 0 2px; color: var(--muted); }
-  .starbtn.on { color: var(--star); }
-  .empty { text-align: center; color: var(--muted); padding: 60px 20px; }
-  nav { position: fixed; bottom: 0; left: 0; right: 0; display: flex; z-index: 6;
-    background: color-mix(in srgb, var(--card) 92%, transparent); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
-    border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
-  nav button { flex: 1; border: 0; background: none; color: var(--muted); padding: 8px 0 6px; font-size: 11px; }
-  nav button .ic { display: block; font-size: 22px; }
-  nav button[aria-current="page"] { color: var(--accent); }
-  /* detaljvy */
-  dialog { border: 0; padding: 0; width: 100%; max-width: 640px; max-height: 92vh; border-radius: 16px 16px 0 0;
-    margin: auto auto 0; background: var(--bg); color: var(--text); }
-  dialog::backdrop { background: rgba(0,0,0,.4); }
-  .sheet { padding: 16px 16px calc(env(safe-area-inset-bottom) + 20px); }
-  .sheet h2 { font-size: 19px; margin: 6px 0 12px; }
-  .group { background: var(--card); border-radius: 12px; margin-bottom: 14px; }
-  .group > div { padding: 11px 14px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 12px; }
-  .group > div:last-child { border-bottom: 0; }
-  .group .k { color: var(--muted); flex: none; }
-  .group .v { text-align: right; }
-  .btn { display: block; width: 100%; text-align: center; border: 0; border-radius: 12px; padding: 13px; font-size: 16px;
-    font-weight: 600; margin-bottom: 8px; text-decoration: none; background: var(--accent); color: #fff; }
-  .btn.sec { background: var(--card); color: var(--accent); }
-  textarea { width: 100%; min-height: 90px; border: 0; border-radius: 12px; padding: 12px; font: inherit;
-    background: var(--card); color: var(--text); }
-  .grab { width: 36px; height: 5px; border-radius: 3px; background: var(--line); margin: 0 auto 6px; }
-  .info p { margin: 0 0 12px; }
-  .info .group > div { display: block; }
-  code { font-size: 13px; }
-  .winner { font-weight: 600; color: var(--green); }
-  .money { font-weight: 700; font-variant-numeric: tabular-nums; }
-  .bids > div { font-variant-numeric: tabular-nums; }
-  .bids .win { color: var(--green); font-weight: 700; }
-  .bar { height: 6px; border-radius: 3px; background: var(--line); margin-top: 5px; overflow: hidden; }
-  .bar > i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
-  .bids .win .bar > i { background: var(--green); }
-  .stats { background: var(--card); border-radius: 14px; padding: 12px 14px; margin-bottom: 12px; }
-  .stats h3 { margin: 0 0 8px; font-size: 15px; }
-  .stats .line { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; padding: 3px 0; }
-  .stats .line span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .stats .line span:last-child { white-space: nowrap; flex: none; }
-  .awardlink { color: var(--green); font-weight: 600; text-decoration: none; }
-  .bids .lbl { display: flex; justify-content: space-between; gap: 10px; }
-  .sep { flex: none; width: 1px; background: var(--line); margin: 4px 2px; }
-  .stats .tap { cursor: pointer; }
-  .stats .tap span:first-child { color: var(--accent); }
-  select.chip { -webkit-appearance: none; appearance: none; font: inherit; font-size: 16px; padding-right: 26px; max-width: 220px;
-    background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
-    background-position: calc(100% - 14px) 52%, calc(100% - 9px) 52%; background-size: 5px 5px; background-repeat: no-repeat; flex: none; }
-  select.chip.on { background-color: var(--accent); border-color: var(--accent); color: #fff; }
+    font: 16px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+  a { color: inherit; text-decoration: none; }
+  svg.i { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+  /* ---------- Sidhuvud ---------- */
+  header { position: sticky; top: 0; z-index: 10; background: var(--head); color: var(--head-text);
+    padding: calc(env(safe-area-inset-top) + 10px) 16px 12px; }
+  .top { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+  .over { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+  header .over, header .updated, header h1 { transition: font-size .15s, opacity .15s; }
+  header.compact .over, header.compact .updated { display: none; }
+  header.compact h1 { font-size: 20px; }
+  header.compact .searchbox { margin-top: 8px; }
+  h1 { font-size: 28px; line-height: 1.1; margin: 2px 0 0; letter-spacing: -.02em; font-weight: 750; }
+  .updated { font-size: 12px; color: var(--head-muted); text-align: right; white-space: nowrap; padding-bottom: 3px; }
+  .searchbox { margin-top: 12px; display: flex; align-items: center; gap: 8px; background: var(--head-2);
+    border-radius: 12px; padding: 0 12px; color: var(--head-muted); }
+  .searchbox input { flex: 1; min-width: 0; border: 0; background: none; color: var(--head-text); font-size: 16px; padding: 10px 0; outline: none; }
+  .searchbox input::placeholder { color: var(--head-muted); }
+  .filterbar { display: flex; gap: 8px; margin-top: 10px; overflow-x: auto; scrollbar-width: none; }
+  .filterbar::-webkit-scrollbar { display: none; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; flex: none; height: 34px; padding: 0 12px; border-radius: 999px;
+    background: var(--head-2); color: var(--head-text); font-size: 14px; font-weight: 550; white-space: nowrap; }
+  .pill.primary { background: var(--accent); color: var(--accent-ink); }
+  .pill .count { background: var(--accent-ink); color: var(--accent); border-radius: 999px; font-size: 11px; font-weight: 700; padding: 1px 6px; }
+  .pill .x { opacity: .7; font-size: 16px; line-height: 1; }
+  .pill svg.i { width: 16px; height: 16px; }
+
+  /* ---------- Innehåll ---------- */
+  main { padding: 14px 16px calc(env(safe-area-inset-bottom) + 96px); max-width: 760px; margin: 0 auto; }
+  .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px; }
+  .kpi { background: var(--card); border-radius: 14px; padding: 12px; box-shadow: var(--shadow); text-align: left; }
+  .kpi b { display: block; font-size: 26px; line-height: 1.1; font-weight: 750; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .kpi span { font-size: 12.5px; color: var(--muted); }
+  .kpi.warn b { color: var(--orange); }
+  .kpi.on { outline: 2px solid var(--accent); }
+  .section { display: flex; align-items: baseline; justify-content: space-between; margin: 20px 2px 8px; }
+  .section h2 { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+  .section span { font-size: 13px; color: var(--faint); }
+  .section:first-child { margin-top: 2px; }
+
+  .card { position: relative; display: flex; gap: 14px; background: var(--card); border-radius: var(--radius);
+    padding: 14px; margin-bottom: 10px; box-shadow: var(--shadow); cursor: pointer; }
+  .card:active { transform: scale(.99); }
+  .date { flex: none; align-self: flex-start; width: 54px; border-radius: 12px; text-align: center; padding: 7px 0 6px; background: var(--gray-bg); color: var(--gray); }
+  .date b { display: block; font-size: 22px; line-height: 1; font-weight: 750; font-variant-numeric: tabular-nums; }
+  .date small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; margin-top: 3px; letter-spacing: .04em; }
+  .date.red { background: var(--red-bg); color: var(--red); }
+  .date.orange { background: var(--orange-bg); color: var(--orange); }
+  .date.green { background: var(--green-bg); color: var(--green); }
+  .body { flex: 1; min-width: 0; }
+  .ctitle { font-weight: 650; font-size: 16px; line-height: 1.3; padding-right: 26px;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .meta { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 6px; font-size: 13.5px; color: var(--muted); }
+  .meta span { display: inline-flex; align-items: center; gap: 4px; }
+  .meta svg.i { width: 14px; height: 14px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+  .tag { font-size: 12px; font-weight: 650; padding: 3px 8px; border-radius: 6px; background: var(--gray-bg); color: var(--gray); white-space: nowrap; }
+  .tag.red { background: var(--red-bg); color: var(--red); }
+  .tag.orange { background: var(--orange-bg); color: var(--orange); }
+  .tag.green { background: var(--green-bg); color: var(--green); }
+  .tag.new { background: var(--link); color: #fff; }
+  .tag.amber { background: var(--amber-bg); color: #a16207; }
+  @media (prefers-color-scheme: dark) { .tag.amber, .trophy { color: var(--accent); } }
+  .star { position: absolute; top: 10px; right: 8px; padding: 4px; color: var(--faint); }
+  .star.on { color: var(--accent); }
+  .star.on svg.i { fill: var(--accent); }
+
+  /* Tilldelningskort */
+  .acard { display: block; }
+  .arow { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px;
+    padding-top: 10px; border-top: 1px solid var(--line); }
+  .winner { display: flex; align-items: center; gap: 8px; min-width: 0; font-weight: 650; }
+  .winner span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .trophy { flex: none; width: 26px; height: 26px; border-radius: 8px; background: var(--amber-bg); color: #b45309; display: grid; place-items: center; }
+  .trophy svg.i { width: 15px; height: 15px; }
+  .value { font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 16px; }
+
+  /* Sammanfattning + topplista */
+  .hero { background: var(--hero); color: var(--head-text); border-radius: 20px; padding: 16px; margin-bottom: 14px; }
+  .hero .row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .hero b { display: block; font-size: 22px; font-weight: 750; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .hero span { font-size: 12px; color: var(--head-muted); }
+  .hero h3 { margin: 16px 0 8px; font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--accent); }
+  .lb { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: center; width: 100%; text-align: left; padding: 6px 0; }
+  .lb .n { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14.5px; font-weight: 550; }
+  .lb .s { font-size: 13px; color: var(--head-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .lb .s b { display: inline; font-size: 14px; color: var(--head-text); }
+  .lb .bar { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: var(--track); overflow: hidden; }
+  .lb .bar i { display: block; height: 100%; border-radius: 3px; background: var(--accent); }
+  .lb.sel .n { color: var(--accent); }
+  .years { display: flex; gap: 6px; overflow-x: auto; margin: 0 0 14px; scrollbar-width: none; }
+  .years::-webkit-scrollbar { display: none; }
+  .seg { flex: none; padding: 7px 14px; border-radius: 999px; background: var(--card); box-shadow: var(--shadow); font-size: 14px; font-weight: 600; color: var(--muted); }
+  .seg.on { background: var(--text); color: var(--card); }
+
+  .empty { text-align: center; color: var(--muted); padding: 56px 24px; }
+  .empty svg.i { width: 40px; height: 40px; color: var(--faint); margin-bottom: 8px; }
+
+  /* ---------- Flikrad ---------- */
+  nav { position: fixed; bottom: 0; left: 0; right: 0; z-index: 10; display: flex;
+    background: color-mix(in srgb, var(--card) 90%, transparent); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border-top: 1px solid var(--line); padding: 6px 0 calc(env(safe-area-inset-bottom) + 4px); }
+  nav button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; color: var(--faint); font-size: 10.5px; font-weight: 600; padding: 4px 0; }
+  nav svg.i { width: 24px; height: 24px; }
+  nav button[aria-current="page"] { color: var(--text); }
+  nav button[aria-current="page"] svg.i { stroke: var(--text); }
+  nav button[aria-current="page"] .ink { stroke: var(--accent); }
+
+  /* ---------- Bladark (detalj + filter) ---------- */
+  dialog { border: 0; padding: 0; width: 100%; max-width: 640px; max-height: 94vh; margin: auto auto 0;
+    border-radius: 22px 22px 0 0; background: var(--bg); color: var(--text); overflow: auto; }
+  dialog::backdrop { background: rgba(2, 6, 23, .5); }
+  dialog[open] { animation: up .22s ease-out; }
+  @keyframes up { from { transform: translateY(40px); opacity: .4; } to { transform: none; opacity: 1; } }
+  .sheet { padding: 8px 16px calc(env(safe-area-inset-bottom) + 24px); }
+  .sheethead { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between;
+    margin: 0 -16px 6px; padding: 10px 16px; background: var(--bg); }
+  .sheethead .grab { position: absolute; top: 5px; left: 50%; width: 36px; height: 5px; margin-left: -18px; border-radius: 3px; background: var(--line); }
+  .sheethead .lbl { font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+  .close { width: 32px; height: 32px; border-radius: 50%; background: var(--card); display: grid; place-items: center; color: var(--muted); box-shadow: var(--shadow); }
+  .close svg.i { width: 16px; height: 16px; }
+  .close:focus:not(:focus-visible), .act:focus:not(:focus-visible) { outline: none; }
+  .sheet h2 { font-size: 22px; line-height: 1.25; margin: 2px 0 14px; letter-spacing: -.01em; }
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+  .tile { display: block; background: var(--card); border-radius: 14px; padding: 12px; box-shadow: var(--shadow); }
+  .tile span { font-size: 12px; color: var(--muted); }
+  .tile b { display: block; font-size: 18px; font-weight: 700; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .tile b.big { font-size: 22px; }
+  .tile.wide { grid-column: 1 / -1; }
+  .tile.win { background: var(--hero); color: var(--head-text); }
+  .tile.win span { color: var(--accent); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+  .actions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 16px; }
+  .act { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 4px 10px; border-radius: 14px;
+    background: var(--card); box-shadow: var(--shadow); font-size: 12px; font-weight: 600; color: var(--text); text-align: center; }
+  .act svg.i { width: 22px; height: 22px; color: var(--link); }
+  .act.on svg.i { color: var(--accent); fill: var(--accent); }
+  .act.primary { background: var(--accent); color: var(--accent-ink); }
+  .act.primary svg.i { color: var(--accent-ink); }
+  .btn { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 14px; border-radius: 14px;
+    background: var(--card); box-shadow: var(--shadow); font-weight: 650; color: var(--link); margin-bottom: 8px; }
+  .btn.primary { background: var(--accent); color: var(--accent-ink); }
+  .list { background: var(--card); border-radius: 14px; box-shadow: var(--shadow); margin-bottom: 14px; overflow: hidden; }
+  .list > div, .list > button, .list > label { display: flex; justify-content: space-between; align-items: center; gap: 14px; width: 100%;
+    padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+  .list > :last-child { border-bottom: 0; }
+  .list .k { color: var(--muted); flex: none; font-size: 15px; }
+  .list .v { text-align: right; font-size: 15px; }
+  .list .v small { color: var(--muted); }
+  .h3 { margin: 18px 2px 8px; font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+  .note { font-size: 13px; color: var(--muted); margin: -6px 2px 14px; line-height: 1.45; }
+  .warn { background: var(--amber-bg); border-radius: 12px; padding: 10px 12px; font-size: 13.5px; margin-bottom: 12px; }
+  textarea { width: 100%; min-height: 96px; border: 0; border-radius: 14px; padding: 12px 14px; font: inherit; font-size: 16px;
+    background: var(--card); color: var(--text); box-shadow: var(--shadow); resize: vertical; }
+  .bidrow { display: block !important; }
+  .bidrow .top2 { display: flex; justify-content: space-between; font-variant-numeric: tabular-nums; font-size: 15px; }
+  .bidrow .bar { height: 6px; border-radius: 3px; background: var(--gray-bg); margin-top: 6px; overflow: hidden; }
+  .bidrow .bar i { display: block; height: 100%; border-radius: 3px; background: var(--faint); }
+  .bidrow.w .top2 { color: var(--green); font-weight: 700; }
+  .bidrow.w .bar i { background: var(--green); }
+  .linkrow { color: var(--link) !important; font-weight: 600; }
+
+  /* Filter */
+  .opt { cursor: pointer; }
+  .opt .lab { flex: 1; font-size: 16px; }
+  .opt .cnt { color: var(--faint); font-size: 14px; font-variant-numeric: tabular-nums; }
+  .radio { width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--line); flex: none; display: grid; place-items: center; }
+  .opt.sel .radio { border-color: var(--accent); background: var(--accent); }
+  .opt.sel .radio::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent-ink); }
+  .switch { position: relative; width: 50px; height: 30px; border-radius: 999px; background: var(--line); flex: none; transition: background .15s; }
+  .switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 26px; height: 26px; border-radius: 50%; background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .15s; }
+  .switch[aria-checked="true"] { background: var(--green); }
+  .switch[aria-checked="true"]::after { transform: translateX(20px); }
+  details.lanlist summary { list-style: none; display: flex; justify-content: space-between; padding: 12px 14px; cursor: pointer; color: var(--link); font-weight: 600; }
+  details.lanlist summary::-webkit-details-marker { display: none; }
+  details.lanlist[open] summary { border-bottom: 1px solid var(--line); }
+  .sticky-foot { position: sticky; bottom: 0; display: flex; gap: 8px; padding: 12px 0 4px; background: var(--bg); }
+  .sticky-foot .btn { margin: 0; }
+
+  .info p { margin: 0 0 10px; font-size: 15px; line-height: 1.5; }
+  .info .list > div { display: block; }
+  code { font-size: 13px; background: var(--gray-bg); padding: 1px 5px; border-radius: 5px; }
 </style>
 </head>
 <body>
-<header>
-  <h1 id="heading">Upphandlingar</h1>
-  <input id="q" class="search" type="search" placeholder="Sök beställare, ort, titel" autocomplete="off">
-  <div class="chips" id="chips"></div>
+<header id="hdr">
+  <div class="top">
+    <div>
+      <div class="over" id="over">Trafikverket</div>
+      <h1 id="heading">Upphandlingar</h1>
+    </div>
+    <div class="updated" id="updated"></div>
+  </div>
+  <label class="searchbox" id="searchbox">
+    <svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Sök" autocomplete="off">
+  </label>
+  <div class="filterbar" id="filterbar"></div>
 </header>
 <main id="main"><p class="empty">Laddar…</p></main>
 
-<nav>
-  <button data-tab="all" aria-current="page"><span class="ic">🛣️</span>Upphandlingar</button>
-  <button data-tab="starred"><span class="ic">⭐</span>Bevakade</button>
-  <button data-tab="awards"><span class="ic">🏆</span>Tilldelningar</button>
-  <button data-tab="info"><span class="ic">ℹ️</span>Om</button>
+<nav id="tabs">
+  <button data-tab="all" aria-current="page">
+    <svg class="i" viewBox="0 0 24 24"><path d="M7 3 3 21M17 3l4 18"/><path class="ink" d="M12 4v3M12 10.5v3M12 17v3"/></svg>Upphandlingar</button>
+  <button data-tab="starred">
+    <svg class="i" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>Bevakade</button>
+  <button data-tab="awards">
+    <svg class="i" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5v1.5A3.5 3.5 0 0 0 8.5 11M16 6h3v1.5a3.5 3.5 0 0 1-3.5 3.5M12 13v4M8.5 20h7M9.5 17h5"/></svg>Tilldelningar</button>
+  <button data-tab="info">
+    <svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path class="ink" d="M12 7.6v.1"/></svg>Om</button>
 </nav>
 
 <dialog id="detail"><div class="sheet" id="sheet"></div></dialog>
 
 <script>
-const APP_VERSION = "2026-12-17.2"; // höj vid varje ändring av appen
+const APP_VERSION = "2026-12-22.1"; // höj vid varje ändring av appen
 const KEYWORDS = ["underhållsbeläggning", "beläggning", "asfalt", "slitlager", "vägunderhåll", "ytbehandling", "lagning"];
 const CPV = {
   "45233220": "Ytbeläggningsarbeten för vägar", "45233222": "Beläggnings- och asfalteringsarbeten",
   "45233223": "Omläggning av körbanor", "45233251": "Omläggning av beläggning",
   "45233252": "Ytbeläggning av gator", "45233141": "Vägunderhållsarbeten",
   "45233142": "Vägreparationsarbeten", "45233200": "Diverse ytbeläggningsarbeten",
+  "45233221": "Vägmarkeringsarbeten", "45233140": "Vägarbeten", "45233228": "Ytbeläggning",
 };
 const TRV_REGISTRATOR = "trafikverket@trafikverket.se";
+const SOON_DAYS = 14;
 
+// ---------- Ikoner ----------
+const IC = {
+  pin: '<path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
+  cal: '<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/>',
+  star: '<path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>',
+  trophy: '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5v1.5A3.5 3.5 0 0 0 8.5 11M16 6h3v1.5a3.5 3.5 0 0 1-3.5 3.5M12 13v4M8.5 20h7M9.5 17h5"/>',
+  ext: '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
+  share: '<path d="M12 3v12M8 7l4-4 4 4"/><path d="M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/>',
+  mail: '<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/>',
+  x: '<path d="M6 6l12 12M18 6 6 18"/>',
+  filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
+  money: '<rect x="3" y="6" width="18" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.5"/>',
+  users: '<circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M16 5.5a3 3 0 0 1 0 5.8M17.5 19a5 5 0 0 0-2.4-4.3"/>',
+  inbox: '<path d="M4 13 6.5 5h11L20 13v6H4z"/><path d="M4 13h5l1 2h4l1-2h5"/>',
+};
+const icon = (name, cls = "") => `<svg class="i ${cls}" viewBox="0 0 24 24">${IC[name]}</svg>`;
+
+// ---------- Tillstånd ----------
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   set(k, v) { localStorage.setItem(k, JSON.stringify(v)); },
@@ -140,18 +293,13 @@ let readIds = new Set(store.get("read", []));
 let notes = store.get("notes", {});
 const prevVisit = store.get("lastVisit", null);
 const DEFAULT_AREA = "R:Mellersta+Norra+Östra+Sydöstra"; // "Mina regioner"
-// Den som sparat förra standardvalet flyttas till det nya
 if (store.get("lan", null) === "R:Mellersta+Norra") store.set("lan", DEFAULT_AREA);
-let state = { tab: "all", q: "", open: true, onlyNew: false, kw: false, trv: true, year: null, winner: null, lan: store.get("lan", DEFAULT_AREA), noTank: store.get("noTank", true), noMarking: store.get("noMarking", true) };
+let state = { tab: "all", q: "", open: true, onlyNew: false, kw: false, year: null, winner: null,
+  lan: store.get("lan", DEFAULT_AREA), noTank: store.get("noTank", true), noMarking: store.get("noMarking", true) };
 let data = { items: [], updated: null };
 let awards = { items: [], updated: null };
 
-const CHIPS = {
-  all: [["open", "Öppna"], ["noTank", "Dölj tank"], ["noMarking", "Dölj vägmarkering"], ["onlyNew", "Nya"], ["kw", "Nyckelord"]],
-  starred: [["open", "Öppna"], ["noTank", "Dölj tank"], ["noMarking", "Dölj vägmarkering"]],
-  awards: [["noTank", "Dölj tank"], ["noMarking", "Dölj vägmarkering"], ["onlyNew", "Nya"]],
-};
-
+// ---------- Hjälpfunktioner ----------
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
@@ -161,23 +309,18 @@ const isNew = (t) => !readIds.has(t.id) && prevVisit && t.firstSeen > prevVisit;
 const isTrv = (x) => /trafikverket/i.test(x.buyer);
 const fmt = (s, opts = { day: "numeric", month: "short" }) => s ? new Date(s + "T00:00:00").toLocaleDateString("sv-SE", opts) : "–";
 const msek = (v) => v ? `${(v / 1e6).toLocaleString("sv-SE", { maximumFractionDigits: v < 1e7 ? 2 : 1 })} MSEK` : "–";
+const mkr = (v) => v >= 1e9 ? `${(v / 1e9).toLocaleString("sv-SE", { maximumFractionDigits: 1 })} mdr` : msek(v);
 const findAward = (id) => awards.items.find((a) => a.id === id);
 const findTender = (id) => data.items.find((t) => t.id === id);
+const urgency = (d) => d === null ? "" : d < 0 ? "" : d <= 3 ? "red" : d <= SOON_DAYS ? "orange" : "green";
+const daysText = (d) => d === null ? "Ingen sista dag" : d < 0 ? "Stängd" : d === 0 ? "Sista dag idag" : d === 1 ? "1 dag kvar" : `${d} dagar kvar`;
 
-function badge(t) {
-  const d = daysLeft(t);
-  if (d === null) return "";
-  const [cls, txt] = d < 0 ? ["b-gray", "Stängd"] : d === 0 ? ["b-red", "Idag"] :
-    [d <= 3 ? "b-red" : d <= 10 ? "b-orange" : "b-green", `${d} dagar kvar`];
-  return `<span class="badge ${cls}">${txt}</span>`;
-}
-
-// Ren tankbeläggning (ytbehandling). Blandade jobb med massa/varm/asfalt räknas inte som tank.
+// Ren tankbeläggning/vägmarkering. Blandade jobb räknas inte.
 const isTank = (x) => /tank/i.test(x.title) && !/massa|varm|asfalt|\babt?\b|\babs\b/i.test(x.title);
-// Ren vägmarkering. Blandade jobb med beläggning/asfalt/massa räknas inte.
 const isMarking = (x) => /markering|linjemål|vägmålning/i.test(x.title) && !/beläggning|asfalt|massa/i.test(x.title);
+
+// ---------- Regioner ----------
 const NO_LAN = "__none";
-// Trafikverkets regionindelning (från 2023)
 const TRV_REGIONS = {
   "Norra": ["Norrbottens län", "Västerbottens län", "Jämtlands län", "Västernorrlands län"],
   "Mellersta": ["Dalarnas län", "Gävleborgs län", "Södermanlands län", "Uppsala län", "Värmlands län", "Västmanlands län", "Örebro län"],
@@ -195,127 +338,189 @@ const matchLan = (x) => {
   return r.some((l) => set.includes(l));
 };
 const trvRegionOf = (x) => [...new Set((x.regions ?? []).flatMap((l) => Object.keys(TRV_REGIONS).filter((r) => TRV_REGIONS[r].includes(l))))].join(", ");
-const lanLabel = (v) => v === DEFAULT_AREA ? "⭐ Mina regioner" : v === NO_LAN ? "län saknas" : v.startsWith("R:") ? `Region ${v.slice(2).replace("+", " + ")}` : v;
-const place = (x) => (x.regions ?? []).length ? x.regions.map((r) => r.replace(/s? län$/, "")).join(", ") : x.city;
-const matchQ = (x, extra = "") => { const q = state.q.trim().toLowerCase(); return !q || `${x.title} ${x.buyer} ${x.city} ${extra}`.toLowerCase().includes(q); };
+const lanLabel = (v) => !v ? "Hela Sverige" : v === DEFAULT_AREA ? "Mina regioner" : v === NO_LAN ? "Län saknas" : v.startsWith("R:") ? `Region ${v.slice(2).replace(/\+/g, " + ")}` : v;
+const place = (x) => { const r = x.regions ?? []; return r.length > 3 ? `${r.length} län` : r.length ? r.map((l) => l.replace(/s? län$/, "")).join(", ") : x.city; };
+const matchQ = (x, extra = "") => { const q = state.q.trim().toLowerCase(); return !q || `${x.title} ${x.buyer} ${x.city} ${(x.regions ?? []).join(" ")} ${extra}`.toLowerCase().includes(q); };
 
-function visibleTenders() {
-  const list = data.items.filter((t) =>
-    (state.tab !== "starred" || starred.has(t.id)) &&
-    (!state.open || isOpen(t)) && matchLan(t) && (!state.noTank || !isTank(t)) && (!state.noMarking || !isMarking(t)) &&
-    (state.tab !== "all" || !state.onlyNew || isNew(t)) &&
-    (state.tab !== "all" || !state.kw || KEYWORDS.some((k) => t.title.toLowerCase().includes(k))) &&
+// ---------- Urval ----------
+function visibleTenders(over = {}) {
+  const s = { ...state, ...over };
+  return data.items.filter((t) =>
+    (s.tab !== "starred" || starred.has(t.id)) &&
+    (!s.open || isOpen(t)) && (!s.lan || matchLanWith(t, s.lan)) &&
+    (!s.noTank || !isTank(t)) && (!s.noMarking || !isMarking(t)) &&
+    (!s.onlyNew || isNew(t)) &&
+    (!s.kw || KEYWORDS.some((k) => t.title.toLowerCase().includes(k))) &&
     matchQ(t));
-  if (state.tab === "starred") list.sort((a, b) => (a.deadline ?? "9999").localeCompare(b.deadline ?? "9999"));
-  return list;
 }
+const matchLanWith = (x, lan) => { const saved = state.lan; state.lan = lan; const r = matchLan(x); state.lan = saved; return r; };
 
-// År för tilldelningen: beslutsdatum, annars publiceringsdatum
 const awardYear = (a) => (a.decided ?? a.published ?? "").slice(0, 4);
-
-function visibleAwards() {
+function visibleAwards(over = {}) {
+  const s = { ...state, ...over };
   return awards.items.filter((a) =>
-    (!state.onlyNew || isNew(a)) && matchLan(a) && (!state.noTank || !isTank(a)) && (!state.noMarking || !isMarking(a)) &&
-    (!state.year || awardYear(a) === state.year) &&
-    (!state.winner || a.winners.includes(state.winner)) &&
-    matchQ(a, `${a.winners.join(" ")} ${a.tenderers.join(" ")}`));
+    (!s.onlyNew || isNew(a)) && (!s.lan || matchLanWith(a, s.lan)) &&
+    (!s.noTank || !isTank(a)) && (!s.noMarking || !isMarking(a)) &&
+    (!s.year || awardYear(a) === s.year) &&
+    (!s.winner || a.winners.includes(s.winner)) &&
+    matchQ(a, `${a.winners.join(" ")} ${a.tenderers.join(" ")}`))
+    .sort((a, b) => (b.decided ?? b.published ?? "").localeCompare(a.decided ?? a.published ?? ""));
 }
 
-function lanSelect() {
-  // Räkna med övriga aktiva filter, men utan länsfiltret
-  const saved = state.lan; state.lan = null;
-  const src = state.tab === "awards" ? visibleAwards() : visibleTenders();
-  state.lan = saved;
-  const counts = new Map(); let none = 0;
-  for (const x of src) { const r = x.regions ?? []; if (!r.length) none++; for (const l of r) counts.set(l, (counts.get(l) ?? 0) + 1); }
-  const opts = [...counts.entries()].sort((a, b) => a[0].localeCompare(b[0], "sv"))
-    .map(([l, n]) => `<option value="${esc(l)}" ${state.lan === l ? "selected" : ""}>${esc(l)} (${n})</option>`).join("");
-  const regionOpt = (v) => {
-    const lan = lanSetFor(v);
-    const n = src.filter((x) => (x.regions ?? []).some((l) => lan.includes(l))).length;
-    return `<option value="${v}" ${state.lan === v ? "selected" : ""}>${lanLabel(v)} (${n})</option>`;
-  };
-  const regionOpts = [DEFAULT_AREA, ...Object.keys(TRV_REGIONS).map((r) => `R:${r}`)].map(regionOpt).join("");
-  return `<select class="chip lan ${state.lan ? "on" : ""}" id="lan" aria-label="Region eller län">
-    <option value="">📍 Hela Sverige</option>
-    <optgroup label="Trafikverkets regioner">${regionOpts}</optgroup>
-    <optgroup label="Län">${opts}</optgroup>
-    ${none ? `<option value="${NO_LAN}" ${state.lan === NO_LAN ? "selected" : ""}>Län saknas (${none})</option>` : ""}
-  </select>`;
+// Antal filter som avviker från standard (visas på Filter-knappen)
+function changedFilters() {
+  let n = 0;
+  if (state.lan !== DEFAULT_AREA) n++;
+  if (!state.noTank) n++;
+  if (!state.noMarking) n++;
+  if (state.tab !== "awards" && !state.open) n++;
+  if (state.onlyNew) n++;
+  if (state.kw && state.tab !== "awards") n++;
+  return n;
 }
 
-function renderChips() {
-  let html = lanSelect() + (CHIPS[state.tab] ?? []).map(([k, label]) =>
-    `<button class="chip" data-k="${k}" aria-pressed="${!!state[k]}">${label}</button>`).join("");
-  if (state.tab === "awards") {
-    const years = [...new Set(awards.items.map(awardYear).filter(Boolean))].sort().reverse();
-    html += `<span class="sep"></span>` + years.map((y) =>
-      `<button class="chip" data-year="${y}" aria-pressed="${state.year === y}">${y}</button>`).join("");
-    if (state.winner) html = `<button class="chip" data-clearwinner aria-pressed="true">✕ ${esc(state.winner)}</button>` + html;
-  }
-  $("#chips").innerHTML = html;
+// ---------- Rendering ----------
+const updatedText = (d) => {
+  if (!d.updated) return "";
+  const u = new Date(d.updated), now = new Date();
+  const time = u.toLocaleTimeString("sv-SE", { hour: "2-digit", minute: "2-digit" });
+  const sameDay = u.toDateString() === now.toDateString();
+  const yesterday = new Date(now - 864e5).toDateString() === u.toDateString();
+  return `Uppdaterad<br>${sameDay ? "idag" : yesterday ? "igår" : u.toLocaleDateString("sv-SE", { day: "numeric", month: "short" })} ${time}`;
+};
+
+function renderHeader() {
+  const titles = { all: "Upphandlingar", starred: "Bevakade", awards: "Tilldelningar", info: "Om appen" };
+  $("#heading").textContent = titles[state.tab];
+  $("#over").textContent = state.tab === "info" ? "Beläggningsbevakning" : `Trafikverket · ${lanLabel(state.lan)}`;
+  $("#updated").innerHTML = state.tab === "info" ? "" : updatedText(state.tab === "awards" ? awards : data);
+  document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-current", b.dataset.tab === state.tab ? "page" : "false"));
+  const info = state.tab === "info";
+  $("#searchbox").hidden = $("#filterbar").hidden = info;
+  $("#q").placeholder = state.tab === "awards" ? "Sök vinnare, anbudsgivare, län" : "Sök titel, län, väg";
+
+  const n = changedFilters();
+  let bar = `<button class="pill primary" data-act="filters">${icon("filter")}Filter${n ? `<span class="count">${n}</span>` : ""}</button>`;
+  bar += `<button class="pill" data-act="filters">${icon("pin")}${esc(lanLabel(state.lan))}</button>`;
+  if (state.winner) bar += `<button class="pill" data-clear="winner">${esc(state.winner)} <span class="x">×</span></button>`;
+  if (state.onlyNew) bar += `<button class="pill" data-clear="onlyNew">Bara nya <span class="x">×</span></button>`;
+  const hidden = [state.noTank && "tank", state.noMarking && "vägmarkering"].filter(Boolean);
+  if (hidden.length) bar += `<button class="pill" data-act="filters" style="color:var(--head-muted)">Utan ${hidden.join(" och ")}</button>`;
+  $("#filterbar").innerHTML = bar;
 }
 
 function render() {
-  document.querySelectorAll("nav button").forEach((b) => b.setAttribute("aria-current", b.dataset.tab === state.tab ? "page" : "false"));
-  const infoTab = state.tab === "info";
-  $("#q").hidden = $("#chips").hidden = infoTab;
-  $("#q").placeholder = state.tab === "awards" ? "Sök beställare, vinnare, anbudsgivare" : "Sök beställare, ort, titel";
-  $("#heading").textContent = { all: "Upphandlingar", starred: "Bevakade", awards: "Tilldelningar", info: "Om appen" }[state.tab];
-  renderChips();
-  if (infoTab) return renderInfo();
+  renderHeader();
+  if (state.tab === "info") return renderInfo();
   if (state.tab === "awards") return renderAwards();
+  renderTenders();
+}
 
+function tenderCard(t) {
+  const d = daysLeft(t), u = urgency(d);
+  const aw = t.awardId && findAward(t.awardId);
+  const dt = t.deadline ? new Date(t.deadline + "T00:00:00") : null;
+  const on = starred.has(t.id);
+  const tags = [];
+  if (isNew(t)) tags.push(`<span class="tag new">Ny</span>`);
+  if (aw) tags.push(`<span class="tag amber">🏆 ${esc(aw.winners[0] ?? "Tilldelad")}</span>`);
+  else tags.push(`<span class="tag ${u}">${daysText(d)}</span>`);
+  if (t.estimated) tags.push(`<span class="tag">${msek(t.estimated)}</span>`);
+  return `<div class="card" data-id="${esc(t.id)}">
+    <div class="date ${aw ? "" : u}">${dt ? `<b>${dt.getDate()}</b><small>${dt.toLocaleDateString("sv-SE", { month: "short" }).replace(".", "")}</small>` : "<b>–</b><small>Datum</small>"}</div>
+    <div class="body">
+      <div class="ctitle">${esc(t.title)}</div>
+      <div class="meta">${place(t) ? `<span>${icon("pin")}${esc(place(t))}</span>` : ""}${!isTrv(t) ? `<span>${esc(t.buyer)}</span>` : ""}<span>Publ. ${fmt(t.published)}</span></div>
+      <div class="tags">${tags.join("")}</div>
+    </div>
+    <button class="star ${on ? "on" : ""}" data-star="${esc(t.id)}" aria-label="${on ? "Sluta bevaka" : "Bevaka"}">${icon("star")}</button>
+  </div>`;
+}
+
+function renderTenders() {
   const list = visibleTenders();
-  let html = `<div class="meta">${list.length} av ${data.items.length}${state.lan ? ` · ${esc(lanLabel(state.lan))}` : ""} · uppdaterad ${esc(updatedText(data))}</div>`;
-  if (!list.length) {
-    html += `<p class="empty">${state.tab === "starred"
-      ? "Inga bevakade upphandlingar.<br>Tryck på ☆ för att bevaka en."
-      : data.items.length ? "Inga träffar med valda filter." : "Ingen data ännu. Den hämtas automatiskt varje morgon."}</p>`;
-  }
-  for (const t of list) {
-    const aw = t.awardId && findAward(t.awardId);
-    html += `<div class="card" data-id="${esc(t.id)}">
-      <div class="row">${isNew(t) ? '<span class="dot"></span>' : ""}
-        <span class="buyer">${esc(t.buyer)}</span>
-        <button class="starbtn ${starred.has(t.id) ? "on" : ""}" data-star="${esc(t.id)}" aria-label="Bevaka">${starred.has(t.id) ? "★" : "☆"}</button>
-      </div>
-      <div class="title">${esc(t.title)}</div>
-      <div class="sub">${place(t) ? `<span>📍 ${esc(place(t))}</span>` : ""}<span>${fmt(t.published)}</span><span class="grow"></span>${aw ? `<span class="badge b-green">🏆 ${esc(aw.winners[0] ?? "Tilldelad")}</span>` : badge(t)}</div>
+  let html = "";
+  if (state.tab === "all") {
+    const scope = visibleTenders({ open: false, onlyNew: false });
+    const open = scope.filter(isOpen).length;
+    const soon = scope.filter((t) => { const d = daysLeft(t); return d !== null && d >= 0 && d <= SOON_DAYS; }).length;
+    const fresh = scope.filter(isNew).length;
+    html += `<div class="kpis">
+      <div class="kpi"><b>${open}</b><span>Öppna</span></div>
+      <div class="kpi ${soon ? "warn" : ""}"><b>${soon}</b><span>Stänger ≤ ${SOON_DAYS} d</span></div>
+      <button class="kpi ${state.onlyNew ? "on" : ""}" data-toggle="onlyNew"><b>${fresh}</b><span>Nya sedan sist</span></button>
     </div>`;
+  }
+  if (!list.length) {
+    html += `<div class="empty">${icon(state.tab === "starred" ? "star" : "inbox")}<div>${state.tab === "starred"
+      ? "Inga bevakade upphandlingar.<br>Tryck på stjärnan på en upphandling för att bevaka den."
+      : data.items.length ? "Inga träffar med valda filter." : "Ingen data ännu. Den hämtas automatiskt varje morgon."}</div></div>`;
+    $("#main").innerHTML = html;
+    return;
+  }
+  const byDeadline = (a, b) => (a.deadline ?? "9999").localeCompare(b.deadline ?? "9999");
+  const groups = [
+    ["Stänger snart", list.filter((t) => { const d = daysLeft(t); return d !== null && d >= 0 && d <= SOON_DAYS; }).sort(byDeadline)],
+    ["Öppna", list.filter((t) => { const d = daysLeft(t); return d !== null && d > SOON_DAYS; }).sort(byDeadline)],
+    ["Utan sista anbudsdag", list.filter((t) => daysLeft(t) === null)],
+    ["Stängda", list.filter((t) => { const d = daysLeft(t); return d !== null && d < 0; }).sort((a, b) => byDeadline(b, a))],
+  ];
+  for (const [name, items] of groups) {
+    if (!items.length) continue;
+    html += `<div class="section"><h2>${name}</h2><span>${items.length}</span></div>` + items.map(tenderCard).join("");
   }
   $("#main").innerHTML = html;
 }
 
-const updatedText = (d) => d.updated ? new Date(d.updated).toLocaleString("sv-SE", { dateStyle: "medium", timeStyle: "short" }) : "aldrig";
+function awardCard(a) {
+  return `<div class="card acard" data-award="${esc(a.id)}">
+    <div class="ctitle" style="padding-right:0">${esc(a.title)}</div>
+    <div class="meta">${place(a) ? `<span>${icon("pin")}${esc(place(a))}</span>` : ""}${!isTrv(a) ? `<span>${esc(a.buyer)}</span>` : ""}<span>${fmt(a.decided ?? a.published)}</span>${a.offers ? `<span>${icon("users")}${a.offers} anbud</span>` : ""}${isNew(a) ? `<span class="tag new">Ny</span>` : ""}</div>
+    <div class="arow">
+      <div class="winner"><span class="trophy">${icon("trophy")}</span><span>${esc(a.winners.join(", ") || "–")}</span></div>
+      <div class="value">${msek(a.value)}</div>
+    </div>
+  </div>`;
+}
 
 function renderAwards() {
   const list = visibleAwards();
-  let html = `<div class="meta">${list.length} av ${awards.items.length}${state.lan ? ` · ${esc(lanLabel(state.lan))}` : ""} · uppdaterad ${esc(updatedText(awards))}</div>`;
-  if (list.length) {
-    // Statistik: flest vunna kontrakt
-    const by = new Map();
-    for (const a of list) for (const w of a.winners) {
-      const s = by.get(w) ?? { n: 0, sum: 0 }; s.n++; s.sum += (a.value ?? 0) / Math.max(1, a.winners.length); by.set(w, s);
-    }
-    const top = [...by.entries()].filter(([w]) => !state.winner || w === state.winner)
-      .sort((a, b) => b[1].n - a[1].n || b[1].sum - a[1].sum).slice(0, 8);
-    const total = list.reduce((s, a) => s + (a.value ?? 0), 0);
-    const avgOffers = list.filter((a) => a.offers).reduce((s, a, _, arr) => s + a.offers / arr.length, 0);
-    html += `<div class="stats"><h3>Vinnare ${state.year ? `${state.year}` : "i urvalet"}${state.winner ? "" : ` <small style="font-weight:400;color:var(--muted)">· tryck för att filtrera</small>`}</h3>
-      ${top.map(([w, s]) => `<div class="line tap" data-winner="${esc(w)}"><span>${esc(w)}</span><span><b>${s.n}</b> st · ${msek(s.sum)}</span></div>`).join("")}
-      <div class="line" style="color:var(--muted);margin-top:6px"><span>Totalt ${msek(total)}</span><span>Snitt ${avgOffers ? avgOffers.toFixed(1) : "–"} anbud</span></div>
-    </div>`;
-  } else {
-    html += `<p class="empty">${awards.items.length ? "Inga träffar med valda filter." : "Inga tilldelningar hämtade ännu."}</p>`;
+  const years = [...new Set(awards.items.map(awardYear).filter(Boolean))].sort().reverse();
+  let html = `<div class="years"><button class="seg ${!state.year ? "on" : ""}" data-year="">Alla år</button>${years.map((y) =>
+    `<button class="seg ${state.year === y ? "on" : ""}" data-year="${y}">${y}</button>`).join("")}</div>`;
+  if (!list.length) {
+    html += `<div class="empty">${icon("trophy")}<div>${awards.items.length ? "Inga tilldelningar med valda filter." : "Inga tilldelningar hämtade ännu."}</div></div>`;
+    $("#main").innerHTML = html;
+    return;
   }
+  // Sammanfattning och topplista
+  const by = new Map();
+  for (const a of list) for (const w of a.winners) {
+    const s = by.get(w) ?? { n: 0, sum: 0 }; s.n++; s.sum += (a.value ?? 0) / Math.max(1, a.winners.length); by.set(w, s);
+  }
+  const top = [...by.entries()].sort((a, b) => b[1].n - a[1].n || b[1].sum - a[1].sum).slice(0, 6);
+  const maxN = Math.max(...top.map(([, s]) => s.n), 1);
+  const total = list.reduce((s, a) => s + (a.value ?? 0), 0);
+  const withOffers = list.filter((a) => a.offers);
+  const avgOffers = withOffers.length ? withOffers.reduce((s, a) => s + a.offers, 0) / withOffers.length : null;
+  html += `<div class="hero">
+    <div class="row3">
+      <div><b>${list.length}</b><span>Kontrakt</span></div>
+      <div><b>${mkr(total).replace(" MSEK", "")}</b><span>${total >= 1e9 ? "SEK totalt" : "MSEK totalt"}</span></div>
+      <div><b>${avgOffers ? avgOffers.toLocaleString("sv-SE", { maximumFractionDigits: 1 }) : "–"}</b><span>Anbud i snitt</span></div>
+    </div>
+    <h3>${state.winner ? "Vald vinnare" : "Flest vunna"}${state.year ? ` ${state.year}` : ""}</h3>
+    ${top.map(([w, s]) => `<button class="lb ${state.winner === w ? "sel" : ""}" data-winner="${esc(w)}">
+      <span class="n">${esc(w)}</span><span class="s"><b>${s.n}</b> st · ${msek(s.sum)}</span>
+      <span class="bar"><i style="width:${(s.n / maxN * 100).toFixed(0)}%"></i></span></button>`).join("")}
+  </div>`;
+  // Lista per månad
+  let month = "";
   for (const a of list) {
-    html += `<div class="card" data-award="${esc(a.id)}">
-      <div class="row">${isNew(a) ? '<span class="dot"></span>' : ""}<span class="buyer">${esc(a.buyer)}</span>${place(a) ? `<span style="color:var(--muted);font-size:13px;white-space:nowrap">📍 ${esc(place(a))}</span>` : ""}</div>
-      <div class="title">${esc(a.title)}</div>
-      <div class="sub"><span class="winner">🏆 ${esc(a.winners.join(", ") || "–")}</span></div>
-      <div class="sub" style="margin-top:4px"><span class="money">${msek(a.value)}</span>${a.offers ? `<span>${a.offers} anbud</span>` : ""}<span class="grow"></span><span>${fmt(a.decided ?? a.published)}</span></div>
-    </div>`;
+    const d = a.decided ?? a.published;
+    const m = d ? new Date(d + "T00:00:00").toLocaleDateString("sv-SE", { month: "long", year: "numeric" }) : "Okänt datum";
+    if (m !== month) { month = m; html += `<div class="section"><h2>${esc(m)}</h2></div>`; }
+    html += awardCard(a);
   }
   $("#main").innerHTML = html;
 }
@@ -324,47 +529,29 @@ function renderInfo() {
   const repo = location.hostname.endsWith("github.io")
     ? `https://github.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}` : null;
   $("#main").innerHTML = `<div class="info">
-    <div class="group"><div><p><b>Datakälla:</b> TED (ted.europa.eu), EU:s officiella annonsdatabas. Hämtas automatiskt varje morgon och vardagar vid lunch.</p>
-    <p style="margin:0">Upphandlingar under EU:s tröskelvärden annonseras ofta bara i svenska databaser (e-Avrop, Mercell, Kommers m.fl.) och syns inte alltid här.</p></div></div>
-    <div class="group"><div><p><b>Tilldelningar:</b> Hämtas från de meddelanden om tilldelning som beställaren publicerar i TED efter att avtalet tecknats (oftast 1–3 månader efter tilldelningsbeslutet).</p>
-    <p style="margin:0">Själva <b>tilldelningsbeslutet</b> är en allmän handling. Knappen "Begär ut tilldelningsbeslut" skapar ett färdigt mejl till beställarens registratur.</p></div></div>
-    <div class="group"><div><p><b>Bevakade koder (CPV):</b></p><p style="margin:0">${Object.entries(CPV).map(([c, n]) => `${c} – ${esc(n)}`).join("<br>")}</p></div></div>
-    <div class="group"><div><p><b>Notiser:</b> Varje ny upphandling och tilldelning skapas som ett ärende i GitHub. Installera GitHub-appen och slå på notiser för att få en push på telefonen.</p>
-    <p style="margin:0"><b>Ändra sökningen:</b> Redigera <code>config.json</code> i GitHub-repot.</p></div></div>
-    ${repo ? `<a class="btn sec" href="${repo}/issues">Visa notiser (ärenden)</a><a class="btn sec" href="${repo}/actions">Hämta nu (kör manuellt)</a>` : ""}
-    <p class="meta">Bevakningar och anteckningar sparas bara på den här telefonen.<br>Version ${APP_VERSION}</p>
+    <div class="h3" style="margin-top:2px">Datakälla</div>
+    <div class="list"><div><p>Upphandlingar och tilldelningar hämtas från <b>TED</b>, EU:s officiella annonsdatabas, varje morgon och vardagar vid lunch. Endast Trafikverket.</p>
+      <p style="margin:0">Tilldelningar publiceras när avtalet tecknats, oftast 1–3 månader efter tilldelningsbeslutet. Själva beslutet är en allmän handling och kan begäras ut via knappen i detaljvyn.</p></div></div>
+    <div class="h3">Notiser</div>
+    <div class="list"><div><p>Nya upphandlingar och tilldelningar i Mina regioner (utan tank och vägmarkering) skapas som ärenden i GitHub. Slå på notiser i GitHub-appen för att få en push.</p>
+      <p style="margin:0">Inställningarna finns i <code>config.json</code> i GitHub-repot.</p></div></div>
+    ${repo ? `<a class="btn" href="${repo}/issues">${icon("inbox")}Visa notiser</a><a class="btn" href="${repo}/actions">${icon("ext")}Hämta nu (kör manuellt)</a>` : ""}
+    <div class="h3">Mina regioner</div>
+    <div class="list">${["Mellersta", "Norra", "Östra", "Sydöstra"].map((r) => `<div><b>${r}</b><br><small style="color:var(--muted)">${TRV_REGIONS[r].join(", ")}</small></div>`).join("")}</div>
+    <p class="note" style="margin-top:0">Bevakningar och anteckningar sparas bara på den här telefonen. Version ${APP_VERSION}</p>
   </div>`;
 }
 
-// Färdigt mejl för att begära ut tilldelningsbeslut (allmän handling enligt offentlighetsprincipen)
-function requestMail(x) {
-  const to = isTrv(x) ? TRV_REGISTRATOR : "";
-  const subject = `Begäran om allmän handling – tilldelningsbeslut ${x.title}`.slice(0, 180);
-  const body = [
-    "Hej,",
-    "",
-    "Jag begär med stöd av offentlighetsprincipen att få ta del av tilldelningsbeslutet, inklusive utvärderingsprotokoll/anbudsöppningsprotokoll, i följande upphandling:",
-    "",
-    `Upphandling: ${x.title}`,
-    `Beställare: ${x.buyer}`,
-    `TED-annons: ${x.id}`,
-    `Länk: ${x.url}`,
-    "",
-    "Handlingarna önskas i elektronisk form via e-post.",
-    "",
-    "Med vänliga hälsningar",
-  ].join("\n");
-  return `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+// ---------- Bladark ----------
+function showSheet(label, html) {
+  const dlg = $("#detail");
+  const keep = dlg.open && $("#sheet").dataset.label === label ? dlg.scrollTop : 0;
+  $("#sheet").dataset.label = label;
+  $("#sheet").innerHTML = `<div class="sheethead"><span class="grab"></span><span class="lbl">${label}</span>
+    <button class="close" data-act="close" aria-label="Stäng">${icon("x")}</button></div>${html}`;
+  if (!dlg.open) dlg.showModal();
+  dlg.scrollTop = keep;
 }
-
-function showSheet(html) {
-  $("#sheet").innerHTML = `<div class="grab"></div>${html}<button class="btn sec" id="dclose" style="margin-top:12px">Stäng</button>`;
-  $("#dclose").onclick = () => $("#detail").close();
-  if (!$("#detail").open) $("#detail").showModal();
-  $("#sheet").scrollTop = 0;
-  $("#detail").scrollTop = 0;
-}
-
 function markRead(id) { readIds.add(id); store.set("read", [...readIds]); }
 
 function openDetail(id) {
@@ -373,32 +560,35 @@ function openDetail(id) {
   markRead(id);
   const on = starred.has(id);
   const aw = t.awardId && findAward(t.awardId);
-  const closed = !isOpen(t);
-  showSheet(`
+  const d = daysLeft(t), closed = !isOpen(t);
+  showSheet("Upphandling", `
     <h2>${esc(t.title)}</h2>
-    ${aw ? `<div class="group"><div><span class="k">🏆 Tilldelad</span><a class="v awardlink" href="#" data-goaward="${esc(aw.id)}">${esc(aw.winners.join(", "))}<br>${msek(aw.value)} ›</a></div></div>` : ""}
-    <div class="group">
+    <div class="tiles">
+      ${aw ? `<a class="tile win wide" href="#" data-goaward="${esc(aw.id)}"><span>🏆 Tilldelad</span><b>${esc(aw.winners.join(", "))}</b><small style="color:var(--head-muted)">${msek(aw.value)} · visa tilldelning ›</small></a>` : ""}
+      <div class="tile"><span>Sista anbudsdag</span><b>${t.deadline ? fmt(t.deadline, { day: "numeric", month: "short", year: "numeric" }) : "Se annonsen"}</b></div>
+      <div class="tile"><span>Tid kvar</span><b style="color:var(--${urgency(d) || "muted"})">${daysText(d)}</b></div>
+      <div class="tile"><span>Län</span><b>${esc(place(t) || "–")}</b></div>
+      <div class="tile"><span>Uppskattat värde</span><b>${t.estimated ? msek(t.estimated) : "–"}</b></div>
+    </div>
+    <div class="actions">
+      <a class="act primary" href="${esc(t.url)}" target="_blank" rel="noopener">${icon("ext")}Annonsen</a>
+      <button class="act ${on ? "on" : ""}" data-act="star" data-id="${esc(id)}">${icon("star")}${on ? "Bevakas" : "Bevaka"}</button>
+      ${closed ? `<a class="act" href="${esc(requestMail(t))}">${icon("mail")}Begär beslut</a>`
+               : `<button class="act" data-act="ics" data-id="${esc(id)}" ${t.deadline ? "" : "disabled style='opacity:.4'"}>${icon("cal")}Kalender</button>`}
+      <button class="act" data-act="share" data-id="${esc(id)}">${icon("share")}Dela</button>
+    </div>
+    <div class="h3">Anteckningar</div>
+    <textarea id="dnote" placeholder="T.ex. mängder, platsbesök, kalkylansvarig…">${esc(notes[id] ?? "")}</textarea>
+    <div class="h3">Detaljer</div>
+    <div class="list">
       <div><span class="k">Beställare</span><span class="v">${esc(t.buyer)}</span></div>
-      ${(t.regions ?? []).length ? `<div><span class="k">Län</span><span class="v">${esc(t.regions.join(", "))}</span></div>` : ""}
       ${trvRegionOf(t) ? `<div><span class="k">Trafikverket-region</span><span class="v">${esc(trvRegionOf(t))}</span></div>` : ""}
-      ${t.city ? `<div><span class="k">Beställarens ort</span><span class="v">${esc(t.city)}</span></div>` : ""}
       <div><span class="k">Publicerad</span><span class="v">${fmt(t.published, { dateStyle: "long" })}</span></div>
-      <div><span class="k">Sista anbudsdag</span><span class="v">${t.deadline ? fmt(t.deadline, { dateStyle: "long" }) + "<br>" + badge(t) : "Se annonsen"}</span></div>
-      ${t.estimated ? `<div><span class="k">Uppskattat värde</span><span class="v">${msek(t.estimated)}</span></div>` : ""}
       <div><span class="k">Annons-ID</span><span class="v">${esc(t.id)}</span></div>
     </div>
-    <div class="group">${t.cpv.map((c) => `<div><span class="k">${esc(c)}</span><span class="v">${esc(CPV[c] ?? "")}</span></div>`).join("")}</div>
-    <a class="btn" href="${esc(t.url)}" target="_blank" rel="noopener">Öppna annonsen</a>
-    <button class="btn sec" id="dstar">${on ? "★ Sluta bevaka" : "☆ Bevaka"}</button>
-    ${closed && !aw ? `<a class="btn sec" href="${esc(requestMail(t))}">✉️ Begär ut tilldelningsbeslut</a>` : ""}
-    ${t.deadline && !closed ? `<button class="btn sec" id="dcal">📅 Lägg sista anbudsdag i kalendern</button>` : ""}
-    <button class="btn sec" id="dshare">Dela</button>
-    <p class="meta">Anteckningar</p>
-    <textarea id="dnote" placeholder="T.ex. mängder, platsbesök, kalkylansvarig…">${esc(notes[id] ?? "")}</textarea>`);
-  $("#dstar").onclick = () => { toggleStar(id); openDetail(id); };
+    <div class="h3">CPV-koder</div>
+    <div class="list">${t.cpv.map((c) => `<div><span class="k">${esc(c)}</span><span class="v">${esc(CPV[c] ?? "")}</span></div>`).join("")}</div>`);
   $("#dnote").oninput = (e) => { notes[id] = e.target.value; store.set("notes", notes); };
-  $("#dshare").onclick = () => share(t);
-  if ($("#dcal")) $("#dcal").onclick = () => downloadIcs(t);
 }
 
 function openAward(id) {
@@ -407,7 +597,6 @@ function openAward(id) {
   markRead(id);
   const t = data.items.find((x) => x.awardId === id);
   const max = Math.max(...a.bids, 1);
-  // Flera delområden: summorna gäller olika delar och kan inte jämföras rakt av
   const multiLot = a.winners.length > 1 || (a.offers && a.bids.length > a.offers);
   const winBid = !multiLot && a.bids.includes(a.value) ? a.value : null;
   const second = winBid && a.bids.length > 1 ? a.bids.find((b) => b > winBid) ?? null : null;
@@ -415,47 +604,96 @@ function openAward(id) {
   let winMarked = false;
   const bidRows = a.bids.map((b, i) => {
     const win = !winMarked && b === winBid; if (win) winMarked = true;
-    return `<div class="${win ? "win" : ""}" style="display:block"><div class="lbl"><span>${win ? "🏆 " : ""}${multiLot ? "Summa" : "Anbud"} ${i + 1}</span><span>${msek(b)}</span></div>
+    return `<div class="bidrow ${win ? "w" : ""}"><div class="top2"><span>${win ? "🏆 Vinnande anbud" : `${multiLot ? "Summa" : "Anbud"} ${i + 1}`}</span><span>${msek(b)}</span></div>
       <div class="bar"><i style="width:${(b / max * 100).toFixed(1)}%"></i></div></div>`;
   }).join("");
-  showSheet(`
+  showSheet("Tilldelning", `
     <h2>${esc(a.title)}</h2>
-    <div class="group">
-      <div><span class="k">Vinnare</span><span class="v winner">${esc(a.winners.join(", ") || "–")}</span></div>
-      ${a.winnerIds.length ? `<div><span class="k">Org.nr</span><span class="v">${esc(a.winnerIds.slice(0, a.winners.length || 1).join(", "))}</span></div>` : ""}
-      <div><span class="k">Kontraktsvärde</span><span class="v money">${msek(a.value)}</span></div>
-      ${a.estimated ? `<div><span class="k">Uppskattat värde</span><span class="v">${msek(a.estimated)}${a.value ? `<br><small>${Math.round(a.value / a.estimated * 100)} % av uppskattat</small>` : ""}</span></div>` : ""}
-      <div><span class="k">Antal anbud</span><span class="v">${a.offers ?? "–"}</span></div>
-      ${diff !== null ? `<div><span class="k">Marginal till tvåan</span><span class="v">${diff} % (${msek(second - winBid)})</span></div>` : ""}
-      <div><span class="k">Beställare</span><span class="v">${esc(a.buyer)}</span></div>
-      ${(a.regions ?? []).length ? `<div><span class="k">Län</span><span class="v">${esc(a.regions.join(", "))}</span></div>` : ""}
+    <div class="tiles">
+      <div class="tile win wide"><span>🏆 Vinnare</span><b class="big">${esc(a.winners.join(", ") || "–")}</b>
+        ${a.winnerIds.length ? `<small style="color:var(--head-muted)">Org.nr ${esc(a.winnerIds.slice(0, a.winners.length || 1).join(", "))}</small>` : ""}</div>
+      <div class="tile"><span>Kontraktsvärde</span><b>${msek(a.value)}</b></div>
+      <div class="tile"><span>Antal anbud</span><b>${a.offers ?? "–"}</b></div>
+      <div class="tile"><span>Av uppskattat värde</span><b>${a.estimated && a.value ? `${Math.round(a.value / a.estimated * 100)} %` : "–"}</b>${a.estimated ? `<small style="color:var(--muted)">${msek(a.estimated)}</small>` : ""}</div>
+      <div class="tile"><span>Marginal till tvåan</span><b>${diff !== null ? `${diff} %` : "–"}</b>${diff !== null ? `<small style="color:var(--muted)">${msek(second - winBid)}</small>` : ""}</div>
+    </div>
+    <div class="actions" style="grid-template-columns: repeat(${t ? 4 : 3}, 1fr)">
+      <a class="act primary" href="${esc(a.url)}" target="_blank" rel="noopener">${icon("ext")}TED</a>
+      <a class="act" href="${esc(requestMail(a))}">${icon("mail")}Begär beslut</a>
+      ${t ? `<a class="act" href="#" data-gotender="${esc(t.id)}">${icon("inbox")}Annonsen</a>` : ""}
+      <button class="act" data-act="share-award" data-id="${esc(id)}">${icon("share")}Dela</button>
+    </div>
+    ${multiLot ? `<div class="warn">⚠️ Flera delområden eller vinnare. Summorna gäller olika delar och kontraktsvärdet är totalen.</div>` : ""}
+    ${a.bids.length ? `<div class="h3">Anbudssummor</div><div class="list">${bidRows}</div>` : ""}
+    ${a.tenderers.length ? `<div class="h3">Anbudsgivare</div><div class="list">${a.tenderers.map((n) => `<div><span>${esc(n)}</span>${a.winners.includes(n) ? `<span class="tag amber">Vinnare</span>` : ""}</div>`).join("")}</div>
+      <p class="note">TED anger inte vilken summa som hör till vilken anbudsgivare. Det framgår av tilldelningsbeslutet.</p>` : ""}
+    <div class="h3">Detaljer</div>
+    <div class="list">
+      <div><span class="k">Län</span><span class="v">${esc((a.regions ?? []).join(", ") || "–")}</span></div>
       ${trvRegionOf(a) ? `<div><span class="k">Trafikverket-region</span><span class="v">${esc(trvRegionOf(a))}</span></div>` : ""}
       <div><span class="k">Tilldelningsbeslut</span><span class="v">${fmt(a.decided, { dateStyle: "long" })}</span></div>
       <div><span class="k">Avtal tecknat</span><span class="v">${fmt(a.signed, { dateStyle: "long" })}</span></div>
       <div><span class="k">Publicerad</span><span class="v">${fmt(a.published, { dateStyle: "long" })}</span></div>
-    </div>
-    ${multiLot ? `<p class="meta">⚠️ Upphandlingen har flera delområden eller vinnare. Summorna nedan gäller olika delar och kontraktsvärdet är totalen.</p>` : ""}
-    ${a.bids.length ? `<p class="meta">Anbudssummor (lägst först)</p><div class="group bids">${bidRows}</div>` : ""}
-    ${a.tenderers.length ? `<p class="meta">Anbudsgivare</p><div class="group">${a.tenderers.map((n) => `<div><span>${a.winners.includes(n) ? "🏆 " : ""}${esc(n)}</span></div>`).join("")}</div>
-      <p class="meta" style="margin-top:-6px">TED anger inte vilken summa som hör till vilken anbudsgivare. Det framgår av tilldelningsbeslutet.</p>` : ""}
-    ${t ? `<a class="btn sec" href="#" data-gotender="${esc(t.id)}">Visa ursprunglig annons ›</a>` : ""}
-    <a class="btn" href="${esc(a.url)}" target="_blank" rel="noopener">Öppna i TED</a>
-    <a class="btn sec" href="${esc(requestMail(a))}">✉️ Begär ut tilldelningsbeslut</a>
-    <button class="btn sec" id="dshare">Dela</button>`);
-  $("#dshare").onclick = () => share(a);
+      <div><span class="k">Beställare</span><span class="v">${esc(a.buyer)}</span></div>
+    </div>`);
 }
 
+// Filterblad
+function openFilters() {
+  const src = state.tab === "awards" ? visibleAwards({ lan: null }) : visibleTenders({ lan: null });
+  const count = (v) => !v ? src.length : v === NO_LAN ? src.filter((x) => !(x.regions ?? []).length).length
+    : src.filter((x) => (x.regions ?? []).some((l) => lanSetFor(v).includes(l))).length;
+  const opt = (v, label) => `<button class="opt ${state.lan === v ? "sel" : ""}" data-lan="${esc(v)}"><span class="radio"></span><span class="lab">${label}</span><span class="cnt">${count(v)}</span></button>`;
+  const lans = [...new Set(src.flatMap((x) => x.regions ?? []))].sort((a, b) => a.localeCompare(b, "sv"));
+  const lanSelected = state.lan && !state.lan.startsWith("R:") && state.lan !== NO_LAN;
+  const sw = (k, label, sub = "") => `<label class="opt"><span class="lab">${label}${sub ? `<br><small style="color:var(--muted)">${sub}</small>` : ""}</span>
+    <button class="switch" role="switch" aria-checked="${!!state[k]}" data-switch="${k}" aria-label="${label}"></button></label>`;
+  const n = state.tab === "awards" ? visibleAwards().length : visibleTenders().length;
+  showSheet("Filter", `
+    <div class="h3" style="margin-top:2px">Område</div>
+    <div class="list">
+      ${opt(DEFAULT_AREA, "<b>Mina regioner</b><br><small style='color:var(--muted)'>Mellersta, Norra, Östra, Sydöstra</small>")}
+      ${Object.keys(TRV_REGIONS).map((r) => opt(`R:${r}`, `Region ${r}`)).join("")}
+      ${opt("", "Hela Sverige")}
+    </div>
+    <div class="list"><details class="lanlist" ${lanSelected ? "open" : ""}><summary><span>Välj enskilt län</span><span>${lanSelected ? esc(state.lan) : "›"}</span></summary>
+      <div class="list" style="box-shadow:none;margin:0;border-radius:0">${lans.map((l) => opt(l, esc(l))).join("")}${count(NO_LAN) ? opt(NO_LAN, "Län saknas") : ""}</div>
+    </details></div>
+    <div class="h3">Visa</div>
+    <div class="list">
+      ${sw("noTank", "Dölj tankbeläggning", "Blandade jobb med massabeläggning visas")}
+      ${sw("noMarking", "Dölj vägmarkering", "Blandade jobb med beläggning visas")}
+      ${state.tab !== "awards" ? sw("open", "Bara öppna upphandlingar") : ""}
+      ${sw("onlyNew", "Bara nya sedan senaste besöket")}
+    </div>
+    <div class="sticky-foot">
+      <button class="btn" data-act="reset" style="flex:1">Återställ</button>
+      <button class="btn primary" data-act="close" style="flex:2">Visa ${n} träffar</button>
+    </div>`);
+}
+
+// ---------- Åtgärder ----------
+function requestMail(x) {
+  const to = isTrv(x) ? TRV_REGISTRATOR : "";
+  const subject = `Begäran om allmän handling – tilldelningsbeslut ${x.title}`.slice(0, 180);
+  const body = [
+    "Hej,", "",
+    "Jag begär med stöd av offentlighetsprincipen att få ta del av tilldelningsbeslutet, inklusive utvärderingsprotokoll/anbudsöppningsprotokoll, i följande upphandling:", "",
+    `Upphandling: ${x.title}`, `Beställare: ${x.buyer}`, `TED-annons: ${x.id}`, `Länk: ${x.url}`, "",
+    "Handlingarna önskas i elektronisk form via e-post.", "", "Med vänliga hälsningar",
+  ].join("\n");
+  return `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
 function share(x) {
   navigator.share ? navigator.share({ title: x.title, text: `${x.buyer}: ${x.title}`, url: x.url }).catch(() => {}) : window.open(x.url);
 }
-
 // Kalenderfil med påminnelse 3 dagar före – öppnas direkt i iPhones Kalender.
 function downloadIcs(t) {
   const d = t.deadline.replaceAll("-", "");
   const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Belaggningsbevakning//SV", "BEGIN:VEVENT",
     `UID:${t.id}@belaggningsbevakning`, `DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d+/g, "")}`,
-    `DTSTART;VALUE=DATE:${d}`, `SUMMARY:Sista anbudsdag: ${t.buyer}`.slice(0, 200),
-    `DESCRIPTION:${t.title.replace(/[,;\\]/g, " ")}\\n${t.url}`, `URL:${t.url}`,
+    `DTSTART;VALUE=DATE:${d}`, `SUMMARY:Sista anbudsdag: ${t.title}`.slice(0, 200),
+    `DESCRIPTION:${t.buyer.replace(/[,;\\]/g, " ")}\\n${t.url}`, `URL:${t.url}`,
     "BEGIN:VALARM", "TRIGGER:-P3D", "ACTION:DISPLAY", "DESCRIPTION:Sista anbudsdag om 3 dagar", "END:VALARM",
     "END:VEVENT", "END:VCALENDAR"].join("\r\n");
   const a = document.createElement("a");
@@ -463,48 +701,45 @@ function downloadIcs(t) {
   a.download = `anbud-${t.id}.ics`;
   a.click();
 }
-
 function toggleStar(id) {
   starred.has(id) ? starred.delete(id) : starred.add(id);
   store.set("starred", [...starred]);
-  render();
 }
+const PERSIST = ["noTank", "noMarking"];
+function setState(k, v) { state[k] = v; if (PERSIST.includes(k)) store.set(k, v); if (k === "lan") store.set("lan", v); }
 
-$("#main").addEventListener("click", (e) => {
-  const w = e.target.closest("[data-winner]");
-  if (w) { state.winner = state.winner === w.dataset.winner ? null : w.dataset.winner; window.scrollTo(0, 0); return render(); }
-  const s = e.target.closest("[data-star]");
-  if (s) { e.stopPropagation(); return toggleStar(s.dataset.star); }
-  const c = e.target.closest(".card");
-  if (!c) return;
-  c.dataset.award ? openAward(c.dataset.award) : openDetail(c.dataset.id);
-  render();
+// ---------- Händelser ----------
+document.addEventListener("click", (e) => {
+  const el = (sel) => e.target.closest(sel);
+  let x;
+  if ((x = el("#tabs button"))) { state.tab = x.dataset.tab; window.scrollTo(0, 0); return render(); }
+  if ((x = el("[data-star]"))) { e.stopPropagation(); toggleStar(x.dataset.star); return render(); }
+  if ((x = el("[data-winner]"))) { setState("winner", state.winner === x.dataset.winner ? null : x.dataset.winner); window.scrollTo(0, 0); return render(); }
+  if ((x = el("[data-year]"))) { setState("year", x.dataset.year || null); return render(); }
+  if ((x = el("[data-toggle]"))) { setState(x.dataset.toggle, !state[x.dataset.toggle]); return render(); }
+  if ((x = el("[data-clear]"))) { setState(x.dataset.clear, x.dataset.clear === "winner" ? null : false); return render(); }
+  if ((x = el("[data-lan]"))) { setState("lan", x.dataset.lan || null); render(); return openFilters(); }
+  if ((x = el("[data-switch]"))) { e.preventDefault(); setState(x.dataset.switch, !state[x.dataset.switch]); render(); return openFilters(); }
+  if ((x = el("[data-goaward]"))) { e.preventDefault(); return openAward(x.dataset.goaward); }
+  if ((x = el("[data-gotender]"))) { e.preventDefault(); return openDetail(x.dataset.gotender); }
+  if ((x = el("[data-act]"))) {
+    const act = x.dataset.act, id = x.dataset.id;
+    if (act === "filters") return openFilters();
+    if (act === "close") { $("#detail").close(); return render(); }
+    if (act === "reset") { setState("lan", DEFAULT_AREA); setState("noTank", true); setState("noMarking", true); setState("open", true); setState("onlyNew", false); setState("kw", false); render(); return openFilters(); }
+    if (act === "star") { toggleStar(id); render(); return openDetail(id); }
+    if (act === "ics") return downloadIcs(findTender(id));
+    if (act === "share") return share(findTender(id));
+    if (act === "share-award") return share(findAward(id));
+  }
+  if ((x = el(".card"))) { x.dataset.award ? openAward(x.dataset.award) : openDetail(x.dataset.id); return render(); }
 });
-$("#detail").addEventListener("click", (e) => {
-  if (e.target.id === "detail") return $("#detail").close();
-  const ga = e.target.closest("[data-goaward]"), gt = e.target.closest("[data-gotender]");
-  if (ga) { e.preventDefault(); openAward(ga.dataset.goaward); }
-  if (gt) { e.preventDefault(); openDetail(gt.dataset.gotender); }
-});
+$("#detail").addEventListener("click", (e) => { if (e.target.id === "detail") { $("#detail").close(); render(); } });
+// Krymp sidhuvudet när man scrollar
+addEventListener("scroll", () => $("#hdr").classList.toggle("compact", scrollY > 40), { passive: true });
 $("#q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
-$("#chips").addEventListener("change", (e) => {
-  if (e.target.id !== "lan") return;
-  state.lan = e.target.value || null; store.set("lan", state.lan); window.scrollTo(0, 0); render();
-});
-$("#chips").addEventListener("click", (e) => {
-  // Bara knappar – ett tryck på regionlistan får inte rita om raden (då stängs listan direkt på iPhone)
-  const b = e.target.closest("button.chip"); if (!b) return;
-  if (b.dataset.year) state.year = state.year === b.dataset.year ? null : b.dataset.year;
-  else if ("clearwinner" in b.dataset) state.winner = null;
-  else state[b.dataset.k] = !state[b.dataset.k];
-  if (b.dataset.k === "noTank" || b.dataset.k === "noMarking") store.set(b.dataset.k, state[b.dataset.k]);
-  render();
-});
-document.querySelector("nav").addEventListener("click", (e) => {
-  const b = e.target.closest("button"); if (!b) return;
-  state.tab = b.dataset.tab; window.scrollTo(0, 0); render();
-});
 
+// ---------- Data och uppdatering ----------
 async function getJson(url) {
   try {
     const d = await (await fetch(`${url}?t=${Date.now()}`, { cache: "no-store" })).json();
@@ -523,11 +758,10 @@ async function checkForUpdate() {
     }
   } catch { /* offline */ }
 }
-
 async function load() {
   checkForUpdate();
   [data, awards] = await Promise.all([getJson("data.json"), getJson("awards.json")]);
-  render();
+  if (!$("#detail").open) render();
 }
 window.addEventListener("pagehide", () => store.set("lastVisit", new Date().toISOString()));
 document.addEventListener("visibilitychange", () => {
