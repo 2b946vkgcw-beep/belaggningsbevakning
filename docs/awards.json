@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-23T13:45:52.777Z",
- "count": 80,
+ "updated": "2026-12-24T05:58:51.237Z",
+ "count": 82,
  "items": [
+  {
+   "id": "KOM-421182",
+   "title": "För utförande av underhållsbeläggning tank, DNS 2701, DSS 2704 och DVS 2703 Södra regionen",
+   "buyer": "Trafikverket",
+   "city": null,
+   "published": "2026-12-24",
+   "cpv": [
+    "45233222"
+   ],
+   "procedure": null,
+   "estimated": null,
+   "regions": [],
+   "start": "2026-12-19",
+   "end": "2027-09-21",
+   "source": "kommers",
+   "kommersRef": "KOM-421182",
+   "type": "kommers-award",
+   "url": "https://www.kommersannons.se/Notices/AwardNotice/21339",
+   "winners": [
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556768-9848"
+   ],
+   "winnerSize": [],
+   "tenderers": [],
+   "bids": [
+    36270931,
+    38295802
+   ],
+   "bidRange": true,
+   "currency": "SEK",
+   "value": 36270931,
+   "valueFromLowest": true,
+   "offers": 2,
+   "decided": "2026-12-09",
+   "signed": "2026-12-21",
+   "procedureType": null,
+   "firstSeen": "2026-12-24T05:58:51.237Z"
+  },
+  {
+   "id": "KOM-421237",
+   "title": "För utförande av underhållsbeläggning värme, G 2701, Södra regionen",
+   "buyer": "Trafikverket",
+   "city": null,
+   "published": "2026-12-24",
+   "cpv": [
+    "45233222"
+   ],
+   "procedure": null,
+   "estimated": null,
+   "regions": [
+    "Kronobergs län"
+   ],
+   "start": "2026-12-19",
+   "end": "2028-12-31",
+   "source": "kommers",
+   "kommersRef": "KOM-421237",
+   "type": "kommers-award",
+   "url": "https://www.kommersannons.se/Notices/AwardNotice/21340",
+   "winners": [
+    "Svevia AB (publ)"
+   ],
+   "winnerIds": [
+    "556768-9848"
+   ],
+   "winnerSize": [],
+   "tenderers": [],
+   "bids": [
+    12480710,
+    17604405
+   ],
+   "bidRange": true,
+   "currency": "SEK",
+   "value": 12480710,
+   "valueFromLowest": true,
+   "offers": 3,
+   "decided": "2026-12-09",
+   "signed": "2026-12-21",
+   "procedureType": null,
+   "firstSeen": "2026-12-24T05:58:51.237Z"
+  },
   {
    "id": "KOM-421235",
    "title": "För utförande av underhållsbeläggning tank, G 2703, Södra regionen",
