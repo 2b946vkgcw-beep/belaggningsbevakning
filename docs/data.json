@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-25T06:00:23.056Z",
- "count": 37,
+ "updated": "2026-12-25T13:39:24.057Z",
+ "count": 38,
  "items": [
+  {
+   "id": "KOM-421238",
+   "title": "För utförande av underhållsbeläggning varmmassa, G 2702, Södra regionen",
+   "buyer": "Trafikverket",
+   "city": null,
+   "published": "2026-12-25",
+   "cpv": [
+    "45233222"
+   ],
+   "procedure": null,
+   "estimated": null,
+   "regions": [
+    "Kronobergs län"
+   ],
+   "start": "2027-03-06",
+   "end": "2028-12-31",
+   "source": "kommers",
+   "kommersRef": "KOM-421238",
+   "type": "kommers-tender",
+   "url": "https://www.kommersannons.se/Notices/TenderNotice/24133",
+   "deadline": "2027-02-22",
+   "firstSeen": "2026-12-25T13:39:24.057Z",
+   "awardId": null
+  },
   {
    "id": "KOM-421303",
    "title": "För utförande av underhållsbeläggning varmmassa, DVS 2701 och DVS 2702, Södra regionen",
