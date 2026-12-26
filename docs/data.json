@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-25T13:39:24.057Z",
- "count": 38,
+ "updated": "2026-12-26T05:50:30.250Z",
+ "count": 39,
  "items": [
+  {
+   "id": "KOM-421951",
+   "title": "För utförande av underhållsbeläggning varmmassa, DNS_K 2704, Södra regionen",
+   "buyer": "Trafikverket",
+   "city": null,
+   "published": "2026-12-26",
+   "cpv": [
+    "45233222"
+   ],
+   "procedure": null,
+   "estimated": null,
+   "regions": [
+    "Skåne län"
+   ],
+   "start": "2027-03-22",
+   "end": "2028-12-31",
+   "source": "kommers",
+   "kommersRef": "KOM-421951",
+   "type": "kommers-tender",
+   "url": "https://www.kommersannons.se/Notices/TenderNotice/24164",
+   "deadline": "2027-03-08",
+   "firstSeen": "2026-12-26T05:50:30.250Z",
+   "awardId": null
+  },
   {
    "id": "KOM-421238",
    "title": "För utförande av underhållsbeläggning varmmassa, G 2702, Södra regionen",
