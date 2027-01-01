@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-31T13:45:30.390Z",
- "count": 82,
+ "updated": "2027-01-01T06:03:47.345Z",
+ "count": 83,
  "items": [
+  {
+   "id": "KOM-421243",
+   "title": "För utförande av varmmassabeläggning i Västra regionen, DH03-04 2027-2028",
+   "buyer": "Trafikverket",
+   "city": null,
+   "published": "2027-01-01",
+   "cpv": [
+    "45233139",
+    "45233220",
+    "45233222"
+   ],
+   "procedure": null,
+   "estimated": null,
+   "regions": [
+    "Hallands län"
+   ],
+   "start": "2026-12-19",
+   "end": "2027-09-29",
+   "source": "kommers",
+   "kommersRef": "KOM-421243",
+   "type": "kommers-award",
+   "url": "https://www.kommersannons.se/Notices/AwardNotice/21369",
+   "winners": [
+    "Skanska Industrial Solutions AB"
+   ],
+   "winnerIds": [
+    "556793-1638"
+   ],
+   "winnerSize": [],
+   "tenderers": [],
+   "bids": [],
+   "bidRange": true,
+   "currency": "SEK",
+   "value": null,
+   "valueFromLowest": true,
+   "offers": 4,
+   "decided": "2026-12-08",
+   "signed": "2026-12-22",
+   "procedureType": null,
+   "firstSeen": "2027-01-01T06:03:47.345Z"
+  },
   {
    "id": "KOM-421182",
    "title": "För utförande av underhållsbeläggning tank, DNS 2701, DSS 2704 och DVS 2703 Södra regionen",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:45:27.770Z",
+ "updated": "2027-01-01T06:03:44.855Z",
  "count": 39,
  "items": [
   {
@@ -859,7 +859,7 @@
    "firstSeen": "2026-12-17T18:16:25.338Z",
    "procedure": "ea200745-a238-4797-aa84-09e16eb55798",
    "estimated": 200000000,
-   "awardId": null,
+   "awardId": "KOM-421243",
    "regions": [
     "Hallands län"
    ],
